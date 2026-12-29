@@ -20,15 +20,15 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate live EPG JSON
+      - name: Generate live sports EPG JSON
         run: python3 scripts/build_live_epg.py
 
       - name: Commit & push updated JSON
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/live-epg.json
+          git add -f docs/live-sports-epg.json
           if ! git diff --staged --quiet; then
-            git commit -m "chore: update live EPG JSON"
+            git commit -m "chore: update live sports EPG JSON"
             git push
           fi
