@@ -39,7 +39,6 @@ SPORT_KEYWORDS = (
     "ntv sport", "mutv", "barca tv", "real madrid tv", "lfc tv",
 )
 
-# Replay / Highlight / Show words block karne ke liye
 EXCLUDE_RE = re.compile(
     r"\b(highlights?|hl|best of|replay|repeat|encore|review|preview|"
     r"magazine|doc(umentary)?|classic|countdown|show|talk|news|"
@@ -47,9 +46,10 @@ EXCLUDE_RE = re.compile(
     re.IGNORECASE,
 )
 
-# Real live / match pattern check karne ke liye
-MATCH_RE = re.compile(
-    r"(\(l\)|\blive\b|\bvs\.?\b|\bv\b|@|\bfinal\b|\bsemi[\s-]?final\b|\bqualifiers?\b|\bstage\s*\d+\b)",
+LIVE_EXACT_RE = re.compile(r"(\blive\b|\(l\)|\[l\])", re.IGNORECASE)
+
+MATCH_FORMAT_RE = re.compile(
+    r"(\bvs\.?\b|\bv\b|@|\bfinal\b|\bsemi[\s-]?final\b|\bqualifiers?\b|\bstage\s*\d+\b|\bmatch\b|\bgame\b)",
     re.IGNORECASE,
 )
 
@@ -70,19 +70,19 @@ def is_sports_entry(channel_name: str, title: str, category: str = "") -> bool:
     return any(kw in haystack for kw in SPORT_KEYWORDS)
 
 
-def is_real_live_match(title: str, desc: str, elem: ET.Element) -> bool:
-    # 1. XMLTV mein agar previously-shown tag hai to ye repeat/replay hai
+def classify_live_confidence(title: str, desc: str, elem: ET.Element):
     if elem.find("previously-shown") is not None:
-        return False
+        return None
 
     combined = f"{title} {desc}".strip()
-
-    # 2. Highlights / replays / episodes hatao
     if EXCLUDE_RE.search(combined):
-        return False
+        return None
 
-    # 3. Real live marker ya match format (vs / @ / (L) / Live) hona chahiye
-    return bool(MATCH_RE.search(combined))
+    if LIVE_EXACT_RE.search(combined):
+        return "confirmed_live"
+    if MATCH_FORMAT_RE.search(combined):
+        return "likely_live"
+    return None
 
 
 def parse_xmltv_dt(raw: str):
@@ -95,7 +95,6 @@ def parse_xmltv_dt(raw: str):
     iso = f"{y}-{mo}-{d}T{h}:{mi}:{s}"
     iso += f"{tz[:3]}:{tz[3:]}" if tz else "Z"
     try:
-        # Compare aur store IST timezone mein
         return datetime.fromisoformat(iso).astimezone(IST)
     except ValueError:
         return None
@@ -145,20 +144,26 @@ def parse_source(url: str, now_ist: datetime):
                     category = clean_text(elem.findtext("category") or "")
                     ch_name = channels.get(cid) or cid
 
-                    if (
-                        title
-                        and title.lower() not in PLACEHOLDER_TITLES
-                        and is_sports_entry(ch_name, title, category)
-                        and is_real_live_match(title, desc, elem)
-                    ):
-                        norm_key = re.sub(r"[^a-z0-9]+", "", ch_name.lower())
-                        live_items[norm_key or cid.lower()] = {
-                            "channel": ch_name,
-                            "title": title,
-                            "status": "live",
-                            "start_ist": start_dt.strftime("%Y-%m-%d %I:%M %p IST"),
-                            "stop_ist": stop_dt.strftime("%Y-%m-%d %I:%M %p IST"),
-                        }
+                    if title and title.lower() not in PLACEHOLDER_TITLES and is_sports_entry(ch_name, title, category):
+                        confidence = classify_live_confidence(title, desc, elem)
+                        if confidence:
+                            norm_key = re.sub(r"[^a-z0-9]+", "", ch_name.lower())
+                            key = norm_key or cid.lower()
+                            existing = live_items.get(key)
+
+                            # confirmed_live ko likely_live ke upar priority do
+                            if existing is None or (
+                                existing["confidence"] != "confirmed_live"
+                                and confidence == "confirmed_live"
+                            ):
+                                live_items[key] = {
+                                    "channel": ch_name,
+                                    "title": title,
+                                    "status": "live",
+                                    "confidence": confidence,
+                                    "start_ist": start_dt.strftime("%Y-%m-%d %I:%M %p IST"),
+                                    "stop_ist": stop_dt.strftime("%Y-%m-%d %I:%M %p IST"),
+                                }
                 elem.clear()
 
         meta["liveCount"] = len(live_items)
@@ -179,10 +184,16 @@ def main():
         sources.append(meta)
         for item in items:
             key = re.sub(r"[^a-z0-9]+", "", item["channel"].lower())
-            if key not in merged:
+            existing = merged.get(key)
+            if existing is None or (
+                existing["confidence"] != "confirmed_live"
+                and item["confidence"] == "confirmed_live"
+            ):
                 merged[key] = item
 
     channels_out = sorted(merged.values(), key=lambda x: x["channel"].lower())
+    confirmed_count = sum(1 for c in channels_out if c["confidence"] == "confirmed_live")
+    likely_count = sum(1 for c in channels_out if c["confidence"] == "likely_live")
 
     os.makedirs("docs", exist_ok=True)
     payload = {
@@ -191,6 +202,8 @@ def main():
         "category": "sports_live_matches",
         "totalSources": len(EPG_URLS),
         "liveChannelsCount": len(channels_out),
+        "confirmedLiveCount": confirmed_count,
+        "likelyLiveCount": likely_count,
         "sources": sources,
         "channels": channels_out,
     }
