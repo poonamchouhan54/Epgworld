@@ -23,6 +23,20 @@ PLACEHOLDER_TITLES = {
     "no information",
 }
 
+SPORT_KEYWORDS = (
+    "sport", "sports", "bein", "champions tv", "sportstars", "spotv",
+    "golf", "fight", "ufc", "mma", "boxing", "wrestling", "wwe",
+    "soccer", "football", "premier league", "la liga", "serie a", "bundesliga",
+    "ligue 1", "champions league", "europa league", "copa", "afc", "fifa",
+    "cricket", "ipl", "t20", "test match", "odi", "ashes",
+    "tennis", "atp", "wta", "davis cup", "australian open", "wimbledon",
+    "badminton", "bwf", "volleyball", "v-league", "sea v cup",
+    "basketball", "nba", "fiba", "nfl", "mlb", "nhl",
+    "f1", "formula 1", "motogp", "racing", "rally", "tour de france", "cycling",
+    "espn", "fox sports", "sky sports", "tnt sports", "supersport", "astro arena",
+    "ntv sport", "mutv", "barca tv", "real madrid tv", "lfc tv",
+)
+
 DATE_RE = re.compile(r"^(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})\s*([+-]\d{4})?$")
 
 
@@ -35,6 +49,11 @@ def clean_text(val: str) -> str:
     return val
 
 
+def is_sports_entry(channel_name: str, title: str, category: str = "") -> bool:
+    haystack = f"{channel_name} {title} {category}".lower()
+    return any(kw in haystack for kw in SPORT_KEYWORDS)
+
+
 def parse_xmltv_dt(raw: str):
     if not raw:
         return None
@@ -43,10 +62,7 @@ def parse_xmltv_dt(raw: str):
         return None
     y, mo, d, h, mi, s, tz = m.groups()
     iso = f"{y}-{mo}-{d}T{h}:{mi}:{s}"
-    if tz:
-        iso += f"{tz[:3]}:{tz[3:]}"
-    else:
-        iso += "Z"
+    iso += f"{tz[:3]}:{tz[3:]}" if tz else "Z"
     try:
         return datetime.fromisoformat(iso).astimezone(timezone.utc)
     except ValueError:
@@ -78,7 +94,7 @@ def parse_source(url: str, now: datetime):
         xml_bytes = download_bytes(url)
         stream = io.BytesIO(xml_bytes)
 
-        for event, elem in ET.iterparse(stream, events=("end",)):
+        for _, elem in ET.iterparse(stream, events=("end",)):
             if elem.tag == "channel":
                 cid = (elem.attrib.get("id") or "").strip()
                 dn = elem.findtext("display-name") or cid
@@ -93,16 +109,21 @@ def parse_source(url: str, now: datetime):
 
                 if cid and start_dt and stop_dt and start_dt <= now < stop_dt:
                     title = clean_text(elem.findtext("title") or "")
-                    if title and title.lower() not in PLACEHOLDER_TITLES:
-                        norm_key = re.sub(r"[^a-z0-9]+", "", (channels.get(cid) or cid).lower())
+                    category = clean_text(elem.findtext("category") or "")
+                    ch_name = channels.get(cid) or cid
+
+                    if (
+                        title
+                        and title.lower() not in PLACEHOLDER_TITLES
+                        and is_sports_entry(ch_name, title, category)
+                    ):
+                        norm_key = re.sub(r"[^a-z0-9]+", "", ch_name.lower())
                         live_items[norm_key or cid.lower()] = {
-                            "id": cid,
-                            "channel": channels.get(cid) or cid,
+                            "channel": ch_name,
                             "title": title,
                             "status": "live",
                             "start": start_dt.isoformat(),
                             "stop": stop_dt.isoformat(),
-                            "source": url,
                         }
                 elem.clear()
 
@@ -136,12 +157,13 @@ def main():
     os.makedirs("docs", exist_ok=True)
     payload = {
         "checkedAt": now.isoformat(),
+        "category": "sports",
         "totalSources": len(EPG_URLS),
         "liveChannelsCount": len(channels_out),
         "sources": sources,
         "channels": channels_out,
     }
-    with open("docs/live-epg.json", "w", encoding="utf-8") as f:
+    with open("docs/live-sports-epg.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
 
