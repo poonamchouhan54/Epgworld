@@ -1,0 +1,34 @@
+name: Build Live EPG JSON
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build-epg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate live EPG JSON
+        run: python3 scripts/build_live_epg.py
+
+      - name: Commit & push updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/live-epg.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update live EPG JSON"
+            git push
+          fi
