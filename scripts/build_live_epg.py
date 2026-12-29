@@ -25,33 +25,8 @@ PLACEHOLDER_TITLES = {
     "no information",
 }
 
-SPORT_KEYWORDS = (
-    "sport", "sports", "bein", "champions tv", "sportstars", "spotv",
-    "golf", "fight", "ufc", "mma", "boxing", "wrestling", "wwe",
-    "soccer", "football", "premier league", "la liga", "serie a", "bundesliga",
-    "ligue 1", "champions league", "europa league", "copa", "afc", "fifa",
-    "cricket", "ipl", "t20", "test match", "odi", "ashes",
-    "tennis", "atp", "wta", "davis cup", "australian open", "wimbledon",
-    "badminton", "bwf", "volleyball", "v-league", "sea v cup",
-    "basketball", "nba", "fiba", "nfl", "mlb", "nhl",
-    "f1", "formula 1", "motogp", "racing", "rally", "tour de france", "cycling",
-    "espn", "fox sports", "sky sports", "tnt sports", "supersport", "astro arena",
-    "ntv sport", "mutv", "barca tv", "real madrid tv", "lfc tv",
-)
-
-EXCLUDE_RE = re.compile(
-    r"\b(highlights?|hl|best of|replay|repeat|encore|review|preview|"
-    r"magazine|doc(umentary)?|classic|countdown|show|talk|news|"
-    r"ep\.?\s*\d+|eps\.?\s*\d+|episode\s*\d+|s\d+\s*e\d+)\b",
-    re.IGNORECASE,
-)
-
-LIVE_EXACT_RE = re.compile(r"(\blive\b|\(l\)|\[l\])", re.IGNORECASE)
-
-MATCH_FORMAT_RE = re.compile(
-    r"(\bvs\.?\b|\bv\b|@|\bfinal\b|\bsemi[\s-]?final\b|\bqualifiers?\b|\bstage\s*\d+\b|\bmatch\b|\bgame\b)",
-    re.IGNORECASE,
-)
+# Sirf title ke andar "Live", "LIVE:", "(L)", ya "[L]" check karega
+LIVE_TITLE_RE = re.compile(r"(\blive\b|\(l\)|\[l\])", re.IGNORECASE)
 
 DATE_RE = re.compile(r"^(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})\s*([+-]\d{4})?$")
 
@@ -63,26 +38,6 @@ def clean_text(val: str) -> str:
     val = re.sub(r'["\',]+$', "", val).strip()
     val = re.sub(r'^["\',]+', "", val).strip()
     return val
-
-
-def is_sports_entry(channel_name: str, title: str, category: str = "") -> bool:
-    haystack = f"{channel_name} {title} {category}".lower()
-    return any(kw in haystack for kw in SPORT_KEYWORDS)
-
-
-def classify_live_confidence(title: str, desc: str, elem: ET.Element):
-    if elem.find("previously-shown") is not None:
-        return None
-
-    combined = f"{title} {desc}".strip()
-    if EXCLUDE_RE.search(combined):
-        return None
-
-    if LIVE_EXACT_RE.search(combined):
-        return "confirmed_live"
-    if MATCH_FORMAT_RE.search(combined):
-        return "likely_live"
-    return None
 
 
 def parse_xmltv_dt(raw: str):
@@ -140,30 +95,23 @@ def parse_source(url: str, now_ist: datetime):
 
                 if cid and start_dt and stop_dt and start_dt <= now_ist < stop_dt:
                     title = clean_text(elem.findtext("title") or "")
-                    desc = clean_text(elem.findtext("desc") or "")
-                    category = clean_text(elem.findtext("category") or "")
                     ch_name = channels.get(cid) or cid
 
-                    if title and title.lower() not in PLACEHOLDER_TITLES and is_sports_entry(ch_name, title, category):
-                        confidence = classify_live_confidence(title, desc, elem)
-                        if confidence:
-                            norm_key = re.sub(r"[^a-z0-9]+", "", ch_name.lower())
-                            key = norm_key or cid.lower()
-                            existing = live_items.get(key)
-
-                            # confirmed_live ko likely_live ke upar priority do
-                            if existing is None or (
-                                existing["confidence"] != "confirmed_live"
-                                and confidence == "confirmed_live"
-                            ):
-                                live_items[key] = {
-                                    "channel": ch_name,
-                                    "title": title,
-                                    "status": "live",
-                                    "confidence": confidence,
-                                    "start_ist": start_dt.strftime("%Y-%m-%d %I:%M %p IST"),
-                                    "stop_ist": stop_dt.strftime("%Y-%m-%d %I:%M %p IST"),
-                                }
+                    # Sirf wahi jiske title mein Live / LIVE / (L) / [L] ho
+                    if (
+                        title
+                        and title.lower() not in PLACEHOLDER_TITLES
+                        and LIVE_TITLE_RE.search(title)
+                    ):
+                        norm_key = re.sub(r"[^a-z0-9]+", "", ch_name.lower())
+                        key = norm_key or cid.lower()
+                        live_items[key] = {
+                            "channel": ch_name,
+                            "title": title,
+                            "status": "live",
+                            "start_ist": start_dt.strftime("%Y-%m-%d %I:%M %p IST"),
+                            "stop_ist": stop_dt.strftime("%Y-%m-%d %I:%M %p IST"),
+                        }
                 elem.clear()
 
         meta["liveCount"] = len(live_items)
@@ -184,26 +132,18 @@ def main():
         sources.append(meta)
         for item in items:
             key = re.sub(r"[^a-z0-9]+", "", item["channel"].lower())
-            existing = merged.get(key)
-            if existing is None or (
-                existing["confidence"] != "confirmed_live"
-                and item["confidence"] == "confirmed_live"
-            ):
+            if key not in merged:
                 merged[key] = item
 
     channels_out = sorted(merged.values(), key=lambda x: x["channel"].lower())
-    confirmed_count = sum(1 for c in channels_out if c["confidence"] == "confirmed_live")
-    likely_count = sum(1 for c in channels_out if c["confidence"] == "likely_live")
 
     os.makedirs("docs", exist_ok=True)
     payload = {
         "checkedAt_ist": now_ist.strftime("%Y-%m-%d %I:%M:%S %p IST"),
         "timezone": "Asia/Kolkata (UTC+05:30)",
-        "category": "sports_live_matches",
+        "filter": "title_contains_LIVE_only",
         "totalSources": len(EPG_URLS),
         "liveChannelsCount": len(channels_out),
-        "confirmedLiveCount": confirmed_count,
-        "likelyLiveCount": likely_count,
         "sources": sources,
         "channels": channels_out,
     }
