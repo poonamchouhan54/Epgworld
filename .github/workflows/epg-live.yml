@@ -1,4 +1,4 @@
-name: Build Live EPG JSON
+name: Build Live EPG JSON & M3U
 
 on:
   schedule:
@@ -20,15 +20,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate live sports EPG JSON
+      - name: Install dependencies
+        run: python3 -m pip install --upgrade pip && pip install pillow
+
+      - name: Generate live sports EPG JSON, M3U & logos
+        env:
+          RAW_LOGO_BASE: "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/docs/logos"
         run: python3 scripts/build_live_epg.py
 
-      - name: Commit & push updated JSON
+      - name: Commit & push updated JSON, M3U & logos
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f docs/live-sports-epg.json
+          git add -f docs/live-sports-epg.json docs/live-sports-epg.m3u docs/logos
           if ! git diff --staged --quiet; then
-            git commit -m "chore: update live sports EPG JSON"
+            git commit -m "chore: update live sports EPG JSON, M3U & logos"
             git push
           fi
