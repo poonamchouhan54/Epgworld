@@ -1,0 +1,1096 @@
+{
+  "checkedAt_ist": "2026-12-30 12:32:59 PM IST",
+  "timezone": "Asia/Kolkata (UTC+05:30)",
+  "filter": "title_starts_with_live_colon_only",
+  "totalSources": 7,
+  "liveChannelsCount": 149,
+  "sources": [
+    {
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz",
+      "status": "ok",
+      "liveCount": 0,
+      "error": null
+    },
+    {
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
+      "status": "ok",
+      "liveCount": 144,
+      "error": null
+    },
+    {
+      "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
+      "status": "ok",
+      "liveCount": 5,
+      "error": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/indonesia.xml",
+      "status": "ok",
+      "liveCount": 0,
+      "error": null
+    },
+    {
+      "url": "https://tinyurl.com/DrewLive002-epg",
+      "status": "error",
+      "liveCount": 0,
+      "error": "not well-formed (invalid token): line 9, column 142"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
+      "status": "ok",
+      "liveCount": 0,
+      "error": null
+    },
+    {
+      "url": "https://avkb.short.gy/epg.xml.gz",
+      "status": "ok",
+      "liveCount": 0,
+      "error": null
+    }
+  ],
+  "channels": [
+    {
+      "channel": "[DR2HD] DR2 HD",
+      "title": "Live: Radioavisen",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 12:35 PM IST"
+    },
+    {
+      "channel": "[FIGHTNO] Fight Sports",
+      "title": "Live: Greatest Classics",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "[FIGSAHD] Fight Sports HD",
+      "title": "Live: Greatest Classics",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "[FR2] France 2",
+      "title": "Live: Le journal de 8h",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 12:47 PM IST"
+    },
+    {
+      "channel": "[NRK1HD] NRK1 HD",
+      "title": "Live: Nyhetsmorgen",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "[RAIUNO] Rai 1",
+      "title": "Live: Tg1",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 12:57 PM IST"
+    },
+    {
+      "channel": "[REDEGL] Globo",
+      "title": "Live: Hora 1",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 02:30 PM IST"
+    },
+    {
+      "channel": "[RGTI2] Rede Globo INTL 2",
+      "title": "Live: Encontro com Patrícia Poeta",
+      "status": "live",
+      "start_ist": "2026-12-30 11:45 AM IST",
+      "stop_ist": "2026-12-30 12:50 PM IST"
+    },
+    {
+      "channel": "[RTPI] RTPi RadioTV Portuguesa Int’l",
+      "title": "Live: Bom Dia Portugal",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 03:30 PM IST"
+    },
+    {
+      "channel": "[SKYNWS] Sky News",
+      "title": "Live: Mornings",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "[SVT1HD] SVT1 HD",
+      "title": "Live: Morgonstudion",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 02:30 PM IST"
+    },
+    {
+      "channel": "[TV4HD] TV4 HD",
+      "title": "Live: Nyhetsmorgon",
+      "status": "live",
+      "start_ist": "2026-12-30 12:20 PM IST",
+      "stop_ist": "2026-12-30 04:30 PM IST"
+    },
+    {
+      "channel": "[TVPOL] TVP Polonia",
+      "title": "Live: Pytanie na śniadanie",
+      "status": "live",
+      "start_ist": "2026-12-30 12:25 PM IST",
+      "stop_ist": "2026-12-30 04:05 PM IST"
+    },
+    {
+      "channel": "[VSPOVIS] V Sport Vinter",
+      "title": "Live: Ishockey: NHL",
+      "status": "live",
+      "start_ist": "2026-12-30 05:35 AM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "[ZDFG] ZDF",
+      "title": "Live: ARD-Morgenmagazin",
+      "status": "live",
+      "start_ist": "2026-12-30 10:00 AM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "ABC National Feed Pacific",
+      "title": "Live: ABCNL Prime With Linsey Davis",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "ABC News Live",
+      "title": "Live: ABC World News Now",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "ATN Cricket Plus",
+      "title": "Live: Super Smash T20 Cricket",
+      "status": "live",
+      "start_ist": "2026-12-30 10:30 AM IST",
+      "stop_ist": "2026-12-30 02:30 PM IST"
+    },
+    {
+      "channel": "BFM TV",
+      "title": "Live: BFM Première",
+      "status": "live",
+      "start_ist": "2026-12-30 10:30 AM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "CNC3",
+      "title": "Live: Al Jazeera",
+      "status": "live",
+      "start_ist": "2026-12-30 10:00 AM IST",
+      "stop_ist": "2026-12-30 03:00 PM IST"
+    },
+    {
+      "channel": "CNN International",
+      "title": "Live: CNN Newsroom",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "CTV Vancouver HD",
+      "title": "Live: CTV News Vancouver at 11:30",
+      "status": "live",
+      "start_ist": "2026-12-30 12:00 PM IST",
+      "stop_ist": "2026-12-30 12:35 PM IST"
+    },
+    {
+      "channel": "DOG TV",
+      "title": "Live: Good Night: Relaxation for Dogs",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Duke (NZ)",
+      "title": "Live: Super Smash Men's Cricket",
+      "status": "live",
+      "start_ist": "2026-12-30 10:05 AM IST",
+      "stop_ist": "2026-12-30 01:40 PM IST"
+    },
+    {
+      "channel": "ESPN HD",
+      "title": "Live: SportsCenter",
+      "status": "live",
+      "start_ist": "2026-12-30 12:00 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "ESPN2 Caribbean",
+      "title": "Live: SportsCenter",
+      "status": "live",
+      "start_ist": "2026-12-30 12:00 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "Fanduel Racing",
+      "title": "Live: Live Racing! International",
+      "status": "live",
+      "start_ist": "2026-12-30 10:30 AM IST",
+      "stop_ist": "2026-12-30 10:30 PM IST"
+    },
+    {
+      "channel": "FanDuel TV",
+      "title": "Live: Live Racing! Night Cap",
+      "status": "live",
+      "start_ist": "2026-12-30 07:30 AM IST",
+      "stop_ist": "2026-12-30 06:30 PM IST"
+    },
+    {
+      "channel": "Fox Cricket",
+      "title": "LIVE: Test - Post Game AUS v NZL",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "Fox Sports 503",
+      "title": "LIVE: NZ Super Smash - Round 2 Hamilton",
+      "status": "live",
+      "start_ist": "2026-12-30 10:05 AM IST",
+      "stop_ist": "2026-12-30 01:40 PM IST"
+    },
+    {
+      "channel": "France 2 HD",
+      "title": "Live: Le journal de 8h",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 12:47 PM IST"
+    },
+    {
+      "channel": "ITV Meridian South East HD",
+      "title": "Live: Good Morning Britain",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 03:30 PM IST"
+    },
+    {
+      "channel": "ITV1 (London)",
+      "title": "Live: Good Morning Britain",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 03:30 PM IST"
+    },
+    {
+      "channel": "ITV1 +1",
+      "title": "Live: Good Morning Britain",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 04:30 PM IST"
+    },
+    {
+      "channel": "K15CX-D",
+      "title": "Live: The Northstate's News @ 11p on KRCR",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K17IZ-D",
+      "title": "Live: KIRO 7 Tonight",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K18HH-D",
+      "title": "Live: KATU News at 11",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K26DB-D",
+      "title": "Live: KATU News at 11",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K26IC-D",
+      "title": "Live: KIRO 7 Tonight",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K28CQ-D",
+      "title": "Live: KATU News at 11",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K28FT-D",
+      "title": "Live: KATU News at 11",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K31AE-D",
+      "title": "Live: NBC 16 News at 11pm",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K32NK-D",
+      "title": "Live: KATU News at 11",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K35GA-D",
+      "title": "Live: KATU News at 11",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K35LD-D",
+      "title": "Live: KATU News at 11",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K38GS-D",
+      "title": "Live: KATU News at 11",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K40IT-D",
+      "title": "Live: KVAL News at 11pm",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K41KX-D",
+      "title": "Live: HomeWorx by Harry Slatkin-Candles & Home Fragrance Clearance",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "K43JY-D",
+      "title": "Live: NBC 16 News at 11pm",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K44AJ-D",
+      "title": "Live: KATU News at 11",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K45CV-D",
+      "title": "Live: KATU News at 11",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K46IP-D",
+      "title": "Live: KVAL News at 11pm",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K48KC-D",
+      "title": "Live: NBC 16 News at 11pm",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "K50KK-D",
+      "title": "Live: Action News at 11PM",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KABE-LD",
+      "title": "Live: Noticias 39 - Edición nocturna",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KAEF-DT",
+      "title": "Live: The Northstate's News @ 11p on KAEF",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KATU-DT",
+      "title": "Live: KATU News at 11",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KBAK-DT",
+      "title": "Live: Eyewitness News on KBAK at 11",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KCBY-DT",
+      "title": "Live: KVAL News at 11pm",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KEPR-DT",
+      "title": "Live: Action News at 11PM",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KEZT-CD",
+      "title": "Live: Noticias 19: Edición nocturna",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KFTV-DT",
+      "title": "Live: Noticias 21: Edición nocturna",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KIMA-DT",
+      "title": "Live: Action News at 11PM",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KING-DT",
+      "title": "Live: NBA Basketball",
+      "status": "live",
+      "start_ist": "2026-12-30 12:00 PM IST",
+      "stop_ist": "2026-12-30 02:30 PM IST"
+    },
+    {
+      "channel": "KIRO 7",
+      "title": "Live: KIRO 7 Tonight",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KIRO 7 SD",
+      "title": "Live: KIRO 7 Tonight",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KIRO-DT",
+      "title": "Live: KIRO 7 Tonight",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KIRO-LD",
+      "title": "Live: KIRO 7 Tonight",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KISA-LD",
+      "title": "Live: HomeWorx by Harry Slatkin-Candles & Home Fragrance Clearance",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "KMCB-DT",
+      "title": "Live: NBC 16 News at 11pm",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KMEX-DT",
+      "title": "Live: Noticias 34: Edición Nocturna",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KMTR-DT",
+      "title": "Live: NBC 16 News at 11pm",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KNMQ-LD",
+      "title": "Live: HomeWorx by Harry Slatkin-Candles & Home Fragrance Clearance",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "KOMO-DT",
+      "title": "Live: KOMO 4 News 11:00pm",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KPIC-DT",
+      "title": "Live: KVAL News at 11pm",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KPIC-LD",
+      "title": "Live: KVAL News at 11pm",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KRCR-DT",
+      "title": "Live: The Northstate's News @ 11p on KRCR",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KRCR-LD",
+      "title": "Live: The Northstate's News @ 11p on KRCR",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KTCW-DT",
+      "title": "Live: NBC 16 News at 11pm",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KUVS-DT",
+      "title": "Live: Noticias 19: Edición nocturna",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "KVAL-DT",
+      "title": "Live: KVAL News at 11pm",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:05 PM IST"
+    },
+    {
+      "channel": "La Une HD",
+      "title": "Live: Le 8-9",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "NBC Los Angeles News",
+      "title": "Live: NBC4 News @ 11PM",
+      "status": "live",
+      "start_ist": "2026-12-30 12:29 PM IST",
+      "stop_ist": "2026-12-30 01:04 PM IST"
+    },
+    {
+      "channel": "NPO 1 HD",
+      "title": "Live: NOS Journaal",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 12:40 PM IST"
+    },
+    {
+      "channel": "NPO 3 HD",
+      "title": "Live: NPO Radio 2 Top 2000",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 12:35 PM IST"
+    },
+    {
+      "channel": "Odyssey Greek TV",
+      "title": "Live: Kalimera Ellada",
+      "status": "live",
+      "start_ist": "2026-12-30 09:30 AM IST",
+      "stop_ist": "2026-12-30 01:20 PM IST"
+    },
+    {
+      "channel": "ORF 2 Europa",
+      "title": "Live: Wetter-Panorama",
+      "status": "live",
+      "start_ist": "2026-12-30 11:45 AM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "QVC HD",
+      "title": "Live: HomeWorx by Harry Slatkin-Candles & Home Fragrance Clearance",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Racing.com",
+      "title": "LIVE: Racing Live - Wednesday",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 03:15 PM IST"
+    },
+    {
+      "channel": "Rai 1 HD",
+      "title": "Live: Tg1",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 12:57 PM IST"
+    },
+    {
+      "channel": "Rede Globo TV Internacional",
+      "title": "Live: Encontro com Patrícia Poeta",
+      "status": "live",
+      "start_ist": "2026-12-30 11:45 AM IST",
+      "stop_ist": "2026-12-30 12:50 PM IST"
+    },
+    {
+      "channel": "RTP Mundo",
+      "title": "Live: Bom Dia Portugal",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 03:30 PM IST"
+    },
+    {
+      "channel": "Sat.1",
+      "title": "Live: SAT.1-Frühstücksfernsehen",
+      "status": "live",
+      "start_ist": "2026-12-30 10:00 AM IST",
+      "stop_ist": "2026-12-30 02:30 PM IST"
+    },
+    {
+      "channel": "Sky News",
+      "title": "Live: Mornings",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "Sky News HD",
+      "title": "Live: Mornings",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "Sky Racing 1",
+      "title": "LIVE: Sky Racing 1 Race Night",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 04:30 PM IST"
+    },
+    {
+      "channel": "Sky Racing 1.au",
+      "title": "LIVE: Sky Racing 1 Race Night",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 04:30 PM IST"
+    },
+    {
+      "channel": "Sky Racing 2",
+      "title": "LIVE: Sky Racing 2 Race Night",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 06:30 PM IST"
+    },
+    {
+      "channel": "Sky Racing 2.au",
+      "title": "LIVE: Sky Racing 2 Race Night",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 06:30 PM IST"
+    },
+    {
+      "channel": "Spectrum Bay News 9 Tampa",
+      "title": "Live: Bay News 9 Your Overnight News",
+      "status": "live",
+      "start_ist": "2026-12-30 12:29 PM IST",
+      "stop_ist": "2026-12-30 01:29 PM IST"
+    },
+    {
+      "channel": "Spectrum News - (New York) Rochester STVA",
+      "title": "Live: Spectrum News 1 All Night: Rochester",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News - Alabama STVA",
+      "title": "Live: Your News All Day on Spectrum News - Alabama",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News - Albany Capital Region STVA",
+      "title": "Live: Spectrum News 1 All Night - Albany",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News - Buffalo - STVA",
+      "title": "Live: Spectrum News 1 All Night -- Buffalo",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News - Central NY STVA",
+      "title": "Live: Spectrum News 1 All Night: Central NY",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News - Hudson Valley STVA",
+      "title": "Live: Spectrum News 1 All Night - Hudson Valley",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News - Michigan STVA",
+      "title": "Live: Your News on Spectrum News - Michigan",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News - NY1 - STVA",
+      "title": "Live: NY1 News Now",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - (MA) Pittsfield - STVA",
+      "title": "Live: Your News All Day on Spectrum News NECN - Central & Western MA",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - (MA) Springfield - STVA",
+      "title": "Live: Your News All Day on Spectrum News NECN - Central & Western MA",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - (MA) Worcester - STVA",
+      "title": "Live: Your News All Day on Spectrum News NECN - Central & Western MA",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - Austin",
+      "title": "Live: Your Evening on Spectrum News 1 - Austin",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - Cincinnati - STVA",
+      "title": "Live: Spectrum News 1 News and Weather Overnight - Cincinnati",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 03:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - Cleveland/Akron - STVA",
+      "title": "Live: Spectrum News 1 News and Weather Overnight -- Cleveland/Akron",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 03:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - Columbus - STVA",
+      "title": "Live: Spectrum News 1 News and Weather Overnight - Columbus",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 03:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - Dallas - Ft Worth STVA",
+      "title": "Live: Your Evening on Spectrum News 1 - Dallas-Ft. Worth",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - Dayton - STVA",
+      "title": "Live: Spectrum News 1 News and Weather Overnight - Dayton",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 03:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - El Paso Texas STVA",
+      "title": "Live: Your Evening on Spectrum News 1 - El Paso",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - Green Bay/Appleton - STVA",
+      "title": "Live: Spectrum News 1 News and Weather Overnight - Green Bay/Appleton",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - Madison - STVA",
+      "title": "Live: Spectrum News 1 News and Weather Overnight - Madison",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - Milwaukee - STVA",
+      "title": "Live: Spectrum News 1 News and Weather Overnight - Milwaukee",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - San Antonio",
+      "title": "Live: Your Evening on Spectrum News 1 - San Antonio",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News 1 - Toledo/Lima - STVA",
+      "title": "Live: Spectrum News 1 News and Weather Overnight - Toledo/Lima",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 03:30 PM IST"
+    },
+    {
+      "channel": "Spectrum News+",
+      "title": "Live: Your News All Day on Spectrum News Plus",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "Sportsnet (Pacific)",
+      "title": "Live: Sportsnet Central",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "Sportsnet (Pacific) HD",
+      "title": "Live: Sportsnet Central",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "Sportsnet 4K",
+      "title": "Live: Sportsnet Central",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "Sportsnet East",
+      "title": "Live: Sportsnet Central",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "Sportsnet East HD",
+      "title": "Live: Sportsnet Central",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "Sportsnet MST",
+      "title": "Live: Sportsnet Central",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "Sportsnet Ontario HD",
+      "title": "Live: Sportsnet Central",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "Sportsnet West HD",
+      "title": "Live: Sportsnet Central",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "TF1 HD",
+      "title": "Live: Bonjour !",
+      "status": "live",
+      "start_ist": "2026-12-30 11:25 AM IST",
+      "stop_ist": "2026-12-30 02:30 PM IST"
+    },
+    {
+      "channel": "Tipik",
+      "title": "Live: Le réveil de Tipik",
+      "status": "live",
+      "start_ist": "2026-12-30 10:30 AM IST",
+      "stop_ist": "2026-12-30 01:15 PM IST"
+    },
+    {
+      "channel": "TNT Sports 2 HD",
+      "title": "Live: A-League Women",
+      "status": "live",
+      "start_ist": "2026-12-30 11:15 AM IST",
+      "stop_ist": "2026-12-30 01:15 PM IST"
+    },
+    {
+      "channel": "TNT Sports 2.uk",
+      "title": "Live: Brisbane Women v Perth Women",
+      "status": "live",
+      "start_ist": "2026-12-30 11:15 AM IST",
+      "stop_ist": "2026-12-30 01:15 PM IST"
+    },
+    {
+      "channel": "TV1",
+      "title": "LIVE : BERITA SEMASA",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 12:35 PM IST"
+    },
+    {
+      "channel": "TVNZ DUKE+1 (NZ)",
+      "title": "Live: Super Smash Men's Cricket",
+      "status": "live",
+      "start_ist": "2026-12-30 11:05 AM IST",
+      "stop_ist": "2026-12-30 02:40 PM IST"
+    },
+    {
+      "channel": "TVP Info HD",
+      "title": "Live: Serwis Info Poranek",
+      "status": "live",
+      "start_ist": "2026-12-30 12:30 PM IST",
+      "stop_ist": "2026-12-30 12:35 PM IST"
+    },
+    {
+      "channel": "TVP Polonia",
+      "title": "Live: Pytanie na śniadanie",
+      "status": "live",
+      "start_ist": "2026-12-30 12:25 PM IST",
+      "stop_ist": "2026-12-30 04:05 PM IST"
+    },
+    {
+      "channel": "Ulster TV",
+      "title": "Live: Good Morning Britain",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 03:30 PM IST"
+    },
+    {
+      "channel": "Virgin Radio",
+      "title": "Live: Steve Denyer on The Chris Evans Breakfast Show",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 03:30 PM IST"
+    },
+    {
+      "channel": "VRT Canvas HD",
+      "title": "Live: De Tijdloze Countdown",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 07:30 PM IST"
+    },
+    {
+      "channel": "VTM 3",
+      "title": "Live: Qmusic",
+      "status": "live",
+      "start_ist": "2026-12-30 10:30 AM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    },
+    {
+      "channel": "VTM 4",
+      "title": "Live: Willy",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 AM IST",
+      "stop_ist": "2026-12-30 02:30 PM IST"
+    },
+    {
+      "channel": "XEWT-TDT",
+      "title": "Live: Las noticias a las 22:30",
+      "status": "live",
+      "start_ist": "2026-12-30 12:00 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "XHBC-TDT",
+      "title": "Live: Las noticias de las 22.30",
+      "status": "live",
+      "start_ist": "2026-12-30 12:00 PM IST",
+      "stop_ist": "2026-12-30 01:00 PM IST"
+    },
+    {
+      "channel": "XHJK-TDT",
+      "title": "Live: Hechos noche",
+      "status": "live",
+      "start_ist": "2026-12-30 12:00 PM IST",
+      "stop_ist": "2026-12-30 12:45 PM IST"
+    },
+    {
+      "channel": "ZDF HD",
+      "title": "Live: ARD-Morgenmagazin",
+      "status": "live",
+      "start_ist": "2026-12-30 10:00 AM IST",
+      "stop_ist": "2026-12-30 01:30 PM IST"
+    }
+  ]
+}
