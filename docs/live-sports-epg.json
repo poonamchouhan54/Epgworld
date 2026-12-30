@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2026-12-31 04:10:22 AM IST",
+  "checkedAt_ist": "2026-12-31 04:14:54 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -33,7 +33,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 139"
+      "error": "not well-formed (invalid token): line 9, column 115"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -69,6 +69,7 @@
   "channels": [
     {
       "channel": "[EPN2HAA] ESPN2 Argentina",
+      "logo": "http://dtil.tmsimg.com/assets/s17725_ll_h15_ac.png?w=360&h=270",
       "title": "Live: SportsCenter",
       "status": "live",
       "start_ist": "2026-12-31 03:40 AM IST",
@@ -76,6 +77,7 @@
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
+      "logo": "http://dtil.tmsimg.com/assets/s100285_ll_h9_aa.png?w=360&h=270",
       "title": "Live: FS MMA",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -83,6 +85,7 @@
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
+      "logo": "http://dtil.tmsimg.com/assets/s104931_ll_h9_aa.png?w=360&h=270",
       "title": "Live: FS MMA",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -90,6 +93,7 @@
     },
     {
       "channel": "[IVCVENE] IVC",
+      "logo": "http://dtil.tmsimg.com/assets/s97002_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Playtop",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -97,6 +101,7 @@
     },
     {
       "channel": "[TYC] TyC Sports",
+      "logo": "http://dtil.tmsimg.com/assets/GNLZZGG0034VR6Y.png?w=360&h=270",
       "title": "Live: Sportia",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -104,6 +109,7 @@
     },
     {
       "channel": "[USA] USA Network",
+      "logo": "http://dtil.tmsimg.com/assets/s11207_ll_h15_af.png?w=360&h=270",
       "title": "Live: Premier League Goal Zone",
       "status": "live",
       "start_ist": "2026-12-31 03:45 AM IST",
@@ -111,6 +117,7 @@
     },
     {
       "channel": "ACC Network",
+      "logo": "http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -118,6 +125,7 @@
     },
     {
       "channel": "Big Ten Network HD",
+      "logo": "http://dtil.tmsimg.com/assets/s58321_ll_h15_ac.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -125,6 +133,7 @@
     },
     {
       "channel": "Big Ten Network Overflow",
+      "logo": "http://dtil.tmsimg.com/assets/s56783_ll_h15_ab.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -132,6 +141,7 @@
     },
     {
       "channel": "Big Ten Network Overflow HD",
+      "logo": "http://dtil.tmsimg.com/assets/s58321_ll_h15_ac.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -139,6 +149,7 @@
     },
     {
       "channel": "CBS Sports HQ",
+      "logo": "http://dtil.tmsimg.com/assets/s108919_ll_h15_aa.png?w=360&h=270",
       "title": "Live: CBS Sports HQ Spotlight",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -146,6 +157,7 @@
     },
     {
       "channel": "ESPN",
+      "logo": "https://images.skyone.co.nz/contentful/dcojl03mw8gy/2fIOtL3s8jEH8xBYOrStcX/0073e945ae106236a808851818d2e723/ESPN.png",
       "title": "Live: NHL",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -153,6 +165,7 @@
     },
     {
       "channel": "ESPN Caribbean",
+      "logo": "https://cdn.tvpassport.com/image/show/960x540/v2/p186674_b_v11_ab.jpg",
       "title": "Live: SportsCenter",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -160,6 +173,7 @@
     },
     {
       "channel": "ESPN Deportes HD",
+      "logo": "http://dtil.tmsimg.com/assets/s71914_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Fútbol Americano Universitario",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
@@ -167,6 +181,7 @@
     },
     {
       "channel": "ESPN HD",
+      "logo": "http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270",
       "title": "Live: College Football",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
@@ -174,6 +189,7 @@
     },
     {
       "channel": "ESPN MX",
+      "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s17725_h15_ac.png",
       "title": "Live: College Football",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
@@ -181,6 +197,7 @@
     },
     {
       "channel": "ESPN2",
+      "logo": "https://images.skyone.co.nz/contentful/dcojl03mw8gy/3fTSsxpHHLRnEtSs4eTKtO/1ffb263a0e8e663feac0e11cda63c638/ESPN2.png",
       "title": "Live: College Football",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
@@ -188,6 +205,7 @@
     },
     {
       "channel": "ESPN2 HD",
+      "logo": "http://dtil.tmsimg.com/assets/s45507_ll_h15_aa.png?w=360&h=270",
       "title": "Live: SportsCenter",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -195,6 +213,7 @@
     },
     {
       "channel": "Fanduel Racing",
+      "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s32258_h15_ab.png",
       "title": "Live: Live Racing! Coast to Coast",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
@@ -202,6 +221,7 @@
     },
     {
       "channel": "Fox Sports More",
+      "logo": "https://imageresizer.static9.net.au/FtagBg3hNHW3PS05BxlcKboX-k4=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F63%2F86%2F27%2F06%2F7%2F638627067.png",
       "title": "LIVE: World Darts Championship - Day 17 Night Session",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
@@ -209,6 +229,7 @@
     },
     {
       "channel": "FS1 Fox Sports 1 HD",
+      "logo": "http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270",
       "title": "Live: First Things First: OT",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -216,6 +237,7 @@
     },
     {
       "channel": "GAME 2",
+      "logo": "http://dtil.tmsimg.com/assets/s26198_ll_h15_ad.png?w=360&h=270",
       "title": "Live: NHL Hockey",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -223,6 +245,7 @@
     },
     {
       "channel": "MASN - Mid Atlantic Sports Network",
+      "logo": "http://dtil.tmsimg.com/assets/GNLZZGG002QC97N.png?w=360&h=270",
       "title": "Live: Follow the Money",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -230,6 +253,7 @@
     },
     {
       "channel": "Monumental Sports Network HD",
+      "logo": "http://dtil.tmsimg.com/assets/s32537_ll_h15_ad.png?w=360&h=270",
       "title": "Live: NHL Hockey",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -237,6 +261,7 @@
     },
     {
       "channel": "MS Sport",
+      "logo": "http://dtil.tmsimg.com/assets/s111692_ll_h15_ac.png?w=360&h=270",
       "title": "Live: IIHF U20 Eishockey-WM 2027",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
@@ -244,6 +269,7 @@
     },
     {
       "channel": "MSG Plus",
+      "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s11105_h15_ac.png",
       "title": "Live: NHL Hockey",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -251,6 +277,7 @@
     },
     {
       "channel": "MSG Sportsnet Zone 1 HD",
+      "logo": "http://dtil.tmsimg.com/assets/s11105_ll_h15_ac.png?w=360&h=270",
       "title": "Live: NHL Hockey",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -258,6 +285,7 @@
     },
     {
       "channel": "NBA TV Canada HD",
+      "logo": "http://dtil.tmsimg.com/assets/GNLZZGG0033BE23.png?w=360&h=270",
       "title": "Live: NBA Today",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -265,6 +293,7 @@
     },
     {
       "channel": "NBC Sports Boston HD",
+      "logo": "http://dtil.tmsimg.com/assets/s49198_ll_h15_ac.png?w=360&h=270",
       "title": "Live: Felger & Mazz Radio",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
@@ -272,6 +301,7 @@
     },
     {
       "channel": "NBC Sports Boston Outer Market",
+      "logo": "http://dtil.tmsimg.com/assets/s11104_ll_h15_ac.png?w=360&h=270",
       "title": "Live: Felger & Mazz Radio",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
@@ -279,6 +309,7 @@
     },
     {
       "channel": "NBC Sports Philadelphia HD",
+      "logo": "http://dtil.tmsimg.com/assets/s32571_ll_h15_ac.png?w=360&h=270",
       "title": "Live: Unfiltered with Ricky Bo and Bill Colarulo",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
@@ -286,6 +317,7 @@
     },
     {
       "channel": "NESN+ New England Sports Network Plus",
+      "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s63516_h15_ab.png",
       "title": "Live: Follow the Money",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -293,6 +325,7 @@
     },
     {
       "channel": "New England Sports Network HD",
+      "logo": "http://dtil.tmsimg.com/assets/s35038_ll_h15_ac.png?w=360&h=270",
       "title": "Live: Boston's Entered the Chat",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -300,6 +333,7 @@
     },
     {
       "channel": "NFL Network",
+      "logo": "https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/nfl_network_normal.png",
       "title": "Live: NFL Fantasy Live",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -307,6 +341,7 @@
     },
     {
       "channel": "NHL Network HD",
+      "logo": "http://dtil.tmsimg.com/assets/s58690_ll_h15_ac.png?w=360&h=270",
       "title": "Live: 2027 IIHF World Junior Championship",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
@@ -314,6 +349,7 @@
     },
     {
       "channel": "Novasports Prime HD",
+      "logo": "https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/novaprime-normal.png",
       "title": "Live: Playmakers",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -321,6 +357,7 @@
     },
     {
       "channel": "Racing.com",
+      "logo": "https://imageresizer.static9.net.au/cG4xwjSyWXQkB5QretMn72K34tw=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F18%2F77%2F83%2F75%2F71%2F1877837571.png",
       "title": "LIVE: Giddy Up",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -328,6 +365,7 @@
     },
     {
       "channel": "Ryz Sports Network",
+      "logo": "http://dtil.tmsimg.com/assets/s173352_ll_h15_aa.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -335,6 +373,7 @@
     },
     {
       "channel": "Réseau des Sports (RDS)",
+      "logo": "http://dtil.tmsimg.com/assets/s15676_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Championnat mondial de hockey junior de l'IIHF 2027",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
@@ -342,6 +381,7 @@
     },
     {
       "channel": "Réseau des Sports (RDS) HD",
+      "logo": "http://dtil.tmsimg.com/assets/s58592_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Championnat mondial de hockey junior de l'IIHF 2027",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
@@ -349,6 +389,7 @@
     },
     {
       "channel": "SEC Network HD",
+      "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png",
       "title": "Live: The Paul Finebaum Show",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
@@ -356,6 +397,7 @@
     },
     {
       "channel": "Sky Racing 1",
+      "logo": "https://imageresizer.static9.net.au/9ZsNhlgUdNYizB_FS_sagbgr0OY=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F14%2F20%2F65%2F25%2F2%2F142065252.png",
       "title": "LIVE: Sky Racing 1 Race Morning",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -363,6 +405,7 @@
     },
     {
       "channel": "Sky Racing 1.au",
+      "logo": "https://images.open-epg.com/x1130.png",
       "title": "LIVE: Sky Racing 1 Race Morning",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -370,6 +413,7 @@
     },
     {
       "channel": "Sky Racing 2",
+      "logo": "https://imageresizer.static9.net.au/vE1Zy0BV_j0L3S-9f6jh-7LxPiM=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F14%2F24%2F44%2F14%2F6%2F142444146.png",
       "title": "LIVE: Sky Racing 2 Race Morning",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -377,6 +421,7 @@
     },
     {
       "channel": "Sky Racing 2.au",
+      "logo": "https://images.open-epg.com/x1131.png",
       "title": "LIVE: Sky Racing 2 Race Morning",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -384,6 +429,7 @@
     },
     {
       "channel": "Sky Sport 6",
+      "logo": "http://dtil.tmsimg.com/assets/GNLZZGG003FCJQK.png?w=360&h=270",
       "title": "Live: PL: Match of the Week: Die Analyse",
       "status": "live",
       "start_ist": "2026-12-31 03:45 AM IST",
@@ -391,6 +437,7 @@
     },
     {
       "channel": "Sky Sport Austria 2 HD",
+      "logo": "http://dtil.tmsimg.com/assets/s111209_ll_h15_ab.png?w=360&h=270",
       "title": "Live: NHL",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -398,6 +445,7 @@
     },
     {
       "channel": "Sky Sport UHD",
+      "logo": "http://dtil.tmsimg.com/assets/GNLZZGG003GCLC9.png?w=360&h=270",
       "title": "Live: PL: Match of the Week: Die Analyse",
       "status": "live",
       "start_ist": "2026-12-31 03:45 AM IST",
@@ -405,6 +453,7 @@
     },
     {
       "channel": "Sky Sports Cricket",
+      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34848345~~2FEP013520162062,imi:f0bfc1c407499f935c1ed58747de33905727dd8c/posterTile?imageVersion=zgPSqA&w=200",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
@@ -412,6 +461,7 @@
     },
     {
       "channel": "Sky Sports Cricket HD",
+      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1257_f_new.png",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
@@ -419,6 +469,7 @@
     },
     {
       "channel": "Sky Sports F1",
+      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34848494~~2FEP015001790609,imi:0ef9cc0aaa7aae7ffa94d09eebb2a74e494c1160/posterTile?imageVersion=G87NCA&w=200",
       "title": "Live: PDC World Darts Championship",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
@@ -426,6 +477,7 @@
     },
     {
       "channel": "Sky Sports F1 HD",
+      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1315_f_new.png",
       "title": "Live: PDC World Darts Championship",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
@@ -433,6 +485,7 @@
     },
     {
       "channel": "Sky Sports Football",
+      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34848345~~2FEP013520162062,imi:7f4ae73abb81af1e9ddcfc730199e0f7e89f291f/posterTile?imageVersion=zgPSqA&w=200",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
@@ -440,6 +493,7 @@
     },
     {
       "channel": "Sky Sports Football HD",
+      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1241_f_new.png",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
@@ -447,6 +501,7 @@
     },
     {
       "channel": "Sky Sports Main Event",
+      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34848231~~2FEP013520162056,imi:e78f47176c85eea46fe26b7f7e5a118fd447d91a/posterTile?imageVersion=XONpWw&w=200",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
@@ -454,6 +509,7 @@
     },
     {
       "channel": "Sky Sports Main Event HD",
+      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1253_f_new.png",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
@@ -461,6 +517,7 @@
     },
     {
       "channel": "Sky Sports Plus",
+      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34848497~~2FEP015001790610,imi:1e82d55e99a268f0252601bc57dfc6da43def113/posterTile?imageVersion=IySsQQ&w=200",
       "title": "Live: PDC World Darts Championship",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
@@ -468,6 +525,7 @@
     },
     {
       "channel": "Sky Sports Plus HD",
+      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1246_f_new.png",
       "title": "Live: PDC World Darts Championship",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
@@ -475,6 +533,7 @@
     },
     {
       "channel": "Sky Sports Premier League",
+      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34848231~~2FEP013520162056,imi:f4950e49013abe17b40219b1d6db609cf25806e0/posterTile?imageVersion=XONpWw&w=200",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-30 11:30 PM IST",
@@ -482,6 +541,7 @@
     },
     {
       "channel": "Sky Sports Premier League HD",
+      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1256_f_new.png",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-30 11:30 PM IST",
@@ -489,6 +549,7 @@
     },
     {
       "channel": "Sky Sports Ultra HD 1",
+      "logo": "https://staticqbr-prod-gb.gnp.cloud.virgintvgo.virginmedia.com/image-service/ImagesEPG/EventImages/sky-sports-uhd.png",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-30 11:30 PM IST",
@@ -496,6 +557,7 @@
     },
     {
       "channel": "Sky Sports Ultra HD 2",
+      "logo": "https://staticqbr-prod-gb.gnp.cloud.virgintvgo.virginmedia.com/image-service/ImagesEPG/EventImages/sky-sports-uhd.png",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
@@ -503,6 +565,7 @@
     },
     {
       "channel": "Sport 18 - myTeamTV",
+      "logo": "http://dtil.tmsimg.com/assets/s100582_ll_h15_ac.png?w=360&h=270",
       "title": "Live: IIHF U20 Eishockey-WM 2027",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
@@ -510,6 +573,7 @@
     },
     {
       "channel": "SPORT1",
+      "logo": "http://dtil.tmsimg.com/assets/s67214_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Darts",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
@@ -517,6 +581,7 @@
     },
     {
       "channel": "Sportsnet (Pacific)",
+      "logo": "http://dtil.tmsimg.com/assets/s18801_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -524,6 +589,7 @@
     },
     {
       "channel": "Sportsnet (Pacific) HD",
+      "logo": "http://dtil.tmsimg.com/assets/s61714_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -531,6 +597,7 @@
     },
     {
       "channel": "Sportsnet 360 HD",
+      "logo": "http://dtil.tmsimg.com/assets/s49952_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -538,6 +605,7 @@
     },
     {
       "channel": "Sportsnet 4K",
+      "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s99158_h9_aa.png",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -545,6 +613,7 @@
     },
     {
       "channel": "Sportsnet East",
+      "logo": "http://dtil.tmsimg.com/assets/s18798_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -552,6 +621,7 @@
     },
     {
       "channel": "Sportsnet East HD",
+      "logo": "http://dtil.tmsimg.com/assets/s62109_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -559,6 +629,7 @@
     },
     {
       "channel": "Sportsnet MST",
+      "logo": "http://dtil.tmsimg.com/assets/s18800_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -566,6 +637,7 @@
     },
     {
       "channel": "Sportsnet Ontario HD",
+      "logo": "http://dtil.tmsimg.com/assets/s62111_ll_h15_ac.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -573,6 +645,7 @@
     },
     {
       "channel": "SportsNet Pittsburgh Plus",
+      "logo": "http://dtil.tmsimg.com/assets/s16590_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Follow the Money",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -580,6 +653,7 @@
     },
     {
       "channel": "Sportsnet West HD",
+      "logo": "http://dtil.tmsimg.com/assets/s61742_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -587,6 +661,7 @@
     },
     {
       "channel": "truTV HD",
+      "logo": "http://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -594,6 +669,7 @@
     },
     {
       "channel": "truTV HD (Pacific)",
+      "logo": "http://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -601,6 +677,7 @@
     },
     {
       "channel": "TSN 1",
+      "logo": "http://dtil.tmsimg.com/assets/s11182_ll_h15_aa.png?w=360&h=270",
       "title": "Live: 2027 IIHF World Junior Championship",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
@@ -608,6 +685,7 @@
     },
     {
       "channel": "TSN 3",
+      "logo": "http://dtil.tmsimg.com/assets/s90118_ll_h15_aa.png?w=360&h=270",
       "title": "Live: College Football",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
@@ -615,6 +693,7 @@
     },
     {
       "channel": "TSN 3 HD",
+      "logo": "http://dtil.tmsimg.com/assets/s90119_ll_h15_aa.png?w=360&h=270",
       "title": "Live: College Football",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
@@ -622,6 +701,7 @@
     },
     {
       "channel": "TSN 4",
+      "logo": "http://dtil.tmsimg.com/assets/s90122_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Overdrive",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -629,6 +709,7 @@
     },
     {
       "channel": "TSN 4 HD",
+      "logo": "http://dtil.tmsimg.com/assets/s90123_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Overdrive",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
@@ -636,6 +717,7 @@
     },
     {
       "channel": "TSN 5",
+      "logo": "http://dtil.tmsimg.com/assets/s90124_ll_h15_aa.png?w=360&h=270",
       "title": "Live: 2027 IIHF World Junior Championship",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
@@ -643,6 +725,7 @@
     },
     {
       "channel": "TSN 5 HD",
+      "logo": "http://dtil.tmsimg.com/assets/s90125_ll_h15_aa.png?w=360&h=270",
       "title": "Live: 2027 IIHF World Junior Championship",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
@@ -650,6 +733,7 @@
     },
     {
       "channel": "TSN HD",
+      "logo": "http://dtil.tmsimg.com/assets/s34313_ll_h15_ab.png?w=360&h=270",
       "title": "Live: 2027 IIHF World Junior Championship",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
@@ -657,6 +741,7 @@
     },
     {
       "channel": "TyC Sports Internacional USA",
+      "logo": "http://dtil.tmsimg.com/assets/GNLZZGG0034VR6Y.png?w=360&h=270",
       "title": "Live: Sportia",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -664,6 +749,7 @@
     },
     {
       "channel": "USA Network HD",
+      "logo": "http://dtil.tmsimg.com/assets/s58452_ll_h15_af.png?w=360&h=270",
       "title": "Live: Premier League Goal Zone",
       "status": "live",
       "start_ist": "2026-12-31 03:45 AM IST",
@@ -671,6 +757,7 @@
     },
     {
       "channel": "USA Network HD (Pacific)",
+      "logo": "http://dtil.tmsimg.com/assets/s58452_ll_h15_af.png?w=360&h=270",
       "title": "Live: Premier League Goal Zone",
       "status": "live",
       "start_ist": "2026-12-31 03:45 AM IST",
@@ -678,6 +765,7 @@
     },
     {
       "channel": "VSIN Vegas Sports and Information Network",
+      "logo": "http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png",
       "title": "Live: VSIN's Follow the Money",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
@@ -685,6 +773,7 @@
     },
     {
       "channel": "VTM 2",
+      "logo": "http://dtil.tmsimg.com/assets/s116031_ll_h15_ab.png?w=360&h=270",
       "title": "Live: WK Darts 2027",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
@@ -692,6 +781,7 @@
     },
     {
       "channel": "WLUC-DT",
+      "logo": "http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270",
       "title": "Live: College Hockey",
       "status": "live",
       "start_ist": "2026-12-31 02:00 AM IST",
