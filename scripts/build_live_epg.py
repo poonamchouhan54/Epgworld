@@ -16,7 +16,9 @@ EPG_URLS = [
     "https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/indonesia.xml",
     "https://tinyurl.com/DrewLive002-epg",
     "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
+    "https://avkb.short.gy/tsepg.xml.gz",
     "https://avkb.short.gy/epg.xml.gz",
+    "https://avkb.short.gy/jioepg.xml.gz",
     "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
 ]
 
@@ -25,6 +27,21 @@ PLACEHOLDER_TITLES = {
     "no schedule",
     "no information",
 }
+
+SPORT_KEYWORDS = (
+    "sport", "sports", "star sports", "sony ten", "sony six", "dd sports",
+    "bein", "champions tv", "sportstars", "spotv", "espn", "fox sports",
+    "sky sports", "tnt sports", "supersport", "astro arena", "ntv sport",
+    "golf", "fight", "ufc", "mma", "boxing", "wrestling", "wwe", "aew",
+    "soccer", "football", "premier league", "la liga", "serie a", "bundesliga",
+    "ligue 1", "champions league", "europa league", "copa", "afc", "fifa", "isl",
+    "cricket", "ipl", "wpl", "t20", "test match", "odi", "ashes", "ranji",
+    "tennis", "atp", "wta", "davis cup", "australian open", "wimbledon", "us open",
+    "badminton", "bwf", "volleyball", "v-league", "sea v cup", "pkl", "kabaddi",
+    "basketball", "nba", "fiba", "nfl", "mlb", "nhl", "hockey",
+    "f1", "formula 1", "motogp", "racing", "rally", "cycling",
+    "mutv", "barca tv", "real madrid tv", "lfc tv",
+)
 
 # Sirf title ke aage (shuru mein) "live:" match karega
 LIVE_PREFIX_RE = re.compile(r"^live\s*:", re.IGNORECASE)
@@ -39,6 +56,11 @@ def clean_text(val: str) -> str:
     val = re.sub(r'["\',]+$', "", val).strip()
     val = re.sub(r'^["\',]+', "", val).strip()
     return val
+
+
+def is_sports_entry(channel_name: str, title: str, category: str = "") -> bool:
+    haystack = f"{channel_name} {title} {category}".lower()
+    return any(kw in haystack for kw in SPORT_KEYWORDS)
 
 
 def parse_xmltv_dt(raw: str):
@@ -96,12 +118,14 @@ def parse_source(url: str, now_ist: datetime):
 
                 if cid and start_dt and stop_dt and start_dt <= now_ist < stop_dt:
                     title = clean_text(elem.findtext("title") or "")
+                    category = clean_text(elem.findtext("category") or "")
                     ch_name = channels.get(cid) or cid
 
                     if (
                         title
                         and title.lower() not in PLACEHOLDER_TITLES
                         and LIVE_PREFIX_RE.match(title)
+                        and is_sports_entry(ch_name, title, category)
                     ):
                         norm_key = re.sub(r"[^a-z0-9]+", "", ch_name.lower())
                         key = norm_key or cid.lower()
@@ -141,7 +165,7 @@ def main():
     payload = {
         "checkedAt_ist": now_ist.strftime("%Y-%m-%d %I:%M:%S %p IST"),
         "timezone": "Asia/Kolkata (UTC+05:30)",
-        "filter": "title_starts_with_live_colon_only",
+        "filter": "sports_only_and_title_starts_with_live_colon",
         "totalSources": len(EPG_URLS),
         "liveChannelsCount": len(channels_out),
         "sources": sources,
