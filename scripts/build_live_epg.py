@@ -56,8 +56,9 @@ SPORT_KEYWORDS = (
     "cricket", "ipl", "wpl", "t20", "test match", "odi", "ashes", "ranji",
     "tennis", "atp", "wta", "davis cup", "australian open", "wimbledon", "us open",
     "badminton", "bwf", "volleyball", "v-league", "sea v cup", "pkl", "kabaddi",
-    "basketball", "nba", "fiba", "nfl", "mlb", "nhl", "hockey",
-    "f1", "formula 1", "motogp", "racing", "rally", "cycling",
+    "basketball", "nba", "fiba", "nfl", "mlb", "nhl", "mls", "hockey",
+    "f1", "formula 1", "motogp", "racing", "rally", "cycling", "baseball",
+    "rugby", "table tennis", "swimming", "archery", "billiards", "snooker",
     "mutv", "barca tv", "real madrid tv", "lfc tv",
 )
 
@@ -77,65 +78,145 @@ FONT_CANDIDATES = [
     "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
 ]
 
+TOURNAMENT_RULES = [
+    ("IPL", "IPL", (25, 65, 168), (255, 185, 28), [r"\bipl\b", r"indian premier league"]),
+    ("WPL", "WPL", (112, 32, 148), (255, 200, 55), [r"\bwpl\b", r"women'?s premier league"]),
+    ("BBL", "BBL", (0, 142, 204), (255, 224, 66), [r"\bbbl\b", r"big bash"]),
+    ("PSL", "PSL", (15, 128, 72), (218, 255, 120), [r"\bpsl\b", r"pakistan super league"]),
+    ("CPL", "CPL", (165, 32, 130), (255, 215, 70), [r"\bcpl\b", r"caribbean premier"]),
+    ("PKL", "PKL", (214, 78, 20), (255, 226, 110), [r"\bpk[l]?\b", r"pro kabaddi"]),
+    ("EPL", "EPL", (61, 25, 91), (0, 255, 135), [r"\bepl\b", r"premier league"]),
+    ("UCL", "UCL", (12, 38, 128), (130, 210, 255), [r"\bucl\b", r"champions league"]),
+    ("LALIGA", "LALIGA", (215, 32, 56), (255, 225, 90), [r"\bla liga\b", r"\blaliga\b"]),
+    ("SERIEA", "SERIE A", (14, 76, 168), (85, 225, 255), [r"\bserie a\b"]),
+    ("BUNDESLIGA", "BUNDES", (208, 18, 36), (255, 255, 255), [r"\bbundesliga\b"]),
+    ("MLS", "MLS", (24, 34, 68), (235, 55, 85), [r"\bmls\b", r"major league soccer"]),
+    ("NBA", "NBA", (23, 64, 138), (235, 42, 62), [r"\bnba\b"]),
+    ("NFL", "NFL", (16, 42, 92), (225, 40, 56), [r"\bnfl\b"]),
+    ("NHL", "NHL", (24, 28, 36), (210, 222, 240), [r"\bnhl\b"]),
+    ("MLB", "MLB", (16, 48, 110), (228, 36, 56), [r"\bmlb\b"]),
+    ("UFC", "UFC", (28, 28, 32), (224, 30, 42), [r"\bufc\b"]),
+    ("WWE", "WWE", (20, 22, 28), (225, 28, 42), [r"\bwwe\b", r"\braw\b", r"\bsmackdown\b"]),
+    ("F1", "F1", (30, 30, 36), (235, 24, 42), [r"\bf1\b", r"formula 1", r"grand prix"]),
+    ("MOTOGP", "MOTOGP", (185, 24, 36), (255, 230, 70), [r"\bmotogp\b"]),
+    ("ATP", "ATP", (14, 66, 135), (140, 230, 80), [r"\batp\b"]),
+    ("WTA", "WTA", (98, 28, 140), (255, 195, 70), [r"\bwta\b"]),
+    ("BWF", "BWF", (18, 115, 175), (255, 220, 70), [r"\bbwf\b", r"badminton"]),
+]
+
 SPORT_THEMES = {
     "cricket": {
-        "label": "CRICKET",
-        "emoji": "🏏",
-        "bg_inner": (88, 124, 168),
-        "bg_outer": (16, 33, 64),
-        "badge_fill": (212, 36, 52),
-        "ring": (214, 178, 86),
-        "pill_text": (255, 206, 26),
-        "keywords": ["cricket", "t20", "odi", "test", "ipl", "bbl", "psl", "cpl", "ashes", "wicket", "innings"],
+        "label": "CRICKET", "emoji": "🏏",
+        "bg_inner": (88, 124, 168), "bg_outer": (16, 33, 64),
+        "badge_fill": (212, 36, 52), "ring": (214, 178, 86), "pill_text": (255, 206, 26),
+        "keywords": ["cricket", "t20", "odi", "test", "ipl", "wpl", "bbl", "psl", "cpl", "ashes", "wicket"],
     },
     "football": {
-        "label": "FOOTBALL",
-        "emoji": "⚽",
-        "bg_inner": (24, 128, 96),
-        "bg_outer": (7, 36, 34),
-        "badge_fill": (22, 154, 98),
-        "ring": (166, 240, 198),
-        "pill_text": (130, 255, 190),
-        "keywords": ["football", "soccer", "fifa", "uefa", "premier league", "la liga", "serie a", "bundesliga", "ucl", "isl", "fc ", " united", " city"],
+        "label": "FOOTBALL", "emoji": "⚽",
+        "bg_inner": (24, 128, 96), "bg_outer": (7, 36, 34),
+        "badge_fill": (22, 154, 98), "ring": (166, 240, 198), "pill_text": (130, 255, 190),
+        "keywords": ["football", "soccer", "fifa", "uefa", "premier league", "epl", "la liga", "serie a", "bundesliga", "ucl", "isl", "mls"],
+    },
+    "basketball": {
+        "label": "BASKETBALL", "emoji": "🏀",
+        "bg_inner": (176, 86, 26), "bg_outer": (42, 18, 10),
+        "badge_fill": (226, 102, 24), "ring": (255, 206, 110), "pill_text": (255, 214, 102),
+        "keywords": ["basketball", "nba", "fiba", "euroleague"],
+    },
+    "hockey": {
+        "label": "HOCKEY", "emoji": "🏒",
+        "bg_inner": (34, 92, 154), "bg_outer": (10, 24, 48),
+        "badge_fill": (28, 116, 196), "ring": (185, 226, 255), "pill_text": (170, 232, 255),
+        "keywords": ["hockey", "nhl", "fih"],
+    },
+    "baseball": {
+        "label": "BASEBALL", "emoji": "⚾",
+        "bg_inner": (36, 78, 148), "bg_outer": (12, 22, 46),
+        "badge_fill": (204, 34, 52), "ring": (240, 244, 252), "pill_text": (255, 220, 120),
+        "keywords": ["baseball", "mlb"],
+    },
+    "rugby": {
+        "label": "RUGBY", "emoji": "🏈",
+        "bg_inner": (124, 54, 30), "bg_outer": (34, 14, 10),
+        "badge_fill": (178, 66, 32), "ring": (245, 200, 110), "pill_text": (255, 218, 120),
+        "keywords": ["rugby", "nfl", "six nations"],
     },
     "kabaddi": {
-        "label": "KABADDI",
-        "emoji": "🤼",
-        "bg_inner": (184, 76, 28),
-        "bg_outer": (48, 15, 12),
-        "badge_fill": (232, 92, 24),
-        "ring": (255, 205, 92),
-        "pill_text": (255, 220, 110),
-        "keywords": ["kabaddi", "pkl", "pro kabaddi", "raid", "super tackle"],
+        "label": "KABADDI", "emoji": "🤼",
+        "bg_inner": (184, 76, 28), "bg_outer": (48, 15, 12),
+        "badge_fill": (232, 92, 24), "ring": (255, 205, 92), "pill_text": (255, 220, 110),
+        "keywords": ["kabaddi", "pkl", "pro kabaddi"],
     },
     "tennis": {
-        "label": "TENNIS",
-        "emoji": "🎾",
-        "bg_inner": (34, 112, 148),
-        "bg_outer": (10, 28, 52),
-        "badge_fill": (154, 206, 38),
-        "ring": (240, 250, 180),
-        "pill_text": (215, 255, 90),
+        "label": "TENNIS", "emoji": "🎾",
+        "bg_inner": (34, 112, 148), "bg_outer": (10, 28, 52),
+        "badge_fill": (154, 206, 38), "ring": (240, 250, 180), "pill_text": (215, 255, 90),
         "keywords": ["tennis", "atp", "wta", "wimbledon", "roland garros", "us open", "australian open"],
     },
+    "badminton": {
+        "label": "BADMINTON", "emoji": "🏸",
+        "bg_inner": (28, 122, 134), "bg_outer": (9, 34, 42),
+        "badge_fill": (24, 154, 156), "ring": (210, 250, 245), "pill_text": (175, 255, 235),
+        "keywords": ["badminton", "bwf"],
+    },
+    "volleyball": {
+        "label": "VOLLEYBALL", "emoji": "🏐",
+        "bg_inner": (46, 102, 168), "bg_outer": (14, 28, 54),
+        "badge_fill": (224, 178, 36), "ring": (245, 238, 190), "pill_text": (255, 232, 110),
+        "keywords": ["volleyball", "v-league", "fivb"],
+    },
+    "golf": {
+        "label": "GOLF", "emoji": "⛳",
+        "bg_inner": (28, 112, 64), "bg_outer": (9, 34, 22),
+        "badge_fill": (36, 148, 82), "ring": (225, 248, 210), "pill_text": (195, 255, 165),
+        "keywords": ["golf", "pga", "masters", "lpga"],
+    },
+    "boxing": {
+        "label": "BOXING", "emoji": "🥊",
+        "bg_inner": (146, 28, 52), "bg_outer": (26, 8, 18),
+        "badge_fill": (204, 34, 50), "ring": (245, 196, 64), "pill_text": (255, 206, 26),
+        "keywords": ["boxing", "ufc", "mma", "fight"],
+    },
     "wrestling": {
-        "label": "WRESTLING",
-        "emoji": "🥊",
-        "bg_inner": (146, 28, 52),
-        "bg_outer": (26, 8, 18),
-        "badge_fill": (204, 34, 50),
-        "ring": (245, 196, 64),
-        "pill_text": (255, 206, 26),
-        "keywords": ["wwe", "aew", "ufc", "mma", "wrestling", "raw", "smackdown", "nxt"],
+        "label": "WRESTLING", "emoji": "🤼",
+        "bg_inner": (128, 26, 48), "bg_outer": (24, 8, 16),
+        "badge_fill": (194, 32, 48), "ring": (245, 196, 64), "pill_text": (255, 206, 26),
+        "keywords": ["wwe", "aew", "wrestling", "raw", "smackdown", "nxt"],
+    },
+    "motorsport": {
+        "label": "MOTORSPORT", "emoji": "🏎️",
+        "bg_inner": (152, 26, 36), "bg_outer": (24, 10, 14),
+        "badge_fill": (214, 28, 42), "ring": (245, 245, 250), "pill_text": (255, 205, 90),
+        "keywords": ["f1", "formula 1", "motogp", "racing", "rally", "grand prix"],
+    },
+    "cycling": {
+        "label": "CYCLING", "emoji": "🚴",
+        "bg_inner": (46, 118, 148), "bg_outer": (14, 32, 48),
+        "badge_fill": (235, 178, 32), "ring": (240, 248, 255), "pill_text": (255, 224, 96),
+        "keywords": ["cycling", "tour de france"],
+    },
+    "swimming": {
+        "label": "AQUATICS", "emoji": "🏊",
+        "bg_inner": (22, 114, 168), "bg_outer": (8, 30, 56),
+        "badge_fill": (24, 152, 212), "ring": (190, 240, 255), "pill_text": (160, 240, 255),
+        "keywords": ["swimming", "aquatics", "diving"],
+    },
+    "archery": {
+        "label": "ARCHERY", "emoji": "🏹",
+        "bg_inner": (118, 66, 36), "bg_outer": (32, 18, 12),
+        "badge_fill": (196, 56, 44), "ring": (248, 220, 120), "pill_text": (255, 224, 110),
+        "keywords": ["archery", "shooting"],
+    },
+    "billiards": {
+        "label": "BILLIARDS", "emoji": "🎱",
+        "bg_inner": (22, 98, 72), "bg_outer": (8, 28, 22),
+        "badge_fill": (24, 28, 36), "ring": (240, 210, 90), "pill_text": (255, 224, 100),
+        "keywords": ["billiards", "snooker", "pool"],
     },
     "default": {
-        "label": "SPORTS",
-        "emoji": "🏏",
-        "bg_inner": (72, 76, 148),
-        "bg_outer": (16, 20, 46),
-        "badge_fill": (212, 36, 52),
-        "ring": (214, 184, 112),
-        "pill_text": (255, 206, 26),
+        "label": "SPORTS", "emoji": "🏆",
+        "bg_inner": (72, 76, 148), "bg_outer": (16, 20, 46),
+        "badge_fill": (212, 36, 52), "ring": (214, 184, 112), "pill_text": (255, 206, 26),
         "keywords": [],
     },
 }
@@ -180,11 +261,48 @@ def is_sports_entry(channel_name: str, title: str, category: str = "") -> bool:
     return any(kw in haystack for kw in SPORT_KEYWORDS)
 
 
+def detect_tournament(title: str, channel_name: str = ""):
+    haystack = f" {title} {channel_name} ".lower()
+    for code, label, fill, ring, patterns in TOURNAMENT_RULES:
+        if any(re.search(pat, haystack, flags=re.I) for pat in patterns):
+            return {"code": code, "label": label, "fill": fill, "ring": ring}
+    return None
+
+
 def detect_sport(title: str, channel_name: str = "") -> str:
     text = f" {title} {channel_name} ".lower()
-    for sport in ("cricket", "football", "kabaddi", "tennis", "wrestling"):
-        cfg = SPORT_THEMES[sport]
-        if any(kw in text for kw in cfg["keywords"]):
+    t = detect_tournament(title, channel_name)
+    if t:
+        t_code = t["code"]
+        if t_code in ("IPL", "WPL", "BBL", "PSL", "CPL"):
+            return "cricket"
+        if t_code in ("EPL", "UCL", "LALIGA", "SERIEA", "BUNDESLIGA", "MLS"):
+            return "football"
+        if t_code == "PKL":
+            return "kabaddi"
+        if t_code == "NBA":
+            return "basketball"
+        if t_code == "NFL":
+            return "rugby"
+        if t_code == "NHL":
+            return "hockey"
+        if t_code == "MLB":
+            return "baseball"
+        if t_code == "UFC":
+            return "boxing"
+        if t_code == "WWE":
+            return "wrestling"
+        if t_code in ("F1", "MOTOGP"):
+            return "motorsport"
+        if t_code in ("ATP", "WTA"):
+            return "tennis"
+        if t_code == "BWF":
+            return "badminton"
+
+    for sport, cfg in SPORT_THEMES.items():
+        if sport == "default":
+            continue
+        if any(re.search(rf"\b{re.escape(kw)}\b", text, flags=re.I) for kw in cfg["keywords"]):
             return sport
     return "default"
 
@@ -284,7 +402,60 @@ def make_radial_bg(size: int, sport: str, seed_text: str = "") -> Image.Image:
     return img.filter(ImageFilter.GaussianBlur(radius=2))
 
 
-def draw_sport_badge(draw: ImageDraw.ImageDraw, canvas: Image.Image, cx: int, cy: int, size: int, sport: str):
+def draw_square_tournament_card(
+    draw: ImageDraw.ImageDraw,
+    canvas: Image.Image,
+    cx: int,
+    cy: int,
+    box_size: int,
+    sport: str,
+    tournament: dict | None,
+):
+    cfg = SPORT_THEMES.get(sport, SPORT_THEMES["default"])
+    half = box_size // 2
+    x0, y0, x1, y1 = cx - half, cy - half, cx + half, cy + half
+
+    fill_rgb = tournament["fill"] if tournament else cfg["badge_fill"]
+    ring_rgb = tournament["ring"] if tournament else cfg["ring"]
+    badge_label = tournament["label"] if tournament else cfg["label"]
+
+    # Bada square emblem card (with outer glow/border)
+    draw.rounded_rectangle((x0 - 12, y0 - 12, x1 + 12, y1 + 12), radius=54, fill=(10, 14, 24, 180))
+    draw.rounded_rectangle((x0, y0, x1, y1), radius=46, fill=(*fill_rgb, 255), outline=(*ring_rgb, 255), width=10)
+
+    # Top LIVE tag inside square
+    tag_h = int(box_size * 0.14)
+    draw.rounded_rectangle((x0 + 24, y0 + 20, x0 + 180, y0 + 20 + tag_h), radius=18, fill=(216, 34, 48, 255))
+    lf = load_bold_font(int(tag_h * 0.56))
+    lb = draw.textbbox((0, 0), "LIVE", font=lf)
+    draw.text(
+        (x0 + 24 + (156 - (lb[2] - lb[0])) / 2, y0 + 20 + (tag_h - (lb[3] - lb[1])) / 2 - 2),
+        "LIVE", fill=(255, 255, 255, 255), font=lf,
+    )
+
+    # Sport emoji icon in center-top of square
+    emoji_size = int(box_size * 0.34)
+    emoji_img = fetch_emoji_image(cfg["emoji"], emoji_size)
+    if emoji_img is not None:
+        canvas.paste(emoji_img, (cx - emoji_size // 2, y0 + int(box_size * 0.20)), emoji_img)
+
+    # Big tournament/sport label at bottom of square
+    t_font, tb = fit_text_width(draw, badge_label, int(box_size * 0.86), int(box_size * 0.21), 34)
+    tx = cx - (tb[2] - tb[0]) / 2
+    ty = y1 - int(box_size * 0.26)
+    draw.text((tx + 3, ty + 4), badge_label, fill=(8, 12, 22, 190), font=t_font)
+    draw.text((tx, ty), badge_label, fill=(255, 255, 255, 255), font=t_font)
+
+
+def draw_sport_badge(
+    draw: ImageDraw.ImageDraw,
+    canvas: Image.Image,
+    cx: int,
+    cy: int,
+    size: int,
+    sport: str,
+    tournament: dict | None = None,
+):
     cfg = SPORT_THEMES.get(sport, SPORT_THEMES["default"])
     r = int(size * 0.165)
     ring_pad = 10
@@ -295,8 +466,8 @@ def draw_sport_badge(draw: ImageDraw.ImageDraw, canvas: Image.Image, cx: int, cy
     )
     draw.ellipse(
         (cx - r, cy - r, cx + r, cy + r),
-        fill=(*cfg["badge_fill"], 255),
-        outline=(*cfg["ring"], 255),
+        fill=(*(tournament["fill"] if tournament else cfg["badge_fill"]), 255),
+        outline=(*(tournament["ring"] if tournament else cfg["ring"]), 255),
         width=8,
     )
 
@@ -305,7 +476,7 @@ def draw_sport_badge(draw: ImageDraw.ImageDraw, canvas: Image.Image, cx: int, cy
     if emoji_img is not None:
         canvas.paste(emoji_img, (cx - emoji_size // 2, cy - emoji_size // 2), emoji_img)
 
-    pill_w, pill_h = int(size * 0.48), int(size * 0.082)
+    pill_w, pill_h = int(size * 0.54), int(size * 0.082)
     px0 = cx - pill_w // 2
     py0 = cy + r + int(size * 0.055)
     draw.rounded_rectangle(
@@ -316,7 +487,7 @@ def draw_sport_badge(draw: ImageDraw.ImageDraw, canvas: Image.Image, cx: int, cy
         width=4,
     )
 
-    live_w = int(pill_w * 0.30)
+    live_w = int(pill_w * 0.28)
     live_pad = 10
     lx0, ly0 = px0 + live_pad, py0 + live_pad
     lx1, ly1 = px0 + live_w, py0 + pill_h - live_pad
@@ -326,20 +497,15 @@ def draw_sport_badge(draw: ImageDraw.ImageDraw, canvas: Image.Image, cx: int, cy
     lb = draw.textbbox((0, 0), "LIVE", font=live_font)
     draw.text(
         (lx0 + ((lx1 - lx0) - (lb[2] - lb[0])) / 2, ly0 + ((ly1 - ly0) - (lb[3] - lb[1])) / 2 - 2),
-        "LIVE",
-        fill=(255, 255, 255, 255),
-        font=live_font,
+        "LIVE", fill=(255, 255, 255, 255), font=live_font,
     )
 
-    label_font = load_bold_font(int(pill_h * 0.44))
-    label = cfg["label"]
-    cb = draw.textbbox((0, 0), label, font=label_font)
+    label = tournament["label"] if tournament else cfg["label"]
+    label_font, cb = fit_text_width(draw, label, int(pill_w * 0.62), int(pill_h * 0.44), 20)
     rem_cx = (lx1 + (px0 + pill_w)) / 2
     draw.text(
         (rem_cx - (cb[2] - cb[0]) / 2, py0 + (pill_h - (cb[3] - cb[1])) / 2 - 2),
-        label,
-        fill=(*cfg["pill_text"], 255),
-        font=label_font,
+        label, fill=(*cfg["pill_text"], 255), font=label_font,
     )
 
 
@@ -365,9 +531,7 @@ def make_rounded_flag_with_shadow(flag: Image.Image, box_w: int, box_h: int) -> 
     border = Image.new("RGBA", (box_w, box_h), (0, 0, 0, 0))
     ImageDraw.Draw(border).rounded_rectangle(
         (border_w // 2, border_w // 2, box_w - border_w // 2, box_h - border_w // 2),
-        radius=radius,
-        outline=(245, 248, 255, 255),
-        width=border_w,
+        radius=radius, outline=(245, 248, 255, 255), width=border_w,
     )
     card = Image.alpha_composite(card, border)
 
@@ -385,14 +549,11 @@ def extract_teams(title: str):
     cleaned = re.sub(r"\[[^\]]*\]|\([^\)]*\)", " ", title)
     cleaned = re.sub(
         r"\b(live|hd|fhd|4k|t20|odi|test|match|stream|cricket|football|kabaddi|tennis|women|w|s-\d+)\b",
-        " ",
-        cleaned,
-        flags=re.I,
+        " ", cleaned, flags=re.I,
     )
     m = re.search(
         r"([a-zA-Z .'-]{2,25}?)\s+(?:vs?\.?|v|@|-|–|—)\s+([a-zA-Z .'-]{2,25})(?:\s|$|:|\|)",
-        cleaned,
-        flags=re.I,
+        cleaned, flags=re.I,
     )
     if not m:
         return None
@@ -420,6 +581,7 @@ def make_logo_filename(title: str, sport: str) -> str:
 
 def build_sport_logo(title: str, out_file: Path, channel_name: str = "", size: int = 1024) -> str:
     sport = detect_sport(title, channel_name)
+    tournament = detect_tournament(title, channel_name)
     canvas = make_radial_bg(size, sport, seed_text=f"{channel_name}|{title}")
     draw = ImageDraw.Draw(canvas)
 
@@ -427,20 +589,18 @@ def build_sport_logo(title: str, out_file: Path, channel_name: str = "", size: i
     cfg = SPORT_THEMES.get(sport, SPORT_THEMES["default"])
     draw.rounded_rectangle(
         (pad, pad, size - pad, size - pad),
-        radius=48,
-        outline=(*cfg["ring"], 220),
-        width=5,
+        radius=48, outline=(*cfg["ring"], 220), width=5,
     )
 
     teams = extract_teams(title)
     m1 = resolve_team(teams[0]) if teams else None
     m2 = resolve_team(teams[1]) if teams else None
 
-    if m1 and m2 and sport in ("cricket", "football", "kabaddi", "tennis", "wrestling"):
+    if m1 and m2 and sport in ("cricket", "football", "kabaddi", "tennis", "boxing", "wrestling", "hockey", "basketball"):
         try:
             f1 = fetch_flag(m1[0])
             f2 = fetch_flag(m2[0])
-            draw_sport_badge(draw, canvas, size // 2, int(size * 0.21), int(size * 0.72), sport)
+            draw_sport_badge(draw, canvas, size // 2, int(size * 0.21), int(size * 0.72), sport, tournament)
 
             vs_font = load_bold_font(int(size * 0.062))
             vs_bbox = draw.textbbox((0, 0), "VS", font=vs_font)
@@ -476,11 +636,13 @@ def build_sport_logo(title: str, out_file: Path, channel_name: str = "", size: i
         except Exception:
             pass
 
-    draw_sport_badge(draw, canvas, size // 2, int(size * 0.30), size, sport)
+    # Square tournament/sport emblem in center
+    draw_square_tournament_card(draw, canvas, size // 2, int(size * 0.41), int(size * 0.50), sport, tournament)
+
     clean_title = re.sub(r"\s+", " ", title).strip().upper()
-    font, bbox = fit_text_width(draw, clean_title, int(size * 0.86), 68, 34)
+    font, bbox = fit_text_width(draw, clean_title, int(size * 0.86), 64, 32)
     x = (size - (bbox[2] - bbox[0])) // 2
-    y = int(size * 0.80) - (bbox[3] - bbox[1]) // 2
+    y = int(size * 0.82) - (bbox[3] - bbox[1]) // 2
     draw.text((x + 4, y + 5), clean_title, fill=(8, 16, 32, 210), font=font)
     draw.text((x, y), clean_title, fill=(250, 252, 255, 255), font=font)
 
@@ -613,27 +775,16 @@ def find_matching_block(blocks: list[str], candidate_name: str, exclude_digital:
 def rewrite_m3u_block(block: str, clean_title: str, logo_url: str) -> str:
     modified = block.strip()
     modified = re.sub(
-        r'group-title="[^"]*"',
-        'group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨"',
-        modified,
-        count=1,
-        flags=re.IGNORECASE,
+        r'group-title="[^"]*"', 'group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨"',
+        modified, count=1, flags=re.IGNORECASE,
     )
     if re.search(r'tvg-logo="[^"]*"', modified, flags=re.IGNORECASE):
         modified = re.sub(
-            r'tvg-logo="[^"]*"',
-            f'tvg-logo="{logo_url}"',
-            modified,
-            count=1,
-            flags=re.IGNORECASE,
+            r'tvg-logo="[^"]*"', f'tvg-logo="{logo_url}"',
+            modified, count=1, flags=re.IGNORECASE,
         )
     else:
-        modified = re.sub(
-            r"^(#EXTINF:[^\r\n]*?)(,)",
-            rf'\1 tvg-logo="{logo_url}"\2',
-            modified,
-            count=1,
-        )
+        modified = re.sub(r"^(#EXTINF:[^\r\n]*?)(,)", rf'\1 tvg-logo="{logo_url}"\2', modified, count=1)
 
     first_nl = modified.find("\n")
     meta_line = modified[:first_nl] if first_nl != -1 else modified
@@ -677,7 +828,9 @@ def main():
 
     for item in channels_out:
         sport = detect_sport(item["title"], item["channel"])
-        filename = make_logo_filename(f"{item['channel']} {item['title']}", sport)
+        tournament = detect_tournament(item["title"], item["channel"])
+        tag = tournament["code"].lower() if tournament else sport
+        filename = make_logo_filename(f"{item['channel']} {item['title']}", tag)
         logo_file = LOGO_DIR / filename
 
         if not logo_file.exists():
@@ -691,6 +844,9 @@ def main():
             item["logo"] = f"{RAW_LOGO_BASE.rstrip('/')}/{urllib.parse.quote(filename)}"
         else:
             item["logo"] = ""
+
+        item["sport"] = sport
+        item["tournament"] = tournament["label"] if tournament else ""
 
         matched_block = None
         for pool in playlist_pools:
