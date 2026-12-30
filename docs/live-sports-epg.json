@@ -1,9 +1,11 @@
 {
-  "checkedAt_ist": "2026-12-31 04:14:54 AM IST",
+  "checkedAt_ist": "2026-12-31 04:27:53 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 90,
+  "liveChannelsCount": 88,
+  "m3uMatchedCount": 6,
+  "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz",
@@ -14,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 88,
+      "liveCount": 86,
       "error": null
     },
     {
@@ -33,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 115"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -69,723 +71,795 @@
   "channels": [
     {
       "channel": "[EPN2HAA] ESPN2 Argentina",
-      "logo": "http://dtil.tmsimg.com/assets/s17725_ll_h15_ac.png?w=360&h=270",
       "title": "Live: SportsCenter",
       "status": "live",
       "start_ist": "2026-12-31 03:40 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-epn2haa-espn2-argentina-live-sportscenter-f1eb8a344571.png",
+      "m3u_matched": false
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "logo": "http://dtil.tmsimg.com/assets/s100285_ll_h9_aa.png?w=360&h=270",
       "title": "Live: FS MMA",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/wrestling-fightno-fight-sports-live-fs-mma-1816a9b8bdfd.png",
+      "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "logo": "http://dtil.tmsimg.com/assets/s104931_ll_h9_aa.png?w=360&h=270",
       "title": "Live: FS MMA",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/wrestling-figsahd-fight-sports-hd-live-fs-mma-baa759f28e97.png",
+      "m3u_matched": false
     },
     {
       "channel": "[IVCVENE] IVC",
-      "logo": "http://dtil.tmsimg.com/assets/s97002_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Playtop",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-ivcvene-ivc-live-playtop-04607236dfae.png",
+      "m3u_matched": false
     },
     {
       "channel": "[TYC] TyC Sports",
-      "logo": "http://dtil.tmsimg.com/assets/GNLZZGG0034VR6Y.png?w=360&h=270",
       "title": "Live: Sportia",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 05:30 AM IST"
+      "stop_ist": "2026-12-31 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-tyc-tyc-sports-live-sportia-6967e2a8b672.png",
+      "m3u_matched": false
     },
     {
       "channel": "[USA] USA Network",
-      "logo": "http://dtil.tmsimg.com/assets/s11207_ll_h15_af.png?w=360&h=270",
       "title": "Live: Premier League Goal Zone",
       "status": "live",
       "start_ist": "2026-12-31 03:45 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-usa-usa-network-live-premier-league-goal-z-c07d01ea68ee.png",
+      "m3u_matched": false
     },
     {
       "channel": "ACC Network",
-      "logo": "http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-acc-network-live-college-basketball-1f42d7884cb3.png",
+      "m3u_matched": false
     },
     {
       "channel": "Big Ten Network HD",
-      "logo": "http://dtil.tmsimg.com/assets/s58321_ll_h15_ac.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-big-ten-network-hd-live-college-basketball-49a2eda7838f.png",
+      "m3u_matched": false
     },
     {
       "channel": "Big Ten Network Overflow",
-      "logo": "http://dtil.tmsimg.com/assets/s56783_ll_h15_ab.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-big-ten-network-overflow-live-college-bask-e75b37689707.png",
+      "m3u_matched": false
     },
     {
       "channel": "Big Ten Network Overflow HD",
-      "logo": "http://dtil.tmsimg.com/assets/s58321_ll_h15_ac.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-big-ten-network-overflow-hd-live-college-b-8af3cd1e6a1f.png",
+      "m3u_matched": false
     },
     {
       "channel": "CBS Sports HQ",
-      "logo": "http://dtil.tmsimg.com/assets/s108919_ll_h15_aa.png?w=360&h=270",
       "title": "Live: CBS Sports HQ Spotlight",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-cbs-sports-hq-live-cbs-sports-hq-spotlight-59ba10b85153.png",
+      "m3u_matched": false
     },
     {
       "channel": "ESPN",
-      "logo": "https://images.skyone.co.nz/contentful/dcojl03mw8gy/2fIOtL3s8jEH8xBYOrStcX/0073e945ae106236a808851818d2e723/ESPN.png",
       "title": "Live: NHL",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 05:00 AM IST"
+      "stop_ist": "2026-12-31 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-espn-live-nhl-bada4cb120ce.png",
+      "m3u_matched": false
     },
     {
       "channel": "ESPN Caribbean",
-      "logo": "https://cdn.tvpassport.com/image/show/960x540/v2/p186674_b_v11_ab.jpg",
       "title": "Live: SportsCenter",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-espn-caribbean-live-sportscenter-991758349488.png",
+      "m3u_matched": false
     },
     {
       "channel": "ESPN Deportes HD",
-      "logo": "http://dtil.tmsimg.com/assets/s71914_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Fútbol Americano Universitario",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
-      "stop_ist": "2026-12-31 05:00 AM IST"
+      "stop_ist": "2026-12-31 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-espn-deportes-hd-live-f-tbol-americano-uni-2a870440a82b.png",
+      "m3u_matched": false
     },
     {
       "channel": "ESPN HD",
-      "logo": "http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270",
       "title": "Live: College Football",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
-      "stop_ist": "2026-12-31 05:00 AM IST"
+      "stop_ist": "2026-12-31 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-espn-hd-live-college-football-dfd5f2129dc7.png",
+      "m3u_matched": false
     },
     {
       "channel": "ESPN MX",
-      "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s17725_h15_ac.png",
       "title": "Live: College Football",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
-      "stop_ist": "2026-12-31 05:00 AM IST"
+      "stop_ist": "2026-12-31 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-espn-mx-live-college-football-0b323bee953f.png",
+      "m3u_matched": false
     },
     {
       "channel": "ESPN2",
-      "logo": "https://images.skyone.co.nz/contentful/dcojl03mw8gy/3fTSsxpHHLRnEtSs4eTKtO/1ffb263a0e8e663feac0e11cda63c638/ESPN2.png",
       "title": "Live: College Football",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
-      "stop_ist": "2026-12-31 05:00 AM IST"
+      "stop_ist": "2026-12-31 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-espn2-live-college-football-97f2b9d91b6a.png",
+      "m3u_matched": false
     },
     {
       "channel": "ESPN2 HD",
-      "logo": "http://dtil.tmsimg.com/assets/s45507_ll_h15_aa.png?w=360&h=270",
       "title": "Live: SportsCenter",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-espn2-hd-live-sportscenter-40ab4baf5d49.png",
+      "m3u_matched": false
     },
     {
       "channel": "Fanduel Racing",
-      "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s32258_h15_ab.png",
       "title": "Live: Live Racing! Coast to Coast",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-fanduel-racing-live-live-racing-coast-to-c-55e7ffd3ff19.png",
+      "m3u_matched": false
     },
     {
       "channel": "Fox Sports More",
-      "logo": "https://imageresizer.static9.net.au/FtagBg3hNHW3PS05BxlcKboX-k4=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F63%2F86%2F27%2F06%2F7%2F638627067.png",
       "title": "LIVE: World Darts Championship - Day 17 Night Session",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-fox-sports-more-live-world-darts-champions-e3592a5e647a.png",
+      "m3u_matched": false
     },
     {
       "channel": "FS1 Fox Sports 1 HD",
-      "logo": "http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270",
       "title": "Live: First Things First: OT",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-fs1-fox-sports-1-hd-live-first-things-firs-9e70d32cfa00.png",
+      "m3u_matched": false
     },
     {
       "channel": "GAME 2",
-      "logo": "http://dtil.tmsimg.com/assets/s26198_ll_h15_ad.png?w=360&h=270",
       "title": "Live: NHL Hockey",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 05:30 AM IST"
+      "stop_ist": "2026-12-31 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-game-2-live-nhl-hockey-b43f774294de.png",
+      "m3u_matched": false
     },
     {
       "channel": "MASN - Mid Atlantic Sports Network",
-      "logo": "http://dtil.tmsimg.com/assets/GNLZZGG002QC97N.png?w=360&h=270",
       "title": "Live: Follow the Money",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 05:30 AM IST"
+      "stop_ist": "2026-12-31 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-masn-mid-atlantic-sports-network-live-foll-062f029a4600.png",
+      "m3u_matched": false
     },
     {
       "channel": "Monumental Sports Network HD",
-      "logo": "http://dtil.tmsimg.com/assets/s32537_ll_h15_ad.png?w=360&h=270",
       "title": "Live: NHL Hockey",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 05:00 AM IST"
+      "stop_ist": "2026-12-31 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-monumental-sports-network-hd-live-nhl-hock-3834a00912d2.png",
+      "m3u_matched": false
     },
     {
       "channel": "MS Sport",
-      "logo": "http://dtil.tmsimg.com/assets/s111692_ll_h15_ac.png?w=360&h=270",
       "title": "Live: IIHF U20 Eishockey-WM 2027",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
-      "stop_ist": "2026-12-31 07:05 AM IST"
+      "stop_ist": "2026-12-31 07:05 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-ms-sport-live-iihf-u20-eishockey-wm-2027-03b4daf790bf.png",
+      "m3u_matched": false
     },
     {
       "channel": "MSG Plus",
-      "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s11105_h15_ac.png",
       "title": "Live: NHL Hockey",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 05:00 AM IST"
+      "stop_ist": "2026-12-31 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-msg-plus-live-nhl-hockey-e70cf555fa49.png",
+      "m3u_matched": false
     },
     {
       "channel": "MSG Sportsnet Zone 1 HD",
-      "logo": "http://dtil.tmsimg.com/assets/s11105_ll_h15_ac.png?w=360&h=270",
       "title": "Live: NHL Hockey",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 05:00 AM IST"
+      "stop_ist": "2026-12-31 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-msg-sportsnet-zone-1-hd-live-nhl-hockey-4e36f62c7fd8.png",
+      "m3u_matched": false
     },
     {
       "channel": "NBA TV Canada HD",
-      "logo": "http://dtil.tmsimg.com/assets/GNLZZGG0033BE23.png?w=360&h=270",
       "title": "Live: NBA Today",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 05:30 AM IST"
+      "stop_ist": "2026-12-31 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-nba-tv-canada-hd-live-nba-today-aea33eaf4a00.png",
+      "m3u_matched": false
     },
     {
       "channel": "NBC Sports Boston HD",
-      "logo": "http://dtil.tmsimg.com/assets/s49198_ll_h15_ac.png?w=360&h=270",
       "title": "Live: Felger & Mazz Radio",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-nbc-sports-boston-hd-live-felger-mazz-radi-5d1bfff3bbce.png",
+      "m3u_matched": false
     },
     {
       "channel": "NBC Sports Boston Outer Market",
-      "logo": "http://dtil.tmsimg.com/assets/s11104_ll_h15_ac.png?w=360&h=270",
       "title": "Live: Felger & Mazz Radio",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-nbc-sports-boston-outer-market-live-felger-a986d921606c.png",
+      "m3u_matched": false
     },
     {
       "channel": "NBC Sports Philadelphia HD",
-      "logo": "http://dtil.tmsimg.com/assets/s32571_ll_h15_ac.png?w=360&h=270",
       "title": "Live: Unfiltered with Ricky Bo and Bill Colarulo",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-nbc-sports-philadelphia-hd-live-unfiltered-d65604dbe1e7.png",
+      "m3u_matched": false
     },
     {
       "channel": "NESN+ New England Sports Network Plus",
-      "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s63516_h15_ab.png",
       "title": "Live: Follow the Money",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 05:00 AM IST"
+      "stop_ist": "2026-12-31 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-nesn-new-england-sports-network-plus-live--24d5764fcb8d.png",
+      "m3u_matched": false
     },
     {
       "channel": "New England Sports Network HD",
-      "logo": "http://dtil.tmsimg.com/assets/s35038_ll_h15_ac.png?w=360&h=270",
       "title": "Live: Boston's Entered the Chat",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-new-england-sports-network-hd-live-boston--3276c16bd4b2.png",
+      "m3u_matched": false
     },
     {
       "channel": "NFL Network",
-      "logo": "https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/nfl_network_normal.png",
       "title": "Live: NFL Fantasy Live",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-nfl-network-live-nfl-fantasy-live-2cef03834ed4.png",
+      "m3u_matched": false
     },
     {
       "channel": "NHL Network HD",
-      "logo": "http://dtil.tmsimg.com/assets/s58690_ll_h15_ac.png?w=360&h=270",
       "title": "Live: 2027 IIHF World Junior Championship",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
-      "stop_ist": "2026-12-31 06:30 AM IST"
-    },
-    {
-      "channel": "Novasports Prime HD",
-      "logo": "https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/novaprime-normal.png",
-      "title": "Live: Playmakers",
-      "status": "live",
-      "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 04:15 AM IST"
+      "stop_ist": "2026-12-31 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-nhl-network-hd-live-2027-iihf-world-junior-317a3f3fc582.png",
+      "m3u_matched": false
     },
     {
       "channel": "Racing.com",
-      "logo": "https://imageresizer.static9.net.au/cG4xwjSyWXQkB5QretMn72K34tw=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F18%2F77%2F83%2F75%2F71%2F1877837571.png",
       "title": "LIVE: Giddy Up",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 05:20 AM IST"
+      "stop_ist": "2026-12-31 05:20 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-racing-com-live-giddy-up-f80bcc770092.png",
+      "m3u_matched": false
     },
     {
       "channel": "Ryz Sports Network",
-      "logo": "http://dtil.tmsimg.com/assets/s173352_ll_h15_aa.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-ryz-sports-network-live-college-basketball-b714827d7935.png",
+      "m3u_matched": false
     },
     {
       "channel": "Réseau des Sports (RDS)",
-      "logo": "http://dtil.tmsimg.com/assets/s15676_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Championnat mondial de hockey junior de l'IIHF 2027",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
-      "stop_ist": "2026-12-31 06:30 AM IST"
+      "stop_ist": "2026-12-31 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-r-seau-des-sports-rds-live-championnat-mon-de4f358720e3.png",
+      "m3u_matched": false
     },
     {
       "channel": "Réseau des Sports (RDS) HD",
-      "logo": "http://dtil.tmsimg.com/assets/s58592_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Championnat mondial de hockey junior de l'IIHF 2027",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
-      "stop_ist": "2026-12-31 06:30 AM IST"
+      "stop_ist": "2026-12-31 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-r-seau-des-sports-rds-hd-live-championnat--84e00c3e5f25.png",
+      "m3u_matched": false
     },
     {
       "channel": "SEC Network HD",
-      "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png",
       "title": "Live: The Paul Finebaum Show",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
-      "stop_ist": "2026-12-31 05:30 AM IST"
+      "stop_ist": "2026-12-31 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sec-network-hd-live-the-paul-finebaum-show-4101265c8c8d.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Racing 1",
-      "logo": "https://imageresizer.static9.net.au/9ZsNhlgUdNYizB_FS_sagbgr0OY=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F14%2F20%2F65%2F25%2F2%2F142065252.png",
       "title": "LIVE: Sky Racing 1 Race Morning",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 06:30 AM IST"
+      "stop_ist": "2026-12-31 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sky-racing-1-live-sky-racing-1-race-mornin-b885dc308cf3.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Racing 1.au",
-      "logo": "https://images.open-epg.com/x1130.png",
       "title": "LIVE: Sky Racing 1 Race Morning",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 06:30 AM IST"
+      "stop_ist": "2026-12-31 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sky-racing-1-au-live-sky-racing-1-race-mor-705fac97a7d2.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Racing 2",
-      "logo": "https://imageresizer.static9.net.au/vE1Zy0BV_j0L3S-9f6jh-7LxPiM=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F14%2F24%2F44%2F14%2F6%2F142444146.png",
       "title": "LIVE: Sky Racing 2 Race Morning",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 06:30 AM IST"
+      "stop_ist": "2026-12-31 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sky-racing-2-live-sky-racing-2-race-mornin-2c2cbe98149e.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Racing 2.au",
-      "logo": "https://images.open-epg.com/x1131.png",
       "title": "LIVE: Sky Racing 2 Race Morning",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 06:30 AM IST"
+      "stop_ist": "2026-12-31 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sky-racing-2-au-live-sky-racing-2-race-mor-33d8b1d3b46e.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sport 6",
-      "logo": "http://dtil.tmsimg.com/assets/GNLZZGG003FCJQK.png?w=360&h=270",
       "title": "Live: PL: Match of the Week: Die Analyse",
       "status": "live",
       "start_ist": "2026-12-31 03:45 AM IST",
-      "stop_ist": "2026-12-31 04:45 AM IST"
+      "stop_ist": "2026-12-31 04:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sky-sport-6-live-pl-match-of-the-week-die--d1c60539935f.png",
+      "m3u_matched": true
     },
     {
       "channel": "Sky Sport Austria 2 HD",
-      "logo": "http://dtil.tmsimg.com/assets/s111209_ll_h15_ab.png?w=360&h=270",
       "title": "Live: NHL",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 02:30 PM IST"
+      "stop_ist": "2026-12-31 02:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sky-sport-austria-2-hd-live-nhl-61c5540171bc.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sport UHD",
-      "logo": "http://dtil.tmsimg.com/assets/GNLZZGG003GCLC9.png?w=360&h=270",
       "title": "Live: PL: Match of the Week: Die Analyse",
       "status": "live",
       "start_ist": "2026-12-31 03:45 AM IST",
-      "stop_ist": "2026-12-31 04:45 AM IST"
+      "stop_ist": "2026-12-31 04:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sky-sport-uhd-live-pl-match-of-the-week-di-00ce6ec49150.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sports Cricket",
-      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34848345~~2FEP013520162062,imi:f0bfc1c407499f935c1ed58747de33905727dd8c/posterTile?imageVersion=zgPSqA&w=200",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
-      "stop_ist": "2026-12-31 04:45 AM IST"
+      "stop_ist": "2026-12-31 04:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/cricket-sky-sports-cricket-live-premier-league-e7b544541489.png",
+      "m3u_matched": true
     },
     {
       "channel": "Sky Sports Cricket HD",
-      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1257_f_new.png",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
-      "stop_ist": "2026-12-31 04:45 AM IST"
+      "stop_ist": "2026-12-31 04:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/cricket-sky-sports-cricket-hd-live-premier-league-176357fcdbad.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sports F1",
-      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34848494~~2FEP015001790609,imi:0ef9cc0aaa7aae7ffa94d09eebb2a74e494c1160/posterTile?imageVersion=G87NCA&w=200",
       "title": "Live: PDC World Darts Championship",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sky-sports-f1-live-pdc-world-darts-champio-e8f264f04e65.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sports F1 HD",
-      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1315_f_new.png",
       "title": "Live: PDC World Darts Championship",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sky-sports-f1-hd-live-pdc-world-darts-cham-e5518e913c5c.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sports Football",
-      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34848345~~2FEP013520162062,imi:7f4ae73abb81af1e9ddcfc730199e0f7e89f291f/posterTile?imageVersion=zgPSqA&w=200",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
-      "stop_ist": "2026-12-31 04:45 AM IST"
+      "stop_ist": "2026-12-31 04:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-sky-sports-football-live-premier-league-c96dbe921177.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sports Football HD",
-      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1241_f_new.png",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
-      "stop_ist": "2026-12-31 04:45 AM IST"
+      "stop_ist": "2026-12-31 04:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-sky-sports-football-hd-live-premier-league-55b2bae2ef9d.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sports Main Event",
-      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34848231~~2FEP013520162056,imi:e78f47176c85eea46fe26b7f7e5a118fd447d91a/posterTile?imageVersion=XONpWw&w=200",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
-      "stop_ist": "2026-12-31 04:45 AM IST"
+      "stop_ist": "2026-12-31 04:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-sky-sports-main-event-live-premier-league-124b0ab8a140.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sports Main Event HD",
-      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1253_f_new.png",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
-      "stop_ist": "2026-12-31 04:45 AM IST"
+      "stop_ist": "2026-12-31 04:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-sky-sports-main-event-hd-live-premier-leag-1638764ae164.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sports Plus",
-      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34848497~~2FEP015001790610,imi:1e82d55e99a268f0252601bc57dfc6da43def113/posterTile?imageVersion=IySsQQ&w=200",
       "title": "Live: PDC World Darts Championship",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sky-sports-plus-live-pdc-world-darts-champ-05f631f37093.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sports Plus HD",
-      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1246_f_new.png",
       "title": "Live: PDC World Darts Championship",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sky-sports-plus-hd-live-pdc-world-darts-ch-376693a57b5b.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sports Premier League",
-      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34848231~~2FEP013520162056,imi:f4950e49013abe17b40219b1d6db609cf25806e0/posterTile?imageVersion=XONpWw&w=200",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-30 11:30 PM IST",
-      "stop_ist": "2026-12-31 04:45 AM IST"
+      "stop_ist": "2026-12-31 04:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-sky-sports-premier-league-live-premier-lea-348a3cc18b5a.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sports Premier League HD",
-      "logo": "https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1256_f_new.png",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-30 11:30 PM IST",
-      "stop_ist": "2026-12-31 04:45 AM IST"
+      "stop_ist": "2026-12-31 04:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-sky-sports-premier-league-hd-live-premier--91a5e41b7ebe.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sports Ultra HD 1",
-      "logo": "https://staticqbr-prod-gb.gnp.cloud.virgintvgo.virginmedia.com/image-service/ImagesEPG/EventImages/sky-sports-uhd.png",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-30 11:30 PM IST",
-      "stop_ist": "2026-12-31 04:45 AM IST"
+      "stop_ist": "2026-12-31 04:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-sky-sports-ultra-hd-1-live-premier-league-f984dc3fab6f.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sky Sports Ultra HD 2",
-      "logo": "https://staticqbr-prod-gb.gnp.cloud.virgintvgo.virginmedia.com/image-service/ImagesEPG/EventImages/sky-sports-uhd.png",
       "title": "Live: Premier League",
       "status": "live",
       "start_ist": "2026-12-31 03:00 AM IST",
-      "stop_ist": "2026-12-31 04:45 AM IST"
+      "stop_ist": "2026-12-31 04:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-sky-sports-ultra-hd-2-live-premier-league-fd4bf8b68383.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sport 18 - myTeamTV",
-      "logo": "http://dtil.tmsimg.com/assets/s100582_ll_h15_ac.png?w=360&h=270",
       "title": "Live: IIHF U20 Eishockey-WM 2027",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
-      "stop_ist": "2026-12-31 07:10 AM IST"
+      "stop_ist": "2026-12-31 07:10 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sport-18-myteamtv-live-iihf-u20-eishockey--1d81a7907faa.png",
+      "m3u_matched": false
     },
     {
       "channel": "SPORT1",
-      "logo": "http://dtil.tmsimg.com/assets/s67214_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Darts",
       "status": "live",
       "start_ist": "2026-12-31 12:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sport1-live-darts-e0fd47936cc4.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sportsnet (Pacific)",
-      "logo": "http://dtil.tmsimg.com/assets/s18801_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sportsnet-pacific-live-real-kyper-bourne-a6599259b3aa.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sportsnet (Pacific) HD",
-      "logo": "http://dtil.tmsimg.com/assets/s61714_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sportsnet-pacific-hd-live-real-kyper-bourn-42ef0d2934d6.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sportsnet 360 HD",
-      "logo": "http://dtil.tmsimg.com/assets/s49952_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sportsnet-360-hd-live-real-kyper-bourne-8fb164e3df31.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sportsnet 4K",
-      "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s99158_h9_aa.png",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sportsnet-4k-live-real-kyper-bourne-cb40837ccda6.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sportsnet East",
-      "logo": "http://dtil.tmsimg.com/assets/s18798_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sportsnet-east-live-real-kyper-bourne-d2c7b9c5f864.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sportsnet East HD",
-      "logo": "http://dtil.tmsimg.com/assets/s62109_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sportsnet-east-hd-live-real-kyper-bourne-e4bbe3adad25.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sportsnet MST",
-      "logo": "http://dtil.tmsimg.com/assets/s18800_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sportsnet-mst-live-real-kyper-bourne-8d3328be43c0.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sportsnet Ontario HD",
-      "logo": "http://dtil.tmsimg.com/assets/s62111_ll_h15_ac.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sportsnet-ontario-hd-live-real-kyper-bourn-a57fe827bb42.png",
+      "m3u_matched": false
     },
     {
       "channel": "SportsNet Pittsburgh Plus",
-      "logo": "http://dtil.tmsimg.com/assets/s16590_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Follow the Money",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 05:30 AM IST"
+      "stop_ist": "2026-12-31 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sportsnet-pittsburgh-plus-live-follow-the--6097553c0d33.png",
+      "m3u_matched": false
     },
     {
       "channel": "Sportsnet West HD",
-      "logo": "http://dtil.tmsimg.com/assets/s61742_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Real Kyper & Bourne",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-sportsnet-west-hd-live-real-kyper-bourne-7d13f2600998.png",
+      "m3u_matched": false
     },
     {
       "channel": "truTV HD",
-      "logo": "http://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-trutv-hd-live-college-basketball-92cc59c76295.png",
+      "m3u_matched": false
     },
     {
       "channel": "truTV HD (Pacific)",
-      "logo": "http://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&h=270",
       "title": "Live: College Basketball",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-trutv-hd-pacific-live-college-basketball-124218d3bdb7.png",
+      "m3u_matched": false
     },
     {
       "channel": "TSN 1",
-      "logo": "http://dtil.tmsimg.com/assets/s11182_ll_h15_aa.png?w=360&h=270",
       "title": "Live: 2027 IIHF World Junior Championship",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
-      "stop_ist": "2026-12-31 06:30 AM IST"
+      "stop_ist": "2026-12-31 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-tsn-1-live-2027-iihf-world-junior-champion-34574bf76c21.png",
+      "m3u_matched": true
     },
     {
       "channel": "TSN 3",
-      "logo": "http://dtil.tmsimg.com/assets/s90118_ll_h15_aa.png?w=360&h=270",
       "title": "Live: College Football",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
-      "stop_ist": "2026-12-31 05:00 AM IST"
+      "stop_ist": "2026-12-31 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-tsn-3-live-college-football-68170550e332.png",
+      "m3u_matched": true
     },
     {
       "channel": "TSN 3 HD",
-      "logo": "http://dtil.tmsimg.com/assets/s90119_ll_h15_aa.png?w=360&h=270",
       "title": "Live: College Football",
       "status": "live",
       "start_ist": "2026-12-31 01:30 AM IST",
-      "stop_ist": "2026-12-31 05:00 AM IST"
+      "stop_ist": "2026-12-31 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-tsn-3-hd-live-college-football-2461f7a048dd.png",
+      "m3u_matched": false
     },
     {
       "channel": "TSN 4",
-      "logo": "http://dtil.tmsimg.com/assets/s90122_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Overdrive",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-tsn-4-live-overdrive-0f0c7ac105e9.png",
+      "m3u_matched": true
     },
     {
       "channel": "TSN 4 HD",
-      "logo": "http://dtil.tmsimg.com/assets/s90123_ll_h15_aa.png?w=360&h=270",
       "title": "Live: Overdrive",
       "status": "live",
       "start_ist": "2026-12-31 02:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-tsn-4-hd-live-overdrive-47d0c20adcef.png",
+      "m3u_matched": false
     },
     {
       "channel": "TSN 5",
-      "logo": "http://dtil.tmsimg.com/assets/s90124_ll_h15_aa.png?w=360&h=270",
       "title": "Live: 2027 IIHF World Junior Championship",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
-      "stop_ist": "2026-12-31 06:30 AM IST"
+      "stop_ist": "2026-12-31 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-tsn-5-live-2027-iihf-world-junior-champion-d6b3b617bade.png",
+      "m3u_matched": true
     },
     {
       "channel": "TSN 5 HD",
-      "logo": "http://dtil.tmsimg.com/assets/s90125_ll_h15_aa.png?w=360&h=270",
       "title": "Live: 2027 IIHF World Junior Championship",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
-      "stop_ist": "2026-12-31 06:30 AM IST"
+      "stop_ist": "2026-12-31 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-tsn-5-hd-live-2027-iihf-world-junior-champ-ee8471524677.png",
+      "m3u_matched": false
     },
     {
       "channel": "TSN HD",
-      "logo": "http://dtil.tmsimg.com/assets/s34313_ll_h15_ab.png?w=360&h=270",
       "title": "Live: 2027 IIHF World Junior Championship",
       "status": "live",
       "start_ist": "2026-12-31 04:00 AM IST",
-      "stop_ist": "2026-12-31 06:30 AM IST"
+      "stop_ist": "2026-12-31 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-tsn-hd-live-2027-iihf-world-junior-champio-81c850b37ed6.png",
+      "m3u_matched": false
     },
     {
       "channel": "TyC Sports Internacional USA",
-      "logo": "http://dtil.tmsimg.com/assets/GNLZZGG0034VR6Y.png?w=360&h=270",
       "title": "Live: Sportia",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 05:30 AM IST"
+      "stop_ist": "2026-12-31 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-tyc-sports-internacional-usa-live-sportia-f28ab39f71c3.png",
+      "m3u_matched": false
     },
     {
       "channel": "USA Network HD",
-      "logo": "http://dtil.tmsimg.com/assets/s58452_ll_h15_af.png?w=360&h=270",
       "title": "Live: Premier League Goal Zone",
       "status": "live",
       "start_ist": "2026-12-31 03:45 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-usa-network-hd-live-premier-league-goal-zo-9cc08dd2d83e.png",
+      "m3u_matched": false
     },
     {
       "channel": "USA Network HD (Pacific)",
-      "logo": "http://dtil.tmsimg.com/assets/s58452_ll_h15_af.png?w=360&h=270",
       "title": "Live: Premier League Goal Zone",
       "status": "live",
       "start_ist": "2026-12-31 03:45 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/football-usa-network-hd-pacific-live-premier-league-f1ad130ca40d.png",
+      "m3u_matched": false
     },
     {
       "channel": "VSIN Vegas Sports and Information Network",
-      "logo": "http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png",
       "title": "Live: VSIN's Follow the Money",
       "status": "live",
       "start_ist": "2026-12-31 03:30 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
-    },
-    {
-      "channel": "VTM 2",
-      "logo": "http://dtil.tmsimg.com/assets/s116031_ll_h15_ab.png?w=360&h=270",
-      "title": "Live: WK Darts 2027",
-      "status": "live",
-      "start_ist": "2026-12-31 12:30 AM IST",
-      "stop_ist": "2026-12-31 04:20 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-vsin-vegas-sports-and-information-network--06e28ea5f6bc.png",
+      "m3u_matched": false
     },
     {
       "channel": "WLUC-DT",
-      "logo": "http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270",
       "title": "Live: College Hockey",
       "status": "live",
       "start_ist": "2026-12-31 02:00 AM IST",
-      "stop_ist": "2026-12-31 04:30 AM IST"
+      "stop_ist": "2026-12-31 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/default-wluc-dt-live-college-hockey-654e911dc518.png",
+      "m3u_matched": false
     }
   ]
 }
