@@ -6,6 +6,7 @@ import re
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from urllib.parse import urljoin
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
@@ -63,6 +64,18 @@ def is_sports_entry(channel_name: str, title: str, category: str = "") -> bool:
     return any(kw in haystack for kw in SPORT_KEYWORDS)
 
 
+def extract_icon_url(elem: ET.Element, base_url: str) -> str:
+    icon = elem.find("icon")
+    if icon is None:
+        return ""
+    src = (icon.attrib.get("src") or icon.attrib.get("url") or "").strip()
+    if not src:
+        return ""
+    if src.startswith("//"):
+        return "https:" + src
+    return urljoin(base_url, src)
+
+
 def parse_xmltv_dt(raw: str):
     if not raw:
         return None
@@ -107,8 +120,12 @@ def parse_source(url: str, now_ist: datetime):
             if elem.tag == "channel":
                 cid = (elem.attrib.get("id") or "").strip()
                 dn = elem.findtext("display-name") or cid
+                logo = extract_icon_url(elem, url)
                 if cid:
-                    channels[cid] = clean_text(dn) or cid
+                    channels[cid] = {
+                        "name": clean_text(dn) or cid,
+                        "logo": logo,
+                    }
                 elem.clear()
 
             elif elem.tag == "programme":
@@ -119,7 +136,9 @@ def parse_source(url: str, now_ist: datetime):
                 if cid and start_dt and stop_dt and start_dt <= now_ist < stop_dt:
                     title = clean_text(elem.findtext("title") or "")
                     category = clean_text(elem.findtext("category") or "")
-                    ch_name = channels.get(cid) or cid
+                    ch_info = channels.get(cid) or {"name": cid, "logo": ""}
+                    ch_name = ch_info["name"]
+                    ch_logo = ch_info["logo"] or extract_icon_url(elem, url)
 
                     if (
                         title
@@ -131,6 +150,7 @@ def parse_source(url: str, now_ist: datetime):
                         key = norm_key or cid.lower()
                         live_items[key] = {
                             "channel": ch_name,
+                            "logo": ch_logo,
                             "title": title,
                             "status": "live",
                             "start_ist": start_dt.strftime("%Y-%m-%d %I:%M %p IST"),
@@ -158,6 +178,8 @@ def main():
             key = re.sub(r"[^a-z0-9]+", "", item["channel"].lower())
             if key not in merged:
                 merged[key] = item
+            elif not merged[key].get("logo") and item.get("logo"):
+                merged[key]["logo"] = item["logo"]
 
     channels_out = sorted(merged.values(), key=lambda x: x["channel"].lower())
 
