@@ -17,6 +17,7 @@ EPG_URLS = [
     "https://tinyurl.com/DrewLive002-epg",
     "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
     "https://avkb.short.gy/epg.xml.gz",
+    "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
 ]
 
 PLACEHOLDER_TITLES = {
@@ -55,7 +56,7 @@ def parse_xmltv_dt(raw: str):
         return None
 
 
-def download_bytes(url: str, timeout: int = 45) -> bytes:
+def download_bytes(url: str, timeout: int = 60) -> bytes:
     req = urllib.request.Request(
         url,
         headers={
