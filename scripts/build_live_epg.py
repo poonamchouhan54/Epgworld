@@ -28,6 +28,18 @@ EPG_URLS = [
     "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
 ]
 
+PLAYLIST_URLS = [
+    os.getenv("PLAYLIST_URL", "https://mainplaylist.poonamchouhan076.workers.dev/"),
+    os.getenv(
+        "SONY_PLAYLIST_URL",
+        "https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/refs/heads/main/sony.m3u",
+    ),
+    os.getenv(
+        "JIO_PLAYLIST_URL",
+        "https://raw.githubusercontent.com/Prtstream820894/Jio-tv-playlist/refs/heads/main/playlist.m3u",
+    ),
+]
+
 PLACEHOLDER_TITLES = {
     "the schedule is not available",
     "no schedule",
@@ -49,7 +61,6 @@ SPORT_KEYWORDS = (
     "mutv", "barca tv", "real madrid tv", "lfc tv",
 )
 
-# Sirf title ke aage (shuru mein) "live:" match karega
 LIVE_PREFIX_RE = re.compile(r"^live\s*:", re.IGNORECASE)
 DATE_RE = re.compile(r"^(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})\s*([+-]\d{4})?$")
 
@@ -160,6 +171,10 @@ def clean_text(val: str) -> str:
     return val
 
 
+def norm_text(s: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", s.lower())).strip()
+
+
 def is_sports_entry(channel_name: str, title: str, category: str = "") -> bool:
     haystack = f"{channel_name} {title} {category}".lower()
     return any(kw in haystack for kw in SPORT_KEYWORDS)
@@ -193,7 +208,7 @@ def fit_text_width(draw: ImageDraw.ImageDraw, text: str, max_w: int, start_size:
     return font, draw.textbbox((0, 0), text, font=font)
 
 
-def _fetch_bytes(url: str, timeout: int = 20) -> bytes:
+def _fetch_bytes(url: str, timeout: int = 25) -> bytes:
     req = urllib.request.Request(
         url,
         headers={
@@ -289,11 +304,6 @@ def draw_sport_badge(draw: ImageDraw.ImageDraw, canvas: Image.Image, cx: int, cy
     emoji_img = fetch_emoji_image(cfg["emoji"], emoji_size)
     if emoji_img is not None:
         canvas.paste(emoji_img, (cx - emoji_size // 2, cy - emoji_size // 2), emoji_img)
-    else:
-        f = load_bold_font(int(r * 0.72))
-        tag = cfg["label"][:2]
-        b = draw.textbbox((0, 0), tag, font=f)
-        draw.text((cx - (b[2] - b[0]) / 2, cy - (b[3] - b[1]) / 2 - 4), tag, fill=(255, 255, 255, 255), font=f)
 
     pill_w, pill_h = int(size * 0.48), int(size * 0.082)
     px0 = cx - pill_w // 2
@@ -564,6 +574,85 @@ def parse_source(url: str, now_ist: datetime):
     return meta, list(live_items.values())
 
 
+def parse_playlist_blocks(text: str) -> list[str]:
+    if not text:
+        return []
+    parts = re.split(r"(?=#EXTINF:)", text)
+    return [b.strip() for b in parts if b.strip().startswith("#EXTINF:")]
+
+
+def fetch_text_safe(url: str) -> str:
+    if not url:
+        return ""
+    try:
+        return _fetch_bytes(url, timeout=25).decode("utf-8", errors="ignore")
+    except Exception:
+        return ""
+
+
+def extract_extinf_name(block: str) -> str:
+    first_line = block.splitlines()[0] if block.splitlines() else ""
+    comma_idx = first_line.rfind(",")
+    return (first_line[comma_idx + 1 :] if comma_idx != -1 else first_line).strip()
+
+
+def find_matching_block(blocks: list[str], candidate_name: str, exclude_digital: bool = False):
+    norm_target = norm_text(candidate_name)
+    if not norm_target:
+        return None
+    for block in blocks:
+        ch_name = extract_extinf_name(block).lower()
+        if exclude_digital and "digital" in ch_name:
+            continue
+        norm_ch = norm_text(ch_name)
+        if norm_target == norm_ch or (len(norm_target) >= 5 and norm_target in norm_ch):
+            return block
+    return None
+
+
+def rewrite_m3u_block(block: str, clean_title: str, logo_url: str) -> str:
+    modified = block.strip()
+    modified = re.sub(
+        r'group-title="[^"]*"',
+        'group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨"',
+        modified,
+        count=1,
+        flags=re.IGNORECASE,
+    )
+    if re.search(r'tvg-logo="[^"]*"', modified, flags=re.IGNORECASE):
+        modified = re.sub(
+            r'tvg-logo="[^"]*"',
+            f'tvg-logo="{logo_url}"',
+            modified,
+            count=1,
+            flags=re.IGNORECASE,
+        )
+    else:
+        modified = re.sub(
+            r"^(#EXTINF:[^\r\n]*?)(,)",
+            rf'\1 tvg-logo="{logo_url}"\2',
+            modified,
+            count=1,
+        )
+
+    first_nl = modified.find("\n")
+    meta_line = modified[:first_nl] if first_nl != -1 else modified
+    rest = modified[len(meta_line) :]
+
+    comma_idx = meta_line.rfind(",")
+    logo_idx = meta_line.find("tvg-logo")
+    kodiprop_idx = meta_line.find("#KODIPROP")
+
+    if comma_idx != -1 and (logo_idx == -1 or comma_idx > logo_idx):
+        new_meta = meta_line[: comma_idx + 1] + clean_title
+    elif kodiprop_idx != -1:
+        new_meta = meta_line[:kodiprop_idx] + "," + clean_title + meta_line[kodiprop_idx:]
+    else:
+        new_meta = meta_line + "," + clean_title
+
+    return new_meta + rest
+
+
 def main():
     now_ist = datetime.now(IST)
     LOGO_DIR.mkdir(parents=True, exist_ok=True)
@@ -582,6 +671,10 @@ def main():
     channels_out = sorted(merged.values(), key=lambda x: x["channel"].lower())
     used_logos: set[str] = set()
 
+    playlist_pools = [parse_playlist_blocks(fetch_text_safe(u)) for u in PLAYLIST_URLS]
+    m3u_blocks = ["#EXTM3U"]
+    matched_m3u = 0
+
     for item in channels_out:
         sport = detect_sport(item["title"], item["channel"])
         filename = make_logo_filename(f"{item['channel']} {item['title']}", sport)
@@ -599,6 +692,21 @@ def main():
         else:
             item["logo"] = ""
 
+        matched_block = None
+        for pool in playlist_pools:
+            matched_block = find_matching_block(pool, item["channel"], exclude_digital=True) or find_matching_block(
+                pool, item["channel"], exclude_digital=False
+            )
+            if matched_block:
+                break
+
+        if matched_block and item["logo"]:
+            m3u_blocks.append(rewrite_m3u_block(matched_block, item["title"], item["logo"]))
+            item["m3u_matched"] = True
+            matched_m3u += 1
+        else:
+            item["m3u_matched"] = False
+
     cleanup_unused_logos(used_logos)
 
     os.makedirs("docs", exist_ok=True)
@@ -608,11 +716,16 @@ def main():
         "filter": "sports_only_and_title_starts_with_live_colon",
         "totalSources": len(EPG_URLS),
         "liveChannelsCount": len(channels_out),
+        "m3uMatchedCount": matched_m3u,
+        "m3uUrl": "docs/live-sports-epg.m3u",
         "sources": sources,
         "channels": channels_out,
     }
     with open("docs/live-sports-epg.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
+
+    with open("docs/live-sports-epg.m3u", "w", encoding="utf-8") as f:
+        f.write("\n\n".join(m3u_blocks) + "\n")
 
 
 if __name__ == "__main__":
