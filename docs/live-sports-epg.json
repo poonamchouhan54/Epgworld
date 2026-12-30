@@ -1,0 +1,701 @@
+{
+  "checkedAt_ist": "2026-12-31 04:10:22 AM IST",
+  "timezone": "Asia/Kolkata (UTC+05:30)",
+  "filter": "sports_only_and_title_starts_with_live_colon",
+  "totalSources": 10,
+  "liveChannelsCount": 90,
+  "sources": [
+    {
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz",
+      "status": "ok",
+      "liveCount": 0,
+      "error": null
+    },
+    {
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
+      "status": "ok",
+      "liveCount": 88,
+      "error": null
+    },
+    {
+      "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
+      "status": "ok",
+      "liveCount": 2,
+      "error": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/indonesia.xml",
+      "status": "ok",
+      "liveCount": 0,
+      "error": null
+    },
+    {
+      "url": "https://tinyurl.com/DrewLive002-epg",
+      "status": "error",
+      "liveCount": 0,
+      "error": "not well-formed (invalid token): line 9, column 139"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
+      "status": "ok",
+      "liveCount": 1,
+      "error": null
+    },
+    {
+      "url": "https://avkb.short.gy/tsepg.xml.gz",
+      "status": "ok",
+      "liveCount": 0,
+      "error": null
+    },
+    {
+      "url": "https://avkb.short.gy/epg.xml.gz",
+      "status": "ok",
+      "liveCount": 0,
+      "error": null
+    },
+    {
+      "url": "https://avkb.short.gy/jioepg.xml.gz",
+      "status": "ok",
+      "liveCount": 0,
+      "error": null
+    },
+    {
+      "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
+      "status": "ok",
+      "liveCount": 29,
+      "error": null
+    }
+  ],
+  "channels": [
+    {
+      "channel": "[EPN2HAA] ESPN2 Argentina",
+      "title": "Live: SportsCenter",
+      "status": "live",
+      "start_ist": "2026-12-31 03:40 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "[FIGHTNO] Fight Sports",
+      "title": "Live: FS MMA",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "[FIGSAHD] Fight Sports HD",
+      "title": "Live: FS MMA",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "[IVCVENE] IVC",
+      "title": "Live: Playtop",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "[TYC] TyC Sports",
+      "title": "Live: Sportia",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 05:30 AM IST"
+    },
+    {
+      "channel": "[USA] USA Network",
+      "title": "Live: Premier League Goal Zone",
+      "status": "live",
+      "start_ist": "2026-12-31 03:45 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "ACC Network",
+      "title": "Live: College Basketball",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Big Ten Network HD",
+      "title": "Live: College Basketball",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Big Ten Network Overflow",
+      "title": "Live: College Basketball",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Big Ten Network Overflow HD",
+      "title": "Live: College Basketball",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "CBS Sports HQ",
+      "title": "Live: CBS Sports HQ Spotlight",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "ESPN",
+      "title": "Live: NHL",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 05:00 AM IST"
+    },
+    {
+      "channel": "ESPN Caribbean",
+      "title": "Live: SportsCenter",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "ESPN Deportes HD",
+      "title": "Live: Fútbol Americano Universitario",
+      "status": "live",
+      "start_ist": "2026-12-31 01:30 AM IST",
+      "stop_ist": "2026-12-31 05:00 AM IST"
+    },
+    {
+      "channel": "ESPN HD",
+      "title": "Live: College Football",
+      "status": "live",
+      "start_ist": "2026-12-31 01:30 AM IST",
+      "stop_ist": "2026-12-31 05:00 AM IST"
+    },
+    {
+      "channel": "ESPN MX",
+      "title": "Live: College Football",
+      "status": "live",
+      "start_ist": "2026-12-31 01:30 AM IST",
+      "stop_ist": "2026-12-31 05:00 AM IST"
+    },
+    {
+      "channel": "ESPN2",
+      "title": "Live: College Football",
+      "status": "live",
+      "start_ist": "2026-12-31 01:30 AM IST",
+      "stop_ist": "2026-12-31 05:00 AM IST"
+    },
+    {
+      "channel": "ESPN2 HD",
+      "title": "Live: SportsCenter",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Fanduel Racing",
+      "title": "Live: Live Racing! Coast to Coast",
+      "status": "live",
+      "start_ist": "2026-12-31 01:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Fox Sports More",
+      "title": "LIVE: World Darts Championship - Day 17 Night Session",
+      "status": "live",
+      "start_ist": "2026-12-31 12:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "FS1 Fox Sports 1 HD",
+      "title": "Live: First Things First: OT",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "GAME 2",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 05:30 AM IST"
+    },
+    {
+      "channel": "MASN - Mid Atlantic Sports Network",
+      "title": "Live: Follow the Money",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 05:30 AM IST"
+    },
+    {
+      "channel": "Monumental Sports Network HD",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 05:00 AM IST"
+    },
+    {
+      "channel": "MS Sport",
+      "title": "Live: IIHF U20 Eishockey-WM 2027",
+      "status": "live",
+      "start_ist": "2026-12-31 04:00 AM IST",
+      "stop_ist": "2026-12-31 07:05 AM IST"
+    },
+    {
+      "channel": "MSG Plus",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 05:00 AM IST"
+    },
+    {
+      "channel": "MSG Sportsnet Zone 1 HD",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 05:00 AM IST"
+    },
+    {
+      "channel": "NBA TV Canada HD",
+      "title": "Live: NBA Today",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 05:30 AM IST"
+    },
+    {
+      "channel": "NBC Sports Boston HD",
+      "title": "Live: Felger & Mazz Radio",
+      "status": "live",
+      "start_ist": "2026-12-31 12:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "NBC Sports Boston Outer Market",
+      "title": "Live: Felger & Mazz Radio",
+      "status": "live",
+      "start_ist": "2026-12-31 12:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "NBC Sports Philadelphia HD",
+      "title": "Live: Unfiltered with Ricky Bo and Bill Colarulo",
+      "status": "live",
+      "start_ist": "2026-12-31 12:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "NESN+ New England Sports Network Plus",
+      "title": "Live: Follow the Money",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 05:00 AM IST"
+    },
+    {
+      "channel": "New England Sports Network HD",
+      "title": "Live: Boston's Entered the Chat",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "NFL Network",
+      "title": "Live: NFL Fantasy Live",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "NHL Network HD",
+      "title": "Live: 2027 IIHF World Junior Championship",
+      "status": "live",
+      "start_ist": "2026-12-31 04:00 AM IST",
+      "stop_ist": "2026-12-31 06:30 AM IST"
+    },
+    {
+      "channel": "Novasports Prime HD",
+      "title": "Live: Playmakers",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 04:15 AM IST"
+    },
+    {
+      "channel": "Racing.com",
+      "title": "LIVE: Giddy Up",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 05:20 AM IST"
+    },
+    {
+      "channel": "Ryz Sports Network",
+      "title": "Live: College Basketball",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Réseau des Sports (RDS)",
+      "title": "Live: Championnat mondial de hockey junior de l'IIHF 2027",
+      "status": "live",
+      "start_ist": "2026-12-31 04:00 AM IST",
+      "stop_ist": "2026-12-31 06:30 AM IST"
+    },
+    {
+      "channel": "Réseau des Sports (RDS) HD",
+      "title": "Live: Championnat mondial de hockey junior de l'IIHF 2027",
+      "status": "live",
+      "start_ist": "2026-12-31 04:00 AM IST",
+      "stop_ist": "2026-12-31 06:30 AM IST"
+    },
+    {
+      "channel": "SEC Network HD",
+      "title": "Live: The Paul Finebaum Show",
+      "status": "live",
+      "start_ist": "2026-12-31 01:30 AM IST",
+      "stop_ist": "2026-12-31 05:30 AM IST"
+    },
+    {
+      "channel": "Sky Racing 1",
+      "title": "LIVE: Sky Racing 1 Race Morning",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 06:30 AM IST"
+    },
+    {
+      "channel": "Sky Racing 1.au",
+      "title": "LIVE: Sky Racing 1 Race Morning",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 06:30 AM IST"
+    },
+    {
+      "channel": "Sky Racing 2",
+      "title": "LIVE: Sky Racing 2 Race Morning",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 06:30 AM IST"
+    },
+    {
+      "channel": "Sky Racing 2.au",
+      "title": "LIVE: Sky Racing 2 Race Morning",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 06:30 AM IST"
+    },
+    {
+      "channel": "Sky Sport 6",
+      "title": "Live: PL: Match of the Week: Die Analyse",
+      "status": "live",
+      "start_ist": "2026-12-31 03:45 AM IST",
+      "stop_ist": "2026-12-31 04:45 AM IST"
+    },
+    {
+      "channel": "Sky Sport Austria 2 HD",
+      "title": "Live: NHL",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 02:30 PM IST"
+    },
+    {
+      "channel": "Sky Sport UHD",
+      "title": "Live: PL: Match of the Week: Die Analyse",
+      "status": "live",
+      "start_ist": "2026-12-31 03:45 AM IST",
+      "stop_ist": "2026-12-31 04:45 AM IST"
+    },
+    {
+      "channel": "Sky Sports Cricket",
+      "title": "Live: Premier League",
+      "status": "live",
+      "start_ist": "2026-12-31 12:30 AM IST",
+      "stop_ist": "2026-12-31 04:45 AM IST"
+    },
+    {
+      "channel": "Sky Sports Cricket HD",
+      "title": "Live: Premier League",
+      "status": "live",
+      "start_ist": "2026-12-31 12:30 AM IST",
+      "stop_ist": "2026-12-31 04:45 AM IST"
+    },
+    {
+      "channel": "Sky Sports F1",
+      "title": "Live: PDC World Darts Championship",
+      "status": "live",
+      "start_ist": "2026-12-31 12:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Sky Sports F1 HD",
+      "title": "Live: PDC World Darts Championship",
+      "status": "live",
+      "start_ist": "2026-12-31 12:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Sky Sports Football",
+      "title": "Live: Premier League",
+      "status": "live",
+      "start_ist": "2026-12-31 03:00 AM IST",
+      "stop_ist": "2026-12-31 04:45 AM IST"
+    },
+    {
+      "channel": "Sky Sports Football HD",
+      "title": "Live: Premier League",
+      "status": "live",
+      "start_ist": "2026-12-31 03:00 AM IST",
+      "stop_ist": "2026-12-31 04:45 AM IST"
+    },
+    {
+      "channel": "Sky Sports Main Event",
+      "title": "Live: Premier League",
+      "status": "live",
+      "start_ist": "2026-12-31 03:00 AM IST",
+      "stop_ist": "2026-12-31 04:45 AM IST"
+    },
+    {
+      "channel": "Sky Sports Main Event HD",
+      "title": "Live: Premier League",
+      "status": "live",
+      "start_ist": "2026-12-31 03:00 AM IST",
+      "stop_ist": "2026-12-31 04:45 AM IST"
+    },
+    {
+      "channel": "Sky Sports Plus",
+      "title": "Live: PDC World Darts Championship",
+      "status": "live",
+      "start_ist": "2026-12-31 03:00 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Sky Sports Plus HD",
+      "title": "Live: PDC World Darts Championship",
+      "status": "live",
+      "start_ist": "2026-12-31 03:00 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Sky Sports Premier League",
+      "title": "Live: Premier League",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 PM IST",
+      "stop_ist": "2026-12-31 04:45 AM IST"
+    },
+    {
+      "channel": "Sky Sports Premier League HD",
+      "title": "Live: Premier League",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 PM IST",
+      "stop_ist": "2026-12-31 04:45 AM IST"
+    },
+    {
+      "channel": "Sky Sports Ultra HD 1",
+      "title": "Live: Premier League",
+      "status": "live",
+      "start_ist": "2026-12-30 11:30 PM IST",
+      "stop_ist": "2026-12-31 04:45 AM IST"
+    },
+    {
+      "channel": "Sky Sports Ultra HD 2",
+      "title": "Live: Premier League",
+      "status": "live",
+      "start_ist": "2026-12-31 03:00 AM IST",
+      "stop_ist": "2026-12-31 04:45 AM IST"
+    },
+    {
+      "channel": "Sport 18 - myTeamTV",
+      "title": "Live: IIHF U20 Eishockey-WM 2027",
+      "status": "live",
+      "start_ist": "2026-12-31 04:00 AM IST",
+      "stop_ist": "2026-12-31 07:10 AM IST"
+    },
+    {
+      "channel": "SPORT1",
+      "title": "Live: Darts",
+      "status": "live",
+      "start_ist": "2026-12-31 12:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Sportsnet (Pacific)",
+      "title": "Live: Real Kyper & Bourne",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Sportsnet (Pacific) HD",
+      "title": "Live: Real Kyper & Bourne",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Sportsnet 360 HD",
+      "title": "Live: Real Kyper & Bourne",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Sportsnet 4K",
+      "title": "Live: Real Kyper & Bourne",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Sportsnet East",
+      "title": "Live: Real Kyper & Bourne",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Sportsnet East HD",
+      "title": "Live: Real Kyper & Bourne",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Sportsnet MST",
+      "title": "Live: Real Kyper & Bourne",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "Sportsnet Ontario HD",
+      "title": "Live: Real Kyper & Bourne",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "SportsNet Pittsburgh Plus",
+      "title": "Live: Follow the Money",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 05:30 AM IST"
+    },
+    {
+      "channel": "Sportsnet West HD",
+      "title": "Live: Real Kyper & Bourne",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "truTV HD",
+      "title": "Live: College Basketball",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "truTV HD (Pacific)",
+      "title": "Live: College Basketball",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "TSN 1",
+      "title": "Live: 2027 IIHF World Junior Championship",
+      "status": "live",
+      "start_ist": "2026-12-31 04:00 AM IST",
+      "stop_ist": "2026-12-31 06:30 AM IST"
+    },
+    {
+      "channel": "TSN 3",
+      "title": "Live: College Football",
+      "status": "live",
+      "start_ist": "2026-12-31 01:30 AM IST",
+      "stop_ist": "2026-12-31 05:00 AM IST"
+    },
+    {
+      "channel": "TSN 3 HD",
+      "title": "Live: College Football",
+      "status": "live",
+      "start_ist": "2026-12-31 01:30 AM IST",
+      "stop_ist": "2026-12-31 05:00 AM IST"
+    },
+    {
+      "channel": "TSN 4",
+      "title": "Live: Overdrive",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "TSN 4 HD",
+      "title": "Live: Overdrive",
+      "status": "live",
+      "start_ist": "2026-12-31 02:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "TSN 5",
+      "title": "Live: 2027 IIHF World Junior Championship",
+      "status": "live",
+      "start_ist": "2026-12-31 04:00 AM IST",
+      "stop_ist": "2026-12-31 06:30 AM IST"
+    },
+    {
+      "channel": "TSN 5 HD",
+      "title": "Live: 2027 IIHF World Junior Championship",
+      "status": "live",
+      "start_ist": "2026-12-31 04:00 AM IST",
+      "stop_ist": "2026-12-31 06:30 AM IST"
+    },
+    {
+      "channel": "TSN HD",
+      "title": "Live: 2027 IIHF World Junior Championship",
+      "status": "live",
+      "start_ist": "2026-12-31 04:00 AM IST",
+      "stop_ist": "2026-12-31 06:30 AM IST"
+    },
+    {
+      "channel": "TyC Sports Internacional USA",
+      "title": "Live: Sportia",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 05:30 AM IST"
+    },
+    {
+      "channel": "USA Network HD",
+      "title": "Live: Premier League Goal Zone",
+      "status": "live",
+      "start_ist": "2026-12-31 03:45 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "USA Network HD (Pacific)",
+      "title": "Live: Premier League Goal Zone",
+      "status": "live",
+      "start_ist": "2026-12-31 03:45 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "VSIN Vegas Sports and Information Network",
+      "title": "Live: VSIN's Follow the Money",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    },
+    {
+      "channel": "VTM 2",
+      "title": "Live: WK Darts 2027",
+      "status": "live",
+      "start_ist": "2026-12-31 12:30 AM IST",
+      "stop_ist": "2026-12-31 04:20 AM IST"
+    },
+    {
+      "channel": "WLUC-DT",
+      "title": "Live: College Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 02:00 AM IST",
+      "stop_ist": "2026-12-31 04:30 AM IST"
+    }
+  ]
+}
