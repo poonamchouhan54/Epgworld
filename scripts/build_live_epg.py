@@ -25,8 +25,8 @@ PLACEHOLDER_TITLES = {
     "no information",
 }
 
-# Sirf title ke andar "Live", "LIVE:", "(L)", ya "[L]" check karega
-LIVE_TITLE_RE = re.compile(r"(\blive\b|\(l\)|\[l\])", re.IGNORECASE)
+# Sirf title ke aage (shuru mein) "live:" match karega
+LIVE_PREFIX_RE = re.compile(r"^live\s*:", re.IGNORECASE)
 
 DATE_RE = re.compile(r"^(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})\s*([+-]\d{4})?$")
 
@@ -97,11 +97,10 @@ def parse_source(url: str, now_ist: datetime):
                     title = clean_text(elem.findtext("title") or "")
                     ch_name = channels.get(cid) or cid
 
-                    # Sirf wahi jiske title mein Live / LIVE / (L) / [L] ho
                     if (
                         title
                         and title.lower() not in PLACEHOLDER_TITLES
-                        and LIVE_TITLE_RE.search(title)
+                        and LIVE_PREFIX_RE.match(title)
                     ):
                         norm_key = re.sub(r"[^a-z0-9]+", "", ch_name.lower())
                         key = norm_key or cid.lower()
@@ -141,7 +140,7 @@ def main():
     payload = {
         "checkedAt_ist": now_ist.strftime("%Y-%m-%d %I:%M:%S %p IST"),
         "timezone": "Asia/Kolkata (UTC+05:30)",
-        "filter": "title_contains_LIVE_only",
+        "filter": "title_starts_with_live_colon_only",
         "totalSources": len(EPG_URLS),
         "liveChannelsCount": len(channels_out),
         "sources": sources,
