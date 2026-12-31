@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2026-12-31 03:55:37 PM IST",
+  "checkedAt_ist": "2026-12-31 04:01:18 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 23,
-  "m3uMatchedCount": 2,
+  "liveChannelsCount": 22,
+  "m3uMatchedCount": 1,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 20,
+      "liveCount": 19,
       "error": null
     },
     {
@@ -103,17 +103,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "ESPN",
-      "title": "LIVE: NBL - New Zealand Breakers (Round 15) vs. Cairns Taipans",
-      "status": "live",
-      "start_ist": "2026-12-31 02:00 PM IST",
-      "stop_ist": "2026-12-31 04:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-nbl-new-zealand-breakers-rou-46daf6406d33.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
       "channel": "Fanduel Racing",
       "title": "Live: Live Racing! International",
       "status": "live",
@@ -137,11 +126,11 @@
     },
     {
       "channel": "NBC Sports Philadelphia HD",
-      "title": "Live: NBC10 News Today at 5A",
+      "title": "Live: NBC10 News Today at 5:30a",
       "status": "live",
-      "start_ist": "2026-12-31 03:30 PM IST",
-      "stop_ist": "2026-12-31 04:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-philadelphia-hd-live-nbc10--dcccbf28bb12.png",
+      "start_ist": "2026-12-31 04:00 PM IST",
+      "stop_ist": "2026-12-31 04:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-philadelphia-hd-live-nbc10--e045256b1163.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
