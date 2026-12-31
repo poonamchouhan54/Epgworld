@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 07:55:42 AM IST",
+  "checkedAt_ist": "2026-12-31 08:01:13 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 348,
+  "liveChannelsCount": 371,
   "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 346,
+      "liveCount": 369,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 140"
+      "error": "not well-formed (invalid token): line 9, column 127"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 298,
+      "liveCount": 314,
       "error": null
     }
   ],
@@ -82,22 +82,22 @@
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2026-12-31 07:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-knockouts-7abfc933e97c.png",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-sports-379058bf0d7b.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2026-12-31 07:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-knockouts-3d757f081f33.png",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-spo-7404c685ad92.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -293,8 +293,8 @@
       "channel": "ESPN HD",
       "title": "Live: College Basketball",
       "status": "live",
-      "start_ist": "2026-12-31 06:00 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-espn-hd-live-college-basketball-4f075e5e4604.png",
       "sport": "basketball",
       "tournament": "",
@@ -363,6 +363,17 @@
       "stop_ist": "2026-12-31 10:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-racing-live-live-racing-night--308f8e664cac.png",
       "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network West",
+      "title": "Live: Kings Live Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-west-live-kings-eb7d6fdc98f0.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -444,25 +455,47 @@
       "m3u_matched": false
     },
     {
+      "channel": "GAME 7",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 11:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-7-live-nhl-hockey-cf10afc3061d.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
       "channel": "GAME 8",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 11:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-8-live-nhl-hockey-27179e69cfef.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "GAME 9",
       "title": "Live: NHL Pregame",
       "status": "live",
-      "start_ist": "2026-12-31 07:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-8-live-nhl-pregame-47980788215d.png",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-9-live-nhl-pregame-be4fb2c4b545.png",
       "sport": "hockey",
       "tournament": "NHL",
       "m3u_matched": false
     },
     {
       "channel": "Gulf Coast Sports and Entertainment Network",
-      "title": "Live: NBA Basketball",
+      "title": "Live: Pelicans Post Game",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-gulf-coast-sports-and-entertainment-ne-6215c2d4d44f.png",
-      "sport": "basketball",
-      "tournament": "NBA",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-gulf-coast-sports-and-entertainment-ne-9a0df107c744.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -485,6 +518,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-k07uy-d-live-nba-basketball-69a9643973b3.png",
       "sport": "basketball",
       "tournament": "NBA",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K07ZC-D",
+      "title": "Live: Washington Sports Wrap",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k07zc-d-live-washington-sports-wrap-05e64876ced7.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -521,6 +565,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K14BF-D",
+      "title": "Live: Washington Sports Wrap",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k14bf-d-live-washington-sports-wrap-d9184e019ec3.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K14LF-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -539,6 +594,17 @@
       "stop_ist": "2026-12-31 08:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-k14lz-d-live-college-basketball-74344e9cb2d4.png",
       "sport": "basketball",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K15MI-D",
+      "title": "Live: Washington Sports Wrap",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k15mi-d-live-washington-sports-wrap-6d3fec02edd2.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -606,6 +672,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-k17gt-d-live-college-basketball-e4b45edd9fe0.png",
       "sport": "basketball",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K17HA-D",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k17ha-d-live-nhl-hockey-cc012de254ff.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -716,6 +793,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-k22cu-d-live-college-basketball-b3d609f3c92d.png",
       "sport": "basketball",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K22EY-D",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k22ey-d-live-nhl-hockey-376379ef1958.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -851,6 +939,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K26FV-D",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k26fv-d-live-nhl-hockey-0820316a7c38.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
       "channel": "K26JB-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -891,6 +990,50 @@
       "stop_ist": "2026-12-31 08:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-k27nx-d-live-college-basketball-860ed1b16894.png",
       "sport": "basketball",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K28KJ-D",
+      "title": "Live: Washington Sports Wrap",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k28kj-d-live-washington-sports-wrap-e2aacc6bbb5a.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K28MJ-D",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k28mj-d-live-nhl-hockey-e44c30e157ca.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K29AZ-D",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k29az-d-live-nhl-hockey-700488a8a4c1.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K29ED-D",
+      "title": "Live: Washington Sports Wrap",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k29ed-d-live-washington-sports-wrap-8df4118125e5.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -1071,6 +1214,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K34KE-D",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k34ke-d-live-nhl-hockey-7378713ac036.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
       "channel": "K35BW-D",
       "title": "Live: Women's College Basketball",
       "status": "live",
@@ -1160,13 +1314,13 @@
     },
     {
       "channel": "K41JQ-D",
-      "title": "Live: Seattle Kraken Pregame",
+      "title": "Live: NHL Hockey",
       "status": "live",
-      "start_ist": "2026-12-31 07:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k41jq-d-live-seattle-kraken-pregame-ec3b4d753093.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k41jq-d-live-nhl-hockey-0045d4f645df.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -1247,6 +1401,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K43NR-D",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k43nr-d-live-nhl-hockey-80730599abcf.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
       "channel": "K44DR-D",
       "title": "Live: NBA Basketball",
       "status": "live",
@@ -1299,6 +1464,28 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-k45li-d-live-nba-basketball-c7dfa7b51d56.png",
       "sport": "basketball",
       "tournament": "NBA",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K46AK-D",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k46ak-d-live-nhl-hockey-aea24211c41c.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K46FL-D",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k46fl-d-live-nhl-hockey-df75c3f9c363.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -1379,6 +1566,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K48MP-D",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k48mp-d-live-nhl-hockey-8ed78c7c8221.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
       "channel": "K49MB-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -1387,6 +1585,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-k49mb-d-live-college-basketball-3d2c3366d6e9.png",
       "sport": "basketball",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K50FD-D",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k50fd-d-live-nhl-hockey-2d20b1cfb059.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -1446,13 +1655,13 @@
     },
     {
       "channel": "KAMK-LD",
-      "title": "Live: Seattle Kraken Pregame",
+      "title": "Live: NHL Hockey",
       "status": "live",
-      "start_ist": "2026-12-31 07:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kamk-ld-live-seattle-kraken-pregame-b74b9de32bc5.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-kamk-ld-live-nhl-hockey-bede0bb4ce21.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -1522,6 +1731,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "KCPQ-DT",
+      "title": "Live: Washington Sports Wrap",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kcpq-dt-live-washington-sports-wrap-8bd34b5e4991.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KCPQ-LD",
+      "title": "Live: Washington Sports Wrap",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kcpq-ld-live-washington-sports-wrap-be25547ba583.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "KCWE-DT",
       "title": "Live: College Basketball",
       "status": "live",
@@ -1556,13 +1787,13 @@
     },
     {
       "channel": "KCWL-LD",
-      "title": "Live: NBA Basketball",
+      "title": "Live: Pelicans Post Game",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-kcwl-ld-live-nba-basketball-6bb40eb0db75.png",
-      "sport": "basketball",
-      "tournament": "NBA",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kcwl-ld-live-pelicans-post-game-66cbc24c6325.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -1643,6 +1874,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "KFXF-LD",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-kfxf-ld-live-nhl-hockey-937cc3aaa503.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
       "channel": "KGBT-DT",
       "title": "Live: College Basketball",
       "status": "live",
@@ -1651,6 +1893,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-kgbt-dt-live-college-basketball-df5b6826b7b4.png",
       "sport": "basketball",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KGW-DT",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-kgw-dt-live-nhl-hockey-9f0179334594.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -1772,6 +2025,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-kolo-dt3-live-college-basketball-c9c988b3939c.png",
       "sport": "basketball",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KONG-DT",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-kong-dt-live-nhl-hockey-6e07ce27ef53.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -2127,6 +2391,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "KZJO-DT",
+      "title": "Live: Washington Sports Wrap",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kzjo-dt-live-washington-sports-wrap-38a897a0fccf.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Magenta Sport 4",
       "title": "Live: Μπάσκετ: Φοίνιξ Σανς - Φιλαδέλφεια 76ερς",
       "status": "live",
@@ -2183,24 +2458,24 @@
     },
     {
       "channel": "MSG Plus (Zone 2)",
-      "title": "Live: NHL Hockey",
+      "title": "Live: Sabres Postgame",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-msg-plus-zone-2-live-nhl-hockey-3b43f4a275d3.png",
-      "sport": "hockey",
-      "tournament": "NHL",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-plus-zone-2-live-sabres-postgame-2fc82538fdb7.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "MSG Plus - Syracuse",
-      "title": "Live: NHL Hockey",
+      "title": "Live: Sabres Postgame",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-msg-plus-syracuse-live-nhl-hockey-935cada4dfe5.png",
-      "sport": "hockey",
-      "tournament": "NHL",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-plus-syracuse-live-sabres-postgame-c32ead405ed2.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -2238,46 +2513,13 @@
     },
     {
       "channel": "MSG Zone 3 HD",
-      "title": "Live: NHL Hockey",
+      "title": "Live: Sabres Postgame",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-msg-zone-3-hd-live-nhl-hockey-d3fc391ad1bd.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 1",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-1-live-nba-basketball-d92891f7f896.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 2",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-2-live-nba-basketball-790404139780.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 2 HD",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-2-hd-live-nba-basketba-961ef6031d9a.png",
-      "sport": "basketball",
-      "tournament": "NBA",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-zone-3-hd-live-sabres-postgame-c61d5c251710.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -2413,17 +2655,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "NBA League Pass/MLS Direct Kick HDTV",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-mls-direct-kick-hdtv-l-58953482862a.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
       "channel": "NBA TV HD",
       "title": "Live: NBA Basketball",
       "status": "live",
@@ -2507,6 +2738,17 @@
       "start_ist": "2026-12-31 05:30 AM IST",
       "stop_ist": "2026-12-31 08:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-nhl-centre-ice-hd-1-live-nhl-hockey-e598e79f7312.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NHL Centre Ice HD 2",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 11:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-nhl-centre-ice-hd-2-live-nhl-hockey-ccee9f475ec7.png",
       "sport": "hockey",
       "tournament": "NHL",
       "m3u_matched": false
@@ -2655,6 +2897,17 @@
       "m3u_matched": true
     },
     {
+      "channel": "Space City Home Network HD",
+      "title": "Live: Rockets Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-space-city-home-network-hd-live-rocket-4b4e1fcd7d89.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Spectrum News - (New York) Rochester STVA",
       "title": "Live: Buffalo End Zone Podcast",
       "status": "live",
@@ -2721,69 +2974,113 @@
       "m3u_matched": false
     },
     {
-      "channel": "Sportsnet East",
-      "title": "Live: NBA Basketball",
+      "channel": "Sportsnet (Pacific)",
+      "title": "Live: NHL Hockey",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-sportsnet-east-live-nba-basketball-e3b4f4567945.png",
-      "sport": "basketball",
-      "tournament": "NBA",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-sportsnet-pacific-live-nhl-hockey-e0575ef46b2e.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sportsnet (Pacific) HD",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-sportsnet-pacific-hd-live-nhl-hockey-8a2f7de311d6.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sportsnet 4K",
+      "title": "Live: Hockey Central Maple Leafs Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-sportsnet-4k-live-hockey-central-maple-54c0b5fad45b.png",
+      "sport": "hockey",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sportsnet East",
+      "title": "Live: Sportsnet Central",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-east-live-sportsnet-central-dc0c9ae1f036.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sportsnet East HD",
-      "title": "Live: NBA Basketball",
+      "title": "Live: Sportsnet Central",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-sportsnet-east-hd-live-nba-basketball-1041d04c3c63.png",
-      "sport": "basketball",
-      "tournament": "NBA",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-east-hd-live-sportsnet-centr-da06dda1e6a8.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sportsnet MST",
-      "title": "Live: NBA Basketball",
+      "title": "Live: Sportsnet Central",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-sportsnet-mst-live-nba-basketball-5c17d2da605f.png",
-      "sport": "basketball",
-      "tournament": "NBA",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-mst-live-sportsnet-central-2e7128f7ff11.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sportsnet One",
-      "title": "Live: NBA Basketball",
+      "title": "Live: Sportsnet Central",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-sportsnet-one-live-nba-basketball-41e5634b502c.png",
-      "sport": "basketball",
-      "tournament": "NBA",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-one-live-sportsnet-central-0d306f382362.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sportsnet One HD",
-      "title": "Live: NBA Basketball",
+      "title": "Live: Sportsnet Central",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-sportsnet-one-hd-live-nba-basketball-f42b0949ace6.png",
-      "sport": "basketball",
-      "tournament": "NBA",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-one-hd-live-sportsnet-centra-3128f88bfb83.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sportsnet Ontario HD",
+      "title": "Live: Hockey Central Maple Leafs Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-sportsnet-ontario-hd-live-hockey-centr-e80fda21efb7.png",
+      "sport": "hockey",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sportsnet West HD",
-      "title": "Live: NBA Basketball",
+      "title": "Live: Sportsnet Central",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-sportsnet-west-hd-live-nba-basketball-f6f7525cf0fa.png",
-      "sport": "basketball",
-      "tournament": "NBA",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-west-hd-live-sportsnet-centr-270e03a17b59.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -2927,17 +3224,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-tsn-hd-live-nba-basketball-fbec28e8f7ba.png",
       "sport": "basketball",
       "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TVA Sports HD",
-      "title": "Live: Hockey LHJMQ",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-tva-sports-hd-live-hockey-lhjmq-2d6cce6fb315.png",
-      "sport": "hockey",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -3305,35 +3591,35 @@
     },
     {
       "channel": "WHDN-CD",
-      "title": "Live: NHL Hockey",
+      "title": "Live: Florida Panther Hockey Postgame",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-whdn-cd-live-nhl-hockey-a8bc077daa0b.png",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-whdn-cd-live-florida-panther-hockey-po-37f09723d9c4.png",
       "sport": "hockey",
-      "tournament": "NHL",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "WHDT-DT",
-      "title": "Live: NHL Hockey",
+      "title": "Live: Florida Panther Hockey Postgame",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-whdt-dt-live-nhl-hockey-ab68cb11639c.png",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-whdt-dt-live-florida-panther-hockey-po-a0610edde8f5.png",
       "sport": "hockey",
-      "tournament": "NHL",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "WHDT-LD",
-      "title": "Live: NHL Hockey",
+      "title": "Live: Florida Panther Hockey Postgame",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-whdt-ld-live-nhl-hockey-430101911d05.png",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-whdt-ld-live-florida-panther-hockey-po-a618ac134991.png",
       "sport": "hockey",
-      "tournament": "NHL",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -3488,17 +3774,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-wlvi-dt-live-college-basketball-6525b99538dc.png",
       "sport": "basketball",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WMYD-DT",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wmyd-dt-live-nba-basketball-0c56e53ab558.png",
-      "sport": "basketball",
-      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -3667,17 +3942,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "WSFL-DT",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-wsfl-dt-live-nhl-hockey-a8cdc8c37d7a.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "WSLN-DT",
       "title": "Live: College Basketball",
       "status": "live",
@@ -3708,17 +3972,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-wswb-dt-live-college-basketball-7fcd5e679730.png",
       "sport": "basketball",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WSYM-DT",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wsym-dt-live-nba-basketball-6dc5a433dd5c.png",
-      "sport": "basketball",
-      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -3800,24 +4053,24 @@
     },
     {
       "channel": "WVUE-DT",
-      "title": "Live: NBA Basketball",
+      "title": "Live: NBA Pelicans Post Game",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wvue-dt-live-nba-basketball-4b116ecbd352.png",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wvue-dt-live-nba-pelicans-post-game-522bf6299e1c.png",
       "sport": "basketball",
       "tournament": "NBA",
       "m3u_matched": false
     },
     {
       "channel": "WVUE-DT3",
-      "title": "Live: NBA Basketball",
+      "title": "Live: Pelicans Post Game",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wvue-dt3-live-nba-basketball-a881b09a3e10.png",
-      "sport": "basketball",
-      "tournament": "NBA",
+      "start_ist": "2026-12-31 08:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wvue-dt3-live-pelicans-post-game-79381b70cdcb.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
