@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 03:25:41 PM IST",
+  "checkedAt_ist": "2026-12-31 03:31:27 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 21,
+  "liveChannelsCount": 24,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 17,
+      "liveCount": 21,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 5,
+      "liveCount": 4,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 142"
+      "error": "not well-formed (invalid token): line 9, column 150"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,30 +64,41 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 1,
+      "liveCount": 2,
       "error": null
     }
   ],
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Wide World of Fights",
+      "title": "Live: Mega Fights in 60",
       "status": "live",
-      "start_ist": "2026-12-31 03:00 PM IST",
-      "stop_ist": "2026-12-31 03:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-wide-world-o-e3def2c152f7.png",
+      "start_ist": "2026-12-31 03:30 PM IST",
+      "stop_ist": "2026-12-31 04:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-mega-fights--aa5e7c93e094.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Wide World of Fights",
+      "title": "Live: Mega Fights in 60",
       "status": "live",
-      "start_ist": "2026-12-31 03:00 PM IST",
-      "stop_ist": "2026-12-31 03:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-wide-worl-80516e788713.png",
+      "start_ist": "2026-12-31 03:30 PM IST",
+      "stop_ist": "2026-12-31 04:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-mega-figh-4a096a82ded8.png",
       "sport": "boxing",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[RAIDUE] Rai 2",
+      "title": "Live: Tg Sport",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 PM IST",
+      "stop_ist": "2026-12-31 03:40 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-raidue-rai-2-live-tg-sport-3d2b5708e90a.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -101,17 +112,6 @@
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
-    },
-    {
-      "channel": "ESPN2",
-      "title": "LIVE: WNBL - Bendigo Spirit vs. Townsville Fire",
-      "status": "live",
-      "start_ist": "2026-12-31 01:30 PM IST",
-      "stop_ist": "2026-12-31 03:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-live-wnbl-bendigo-spirit-vs-town-bb5155280bd0.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
     },
     {
       "channel": "Fanduel Racing",
@@ -133,6 +133,28 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-fox-cricket-live-bbl-strikers-v-stars-0d4cd78a1d1e.png",
       "sport": "cricket",
       "tournament": "BBL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NBC Sports Philadelphia HD",
+      "title": "Live: NBC10 News Today at 5A",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 PM IST",
+      "stop_ist": "2026-12-31 04:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-philadelphia-hd-live-nbc10--dcccbf28bb12.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Rai 2 HD",
+      "title": "Live: Tg Sport",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 PM IST",
+      "stop_ist": "2026-12-31 03:40 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rai-2-hd-live-tg-sport-2850d1bd6775.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -246,6 +268,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "SkySp News HD",
+      "title": "Live: Sky Sports FC",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 PM IST",
+      "stop_ist": "2026-12-31 04:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-skysp-news-hd-live-sky-sports-fc-5b95d450e1e0.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "SkySp PL HD",
+      "title": "Live: Sky Sports FC",
+      "status": "live",
+      "start_ist": "2026-12-31 03:30 PM IST",
+      "stop_ist": "2026-12-31 04:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-skysp-pl-hd-live-sky-sports-fc-bc888af4c898.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "The Fight Network",
       "title": "Live: Super RIZIN 5",
       "status": "live",
@@ -268,23 +312,12 @@
       "m3u_matched": false
     },
     {
-      "channel": "TNT Sports 1 HD",
-      "title": "Live: A-League Men",
+      "channel": "Virgin Radio",
+      "title": "Live: Gemma Cairney",
       "status": "live",
-      "start_ist": "2026-12-31 01:30 PM IST",
-      "stop_ist": "2026-12-31 03:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-a-league-men-419f9fe6544d.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 1.uk",
-      "title": "Live: CC Mariners v Melbourne City",
-      "status": "live",
-      "start_ist": "2026-12-31 01:30 PM IST",
-      "stop_ist": "2026-12-31 03:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-uk-live-cc-mariners-v-mel-abd32a430f4e.png",
+      "start_ist": "2026-12-31 03:30 PM IST",
+      "stop_ist": "2026-12-31 07:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-virgin-radio-live-gemma-cairney-8dce8c55e83f.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
