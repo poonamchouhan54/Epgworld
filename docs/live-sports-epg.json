@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 12:55:42 PM IST",
+  "checkedAt_ist": "2026-12-31 01:01:23 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 19,
+  "liveChannelsCount": 13,
   "m3uMatchedCount": 1,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 17,
+      "liveCount": 11,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 142"
+      "error": "not well-formed (invalid token): line 9, column 139"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -176,72 +176,6 @@
       "stop_ist": "2026-12-31 06:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-race-092ef2981117.png",
       "sport": "motorsport",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet (Pacific)",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2026-12-31 12:30 PM IST",
-      "stop_ist": "2026-12-31 01:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-pacific-live-sportsnet-centr-6ad9e2af3d21.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet (Pacific) HD",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2026-12-31 12:30 PM IST",
-      "stop_ist": "2026-12-31 01:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-pacific-hd-live-sportsnet-ce-f7763da0cfcc.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet 4K",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2026-12-31 12:30 PM IST",
-      "stop_ist": "2026-12-31 01:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-4k-live-sportsnet-central-f5874033b84b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet MST",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2026-12-31 12:30 PM IST",
-      "stop_ist": "2026-12-31 01:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-mst-live-sportsnet-central-2e7128f7ff11.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet Ontario HD",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2026-12-31 12:30 PM IST",
-      "stop_ist": "2026-12-31 01:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-ontario-hd-live-sportsnet-ce-c62ae916761d.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet West HD",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2026-12-31 12:30 PM IST",
-      "stop_ist": "2026-12-31 01:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-west-hd-live-sportsnet-centr-270e03a17b59.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
