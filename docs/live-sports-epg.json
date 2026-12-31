@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 05:25:41 PM IST",
+  "checkedAt_ist": "2026-12-31 05:31:28 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 38,
+  "liveChannelsCount": 72,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 32,
+      "liveCount": 68,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 6,
+      "liveCount": 4,
       "error": null
     },
     {
@@ -64,11 +64,22 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 10,
+      "liveCount": 16,
       "error": null
     }
   ],
   "channels": [
+    {
+      "channel": "[ATGLIVE] ATG Live",
+      "title": "Live: V75 Direkt",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 10:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-atglive-atg-live-live-v75-direkt-120860444851.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
     {
       "channel": "[FIGHTNO] Fight Sports",
       "title": "Live: World Class Championship Boxing",
@@ -88,6 +99,17 @@
       "stop_ist": "2026-12-31 06:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-world-cla-f085bb59ad66.png",
       "sport": "boxing",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[TV12HD] TV12 HD",
+      "title": "Live: V75 Direkt",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 10:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tv12hd-tv12-hd-live-v75-direkt-42cef9f0d340.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -120,6 +142,28 @@
       "start_ist": "2026-12-31 05:00 PM IST",
       "stop_ist": "2026-12-31 05:45 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-equtv-live-equtv-mattina-4a0e357b6e51.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ESPN HD",
+      "title": "Live: SportsCenter",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-sportscenter-9050107cb102.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ESPN2 HD",
+      "title": "Live: Unsportsmanlike with Evan, Canty and Michelle",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-hd-live-unsportsmanlike-with-eva-af6e67d8aa14.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -165,6 +209,336 @@
       "stop_ist": "2026-12-31 10:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-racing-live-live-racing-intern-0142c7277817.png",
       "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports  - Tennessee East",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-tennessee-east-live-vsi-81bcc387d953.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Indiana",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-indiana-live-vsin-by-th-cd4eec7c82cd.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Midwest - Kansas City",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-midwest-kansas-city-liv-d609212689b4.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Midwest - Kansas State",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-midwest-kansas-state-li-eebba7dd5561.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-live-vsin-by-th-78cb4876cbbf.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Detroit Extra",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-detroit-extra-l-43ad0ab9293b.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Detroit HD",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-detroit-hd-live-5eeeab3b4c48.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Florida",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-florida-live-vs-b3223dfa23a2.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Florida - North Florida",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-florida-north-f-300aedac900f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Florida - North Florida HD",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-florida-north-f-e9d4bbe354d6.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Florida 2",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-florida-2-live--008bc4a8320b.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Midwest St. Louis",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-midwest-st-loui-d9b88be84f0c.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Ohio - Cincinnati",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-ohio-cincinnati-be6247632705.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Ohio - Cleveland",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-ohio-cleveland--9c92b7501e2f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Oklahoma",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-oklahoma-live-v-a48801e7009a.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Southeast",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-southeast-live--a384d70ebc92.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Southwest",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-southwest-live--e25ff44316b8.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Southwest - San Antonio",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-southwest-san-a-fe8704e21bbe.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Southwest HD OK2 HD",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-southwest-hd-ok-9cebf9e5c400.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network Southwest- OK2",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-southwest-ok2-l-404d3296497c.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network West",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-west-live-vsin--c3211a12dde3.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports New Orleans",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-new-orleans-live-vsin-b-94be3c6a922f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Ohio - Cincinnati HD",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-ohio-cincinnati-hd-live-3ec378fd11ab.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Ohio - Cleveland HD",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-ohio-cleveland-hd-live--c6b45d234c84.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Southeast - Georgia",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-southeast-georgia-live--60d0966dcbe9.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Southeast - North Carolina",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-southeast-north-carolin-739c09baf847.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Southeast - South Carolina",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-southeast-south-carolin-cda370894e01.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Southeast - Tennessee Nashville",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-southeast-tennessee-nas-6f571e9cd4c7.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Southwest - Houston",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-southwest-houston-live--7d883cf673f5.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MASN - Mid Atlantic Sports Network",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-masn-mid-atlantic-sports-network-live--c86adc9d601c.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -246,12 +620,23 @@
       "m3u_matched": false
     },
     {
-      "channel": "NBC Sports Philadelphia HD",
-      "title": "Live: NBC10 News Today at 6a",
+      "channel": "NBC Sports Now",
+      "title": "Live: PFT Live",
       "status": "live",
-      "start_ist": "2026-12-31 04:30 PM IST",
-      "stop_ist": "2026-12-31 05:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-philadelphia-hd-live-nbc10--586253dc593d.png",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 07:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-now-live-pft-live-5782c8b6e6d0.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NESN+ New England Sports Network Plus",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nesn-new-england-sports-network-plus-l-cb96df5dc923.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -264,6 +649,17 @@
       "stop_ist": "2026-12-31 06:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-next-level-sports-hd-live-street-crick-88d124ae12e0.png",
       "sport": "cricket",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Racing UK",
+      "title": "Live: Racing",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 09:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-racing-uk-live-racing-7c541218244c.png",
+      "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
@@ -323,50 +719,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Sky Sports 5",
-      "title": "Live: Ref Watch",
-      "status": "live",
-      "start_ist": "2026-12-31 04:30 PM IST",
-      "stop_ist": "2026-12-31 05:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-5-live-ref-watch-197588df5e25.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sky Sports News",
-      "title": "Live: Ref Watch",
-      "status": "live",
-      "start_ist": "2026-12-31 04:30 PM IST",
-      "stop_ist": "2026-12-31 05:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-news-live-ref-watch-99d9a73b00b6.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sky Sports News.uk",
-      "title": "Live: Ref Watch",
-      "status": "live",
-      "start_ist": "2026-12-31 04:30 PM IST",
-      "stop_ist": "2026-12-31 05:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-news-uk-live-ref-watch-4c554ddfbb4e.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sky Sports Premier League.uk",
-      "title": "Live: Ref Watch",
-      "status": "live",
-      "start_ist": "2026-12-31 04:30 PM IST",
-      "stop_ist": "2026-12-31 05:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-sky-sports-premier-league-uk-live-ref--9109a0021a13.png",
-      "sport": "soccer",
-      "tournament": "EPL",
-      "m3u_matched": false
-    },
-    {
       "channel": "Sky Sports Racing HD",
       "title": "Live: Raceday",
       "status": "live",
@@ -378,34 +730,45 @@
       "m3u_matched": true
     },
     {
-      "channel": "SkySp News HD",
-      "title": "Live: Ref Watch",
-      "status": "live",
-      "start_ist": "2026-12-31 04:30 PM IST",
-      "stop_ist": "2026-12-31 05:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-skysp-news-hd-live-ref-watch-c11c42549e4d.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "SkySp PL HD",
-      "title": "Live: Ref Watch",
-      "status": "live",
-      "start_ist": "2026-12-31 04:30 PM IST",
-      "stop_ist": "2026-12-31 05:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-skysp-pl-hd-live-ref-watch-e5ca83cdd233.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Sport 1 - myTeamTV",
       "title": "Live: DEL",
       "status": "live",
       "start_ist": "2026-12-31 05:15 PM IST",
       "stop_ist": "2026-12-31 09:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sport-1-myteamtv-live-del-456d24f43958.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sportsnet 360 HD",
+      "title": "Live: By the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-360-hd-live-by-the-books-6d89565c62db.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "SportsNet Pittsburgh Plus",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-pittsburgh-plus-live-vsin-by-fa2fc5e7901f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TF1 HD",
+      "title": "Live: Le journal de 13h",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 06:20 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tf1-hd-live-le-journal-de-13h-e17f07e95f94.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -472,6 +835,17 @@
       "start_ist": "2026-12-31 03:30 PM IST",
       "stop_ist": "2026-12-31 07:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-virgin-radio-live-gemma-cairney-8dce8c55e83f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "VSIN Vegas Sports and Information Network",
+      "title": "Live: VSiN by the Books",
+      "status": "live",
+      "start_ist": "2026-12-31 05:30 PM IST",
+      "stop_ist": "2026-12-31 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-b41e660ae811.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
