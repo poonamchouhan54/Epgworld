@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 06:20:55 PM IST",
+  "checkedAt_ist": "2026-12-31 06:25:44 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 69,
+  "liveChannelsCount": 71,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 65,
+      "liveCount": 67,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 140"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -109,6 +109,17 @@
       "start_ist": "2026-12-31 05:30 PM IST",
       "stop_ist": "2026-12-31 10:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tv12hd-tv12-hd-live-v75-direkt-42cef9f0d340.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[YLE2] Yle TV2",
+      "title": "Live: FIS Mäkihyppy Maailmancup",
+      "status": "live",
+      "start_ist": "2026-12-31 06:25 PM IST",
+      "stop_ist": "2026-12-31 08:05 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-yle2-yle-tv2-live-fis-m-kihyppy-maailm-ffcb5f5a2cc3.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -824,6 +835,17 @@
       "start_ist": "2026-12-31 05:30 PM IST",
       "stop_ist": "2026-12-31 06:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-b41e660ae811.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Yle TV2 HD",
+      "title": "Live: FIS Mäkihyppy Maailmancup",
+      "status": "live",
+      "start_ist": "2026-12-31 06:25 PM IST",
+      "stop_ist": "2026-12-31 08:05 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-yle-tv2-hd-live-fis-m-kihyppy-maailman-4545341931a2.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
