@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 03:55:41 AM IST",
+  "checkedAt_ist": "2027-01-01 04:01:29 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 563,
+  "liveChannelsCount": 542,
   "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 561,
+      "liveCount": 540,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 142"
+      "error": "not well-formed (invalid token): line 9, column 118"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 514,
+      "liveCount": 473,
       "error": null
     }
   ],
@@ -169,6 +169,292 @@
       "m3u_matched": false
     },
     {
+      "channel": "CFCF",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-cfcf-live-2027-iihf-world-junior-prega-7747e6106642.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CFCF-DT",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-cfcf-dt-live-2027-iihf-world-junior-pr-7bdf0cbb8f2c.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CFCNL-DT",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-cfcnl-dt-live-2027-iihf-world-junior-p-af6dd7e7e5fa.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CJCB",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-cjcb-live-2027-iihf-world-junior-prega-4ec175632ab3.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CJOH-DT",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-cjoh-dt-live-2027-iihf-world-junior-pr-652ad1021736.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CKCO",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ckco-live-2027-iihf-world-junior-prega-768e0b9aba27.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CKCO-DT",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ckco-dt-live-2027-iihf-world-junior-pr-5a3021469c6f.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CKCW",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ckcw-live-2027-iihf-world-junior-prega-660b4ccac2e7.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CKLT",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-cklt-live-2027-iihf-world-junior-prega-4c59ec77f065.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CKPR Thunder Bay",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ckpr-thunder-bay-live-2027-iihf-world--87c47c6d985b.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CKPR Thunder Bay HD",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ckpr-thunder-bay-hd-live-2027-iihf-wor-b12312aba61a.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Calgary",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-calgary-live-2027-iihf-world-junio-8f171e4b4756.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Calgary HD",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-calgary-hd-live-2027-iihf-world-ju-224a9ffd4c23.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Edmonton",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-edmonton-live-2027-iihf-world-juni-10d098581cf8.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Edmonton HD",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-edmonton-hd-live-2027-iihf-world-j-17a80dbef2a5.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Halifax",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-halifax-live-2027-iihf-world-junio-daac3031e34d.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Halifax HD",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-halifax-hd-live-2027-iihf-world-ju-f8738ceca8c3.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Prince Albert",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-prince-albert-live-2027-iihf-world-4435736f35a2.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Regina",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-regina-live-2027-iihf-world-junior-24e08874e713.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Regina HD",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-regina-hd-live-2027-iihf-world-jun-4eb09018652d.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Saskatoon",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-saskatoon-live-2027-iihf-world-jun-67f182c6dc53.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Toronto HD",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-toronto-hd-live-2027-iihf-world-ju-7e2b8d292fb2.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Vancouver HD",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-vancouver-hd-live-2027-iihf-world--736df28644d8.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Winnipeg",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-winnipeg-live-2027-iihf-world-juni-10c060b64929.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Winnipeg HD",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-winnipeg-hd-live-2027-iihf-world-j-702b23875c9e.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CTV Yorkton",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ctv-yorkton-live-2027-iihf-world-junio-d5d0ace9b83d.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
       "channel": "ESPN",
       "title": "Live: College Football",
       "status": "live",
@@ -247,45 +533,34 @@
     },
     {
       "channel": "Fanduel Sports Sun",
-      "title": "Live: Golic / Golic",
+      "title": "Live: FanDuel Sports Network Countdown Live",
       "status": "live",
-      "start_ist": "2027-01-01 02:00 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-live-golic-golic-85839e8ad5f2.png",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-live-fanduel-sports-f2d2ccc430ee.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Fanduel Sports Sun Alt 3",
-      "title": "Live: Golic / Golic",
+      "title": "Live: FanDuel Sports Network Countdown Live",
       "status": "live",
-      "start_ist": "2027-01-01 02:00 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-alt-3-live-golic-go-a86a877f12c3.png",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-alt-3-live-fanduel--5e164e8e8f22.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Fanduel Sports Sun HD",
-      "title": "Live: Golic / Golic",
+      "title": "Live: FanDuel Sports Network Countdown Live",
       "status": "live",
-      "start_ist": "2027-01-01 02:00 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-hd-live-golic-golic-20b809525c4b.png",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-hd-live-fanduel-spo-e122cd678171.png",
       "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Fox Soccer Plus HD",
-      "title": "Live: MASL Soccer",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-soccer-fox-soccer-plus-hd-live-masl-soccer-097abfbeab5f.png",
-      "sport": "soccer",
       "tournament": "",
       "m3u_matched": false
     },
@@ -323,61 +598,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "GAME 3",
-      "title": "Live: NHL Postgame",
-      "status": "live",
-      "start_ist": "2027-01-01 03:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-3-live-nhl-postgame-5a2bb6d541c1.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "GAME 4",
-      "title": "Live: NHL Postgame",
-      "status": "live",
-      "start_ist": "2027-01-01 03:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-4-live-nhl-postgame-264a90b40da7.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "GAME 5",
-      "title": "Live: NHL Postgame",
-      "status": "live",
-      "start_ist": "2027-01-01 03:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-5-live-nhl-postgame-d8ce9bc55a7e.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "GAME 7",
-      "title": "Live: NHL Postgame",
-      "status": "live",
-      "start_ist": "2027-01-01 03:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-7-live-nhl-postgame-634e8c5026b3.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "GAME 8",
-      "title": "Live: NHL Postgame",
-      "status": "live",
-      "start_ist": "2027-01-01 03:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-8-live-nhl-postgame-f7eff6024e63.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "GAME 9",
       "title": "Live: NHL Hockey",
       "status": "live",
@@ -386,17 +606,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-9-live-nhl-hockey-64f89757dae7.png",
       "sport": "hockey",
       "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Gulf Coast Sports and Entertainment Network",
-      "title": "Live: Saints All-Access",
-      "status": "live",
-      "start_ist": "2027-01-01 03:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-gulf-coast-sports-and-entertainment-ne-21b0320cfd53.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -675,17 +884,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "K10KM-D",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k10km-d-live-nhl-hockey-faba8205d146.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "K11AT-D",
       "title": "Live: College Football",
       "status": "live",
@@ -881,17 +1079,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-k16hv-d-live-college-football-a81ee3ce460b.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K17HB-D",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k17hb-d-live-nhl-hockey-18882ee6e972.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -1280,17 +1467,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "K23DT-D",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k23dt-d-live-nhl-hockey-37d262c2f9ca.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "K23II-D",
       "title": "Live: College Football",
       "status": "live",
@@ -1665,17 +1841,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "K30MG-D",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k30mg-d-live-nhl-hockey-234c1b8903d7.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "K31BI-D",
       "title": "Live: College Football",
       "status": "live",
@@ -1783,17 +1948,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-k32gk-d-live-college-football-482ada5a78c3.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K32GW-LD",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k32gw-ld-live-nhl-hockey-6bc771273cf0.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -2138,17 +2292,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "K40MV-D",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k40mv-d-live-nhl-hockey-a03d159e0907.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "K41CB-D",
       "title": "Live: College Football",
       "status": "live",
@@ -2413,17 +2556,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "K47HP-D",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k47hp-d-live-nhl-hockey-c10c72204bfc.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "K47KU-D",
       "title": "Live: College Football",
       "status": "live",
@@ -2509,17 +2641,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-k49ct-d-live-college-football-b7f8eaa4bafe.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K49MD-D",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k49md-d-live-nhl-hockey-b7f7479b34d7.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -2820,17 +2941,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "KCRG-DT",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-kcrg-dt-live-nhl-hockey-7f8533b55aec.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "KCTV-DT",
       "title": "Live: College Football",
       "status": "live",
@@ -2839,17 +2949,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-kctv-dt-live-college-football-46819ac9a080.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KCWL-LD",
-      "title": "Live: Saints All-Access",
-      "status": "live",
-      "start_ist": "2027-01-01 03:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kcwl-ld-live-saints-all-access-26e820bac74c.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -3315,17 +3414,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "KMCC-DT",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-kmcc-dt-live-nhl-hockey-dbb673c2ca40.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "KMOV-DT",
       "title": "Live: College Football",
       "status": "live",
@@ -3334,17 +3422,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-kmov-dt-live-college-football-4e5e73cf0e85.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KMOV-DT2",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-kmov-dt2-live-nhl-hockey-a05de086ccdb.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -3389,17 +3466,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-knpl-ld-live-college-football-058acbfe9502.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KNSN-DT",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-knsn-dt-live-nhl-hockey-23daa4be8ffc.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -3546,17 +3612,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "KPAX-DT2",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-kpax-dt2-live-nhl-hockey-5ff9b18aafbf.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "KPDX-DT",
       "title": "Live: PWHL Hockey",
       "status": "live",
@@ -3620,17 +3675,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-kplo-dt-live-college-football-8e4f93f3972f.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KPOB-DT",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-kpob-dt-live-nhl-hockey-eeed6d79dcd7.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -3719,17 +3763,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-ksla-dt-live-college-football-f8524a836463.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KSMO-DT",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-ksmo-dt-live-nhl-hockey-b3d4d3c8b403.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -4052,17 +4085,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "KYOU-DT",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-kyou-dt-live-nhl-hockey-34a485f47dff.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "KYTX-DT",
       "title": "Live: College Football",
       "status": "live",
@@ -4118,6 +4140,50 @@
       "m3u_matched": false
     },
     {
+      "channel": "MCTV/CTV North Bay",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-mctv-ctv-north-bay-live-2027-iihf-worl-91528dbf6a8a.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MCTV/CTV Sault Ste. Marie",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-mctv-ctv-sault-ste-marie-live-2027-iih-b8e3aa17cb25.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MCTV/CTV Sudbury Ch.5",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-mctv-ctv-sudbury-ch-5-live-2027-iihf-w-5a68655e154d.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MCTV/CTV Timmins",
+      "title": "Live: 2027 IIHF World Junior Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-mctv-ctv-timmins-live-2027-iihf-world--5f646bd811e5.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
       "channel": "MSG Plus",
       "title": "Live: PWHL Hockey",
       "status": "live",
@@ -4170,138 +4236,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-msg-sportsnet-zone-3-msg-wny-live-pwhl-4afe333e1190.png",
       "sport": "hockey",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 1",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-1-live-nba-basketball-d92891f7f896.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 2",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-2-live-nba-basketball-790404139780.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 2 HD",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-2-hd-live-nba-basketba-961ef6031d9a.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 3",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-3-live-nba-basketball-de43198c4208.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 3 HD",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-3-hd-live-nba-basketba-1e60387ec9e4.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 4",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-4-live-nba-basketball-672292f1440e.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 4 HD",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-4-hd-live-nba-basketba-e825788e1eea.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 5",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-5-live-nba-basketball-b859cbb648e8.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 5 HD",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-5-hd-live-nba-basketba-0e339831d702.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 6",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-6-live-nba-basketball-49915be87bcf.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass 6 HD",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-6-hd-live-nba-basketba-188c0b6328ec.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBA League Pass/MLS Direct Kick HDTV",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-league-pass-mls-direct-kick-hdtv-l-58953482862a.png",
-      "sport": "basketball",
-      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -4492,47 +4426,36 @@
       "m3u_matched": false
     },
     {
-      "channel": "Sportsnet 4K",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-sportsnet-4k-live-nhl-hockey-16d30148e6fe.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "Sportsnet East",
-      "title": "Live: NHL Hockey",
+      "title": "Live: PWHL Hockey",
       "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-sportsnet-east-live-nhl-hockey-4c36b1b38294.png",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 06:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-sportsnet-east-live-pwhl-hockey-9b647bcb4cab.png",
       "sport": "hockey",
-      "tournament": "NHL",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sportsnet East HD",
-      "title": "Live: NHL Hockey",
+      "title": "Live: PWHL Hockey",
       "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-sportsnet-east-hd-live-nhl-hockey-61a4ef423fcd.png",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 06:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-sportsnet-east-hd-live-pwhl-hockey-26d4e19f8014.png",
       "sport": "hockey",
-      "tournament": "NHL",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sportsnet MST",
-      "title": "Live: NHL Hockey",
+      "title": "Live: PWHL Hockey",
       "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-sportsnet-mst-live-nhl-hockey-518290c9861a.png",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 06:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-sportsnet-mst-live-pwhl-hockey-48372d5a02e7.png",
       "sport": "hockey",
-      "tournament": "NHL",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -4558,28 +4481,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Sportsnet Ontario HD",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-sportsnet-ontario-hd-live-nhl-hockey-8b45eb660586.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "SportsNet Pittsburgh HD",
-      "title": "Live: Penguins Postgame Final",
-      "status": "live",
-      "start_ist": "2027-01-01 03:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-pittsburgh-hd-live-penguins--38fa8005490c.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "SportsNet Pittsburgh Plus",
       "title": "Live: Follow the Money",
       "status": "live",
@@ -4592,13 +4493,13 @@
     },
     {
       "channel": "Sportsnet West HD",
-      "title": "Live: NHL Hockey",
+      "title": "Live: PWHL Hockey",
       "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-sportsnet-west-hd-live-nhl-hockey-237cc8062567.png",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 06:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-sportsnet-west-hd-live-pwhl-hockey-63b1c3d87857.png",
       "sport": "hockey",
-      "tournament": "NHL",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -4636,13 +4537,13 @@
     },
     {
       "channel": "TSN 1",
-      "title": "Live: Overdrive",
+      "title": "Live: 2027 IIHF World Junior Pregame",
       "status": "live",
-      "start_ist": "2027-01-01 02:00 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-1-live-overdrive-e14c3777bc90.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-tsn-1-live-2027-iihf-world-junior-preg-9207050c4f7e.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
       "m3u_matched": true
     },
     {
@@ -4669,24 +4570,24 @@
     },
     {
       "channel": "TSN 4",
-      "title": "Live: Overdrive",
+      "title": "Live: 2027 IIHF World Junior Pregame",
       "status": "live",
-      "start_ist": "2027-01-01 02:00 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-live-overdrive-29771aeb3f0e.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-tsn-4-live-2027-iihf-world-junior-preg-f4adfd6e3576.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
       "m3u_matched": true
     },
     {
       "channel": "TSN 4 HD",
-      "title": "Live: Overdrive",
+      "title": "Live: 2027 IIHF World Junior Pregame",
       "status": "live",
-      "start_ist": "2027-01-01 02:00 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-hd-live-overdrive-ff4d7d275a65.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-tsn-4-hd-live-2027-iihf-world-junior-p-87d3a4a00912.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
       "m3u_matched": false
     },
     {
@@ -4713,11 +4614,22 @@
     },
     {
       "channel": "TSN HD",
-      "title": "Live: Overdrive",
+      "title": "Live: 2027 IIHF World Junior Pregame",
       "status": "live",
-      "start_ist": "2027-01-01 02:00 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-hd-live-overdrive-7f1734d748e9.png",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-tsn-hd-live-2027-iihf-world-junior-pre-d0abad78c7ec.png",
+      "sport": "hockey",
+      "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TVA Sports HD",
+      "title": "Live: Avant-match classique hivernale",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tva-sports-hd-live-avant-match-classiq-209882d1c1b8.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -5020,17 +4932,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "WCEE-LD",
-      "title": "Live: La trifulka",
-      "status": "live",
-      "start_ist": "2027-01-01 03:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wcee-ld-live-la-trifulka-971a393d65b6.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "WCIA-DT",
       "title": "Live: College Football",
       "status": "live",
@@ -5039,17 +4940,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-wcia-dt-live-college-football-0be08bea516c.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WCIX-DT",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wcix-dt-live-nba-basketball-dbab1d61ec54.png",
-      "sport": "basketball",
-      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -5152,17 +5042,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "WEEK-DT2",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-week-dt2-live-nhl-hockey-34ebc0a45e18.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "WENY-DT2",
       "title": "Live: College Football",
       "status": "live",
@@ -5182,17 +5061,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-wevv-dt-live-college-football-f7ff1aae0d3a.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WFIE-DT",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-wfie-dt-live-nhl-hockey-be6b4b06090b.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -5416,17 +5284,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "WJHG-DT",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wjhg-dt-live-nba-basketball-05ff70a88ffa.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
       "channel": "WJHL-DT",
       "title": "Live: College Football",
       "status": "live",
@@ -5614,17 +5471,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "WMOR-DT",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wmor-dt-live-nba-basketball-df827e2c7979.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
       "channel": "WNCN-DT",
       "title": "Live: College Football",
       "status": "live",
@@ -5644,17 +5490,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-wnct-dt-live-college-football-d97e478bbb5a.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WNDU-DT",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wndu-dt-live-nba-basketball-593586f66543.png",
-      "sport": "basketball",
-      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -5746,17 +5581,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "WPTA-DT2",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wpta-dt2-live-nba-basketball-406c289bc945.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
       "channel": "WRBL-DT",
       "title": "Live: College Football",
       "status": "live",
@@ -5765,17 +5589,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-wrbl-dt-live-college-football-b9d63bae61e5.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WRDQ-DT",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wrdq-dt-live-nba-basketball-05cd3877edfa.png",
-      "sport": "basketball",
-      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -5864,17 +5677,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-wshm-ld-live-college-football-e24ff00e0f41.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WSIL-DT",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-wsil-dt-live-nhl-hockey-b2944d1aa1dc.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -6010,17 +5812,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "WTVW-DT",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wtvw-dt-live-nba-basketball-acf1763c0c89.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
       "channel": "WTVY-DT",
       "title": "Live: College Football",
       "status": "live",
@@ -6084,28 +5875,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-wvtm-dt4-live-college-football-41588eec3f3a.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WVTV-DT2",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wvtv-dt2-live-nba-basketball-8e8c4c5b6b0f.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WVUE-DT3",
-      "title": "Live: Saints All-Access",
-      "status": "live",
-      "start_ist": "2027-01-01 03:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wvue-dt3-live-saints-all-access-2ff759ec4fe3.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -6197,17 +5966,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "WXIN-DT",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 04:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wxin-dt-live-nba-basketball-36d7e79e6a23.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
       "channel": "WXVT-LD",
       "title": "Live: College Football",
       "status": "live",
@@ -6258,6 +6016,17 @@
       "start_ist": "2027-01-01 02:30 AM IST",
       "stop_ist": "2027-01-01 04:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-yahoo-sports-network-live-masl-san-die-8dcf666b0c74.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Yes Network",
+      "title": "Live: Brooklyn Nets Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 04:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-yes-network-live-brooklyn-nets-pregame-7a8962962587.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
