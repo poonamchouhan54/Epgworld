@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 11:16:08 PM IST",
+  "checkedAt_ist": "2026-12-31 11:20:53 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 73,
+  "liveChannelsCount": 74,
   "m3uMatchedCount": 1,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 71,
+      "liveCount": 72,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 140"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -98,6 +98,17 @@
       "start_ist": "2026-12-31 11:05 PM IST",
       "stop_ist": "2026-12-31 11:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-raidue-rai-2-live-tg-sport-3d2b5708e90a.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[TV2NRHD] TV 2 Direkte HD",
+      "title": "Live: Sporten",
+      "status": "live",
+      "start_ist": "2026-12-31 11:20 PM IST",
+      "stop_ist": "2026-12-31 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tv2nrhd-tv-2-direkte-hd-live-sporten-3a5d02458cd6.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
