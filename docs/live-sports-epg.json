@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2026-12-31 07:55:40 PM IST",
+  "checkedAt_ist": "2026-12-31 08:01:17 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 130"
+      "error": "not well-formed (invalid token): line 9, column 127"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -82,22 +82,22 @@
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2026-12-31 07:30 PM IST",
-      "stop_ist": "2026-12-31 08:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-knockouts-7abfc933e97c.png",
+      "start_ist": "2026-12-31 08:00 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-sports-379058bf0d7b.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2026-12-31 07:30 PM IST",
-      "stop_ist": "2026-12-31 08:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-knockouts-3d757f081f33.png",
+      "start_ist": "2026-12-31 08:00 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-spo-7404c685ad92.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
