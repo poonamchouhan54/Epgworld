@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 08:15:56 PM IST",
+  "checkedAt_ist": "2026-12-31 08:21:12 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 70,
+  "liveChannelsCount": 69,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 68,
+      "liveCount": 67,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 150"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -593,17 +593,6 @@
       "start_ist": "2026-12-31 04:30 PM IST",
       "stop_ist": "2026-12-31 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-monumental-sports-network-outer-market-0b571534ad6f.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "MS Sport",
-      "title": "Live: DEL",
-      "status": "live",
-      "start_ist": "2026-12-31 05:15 PM IST",
-      "stop_ist": "2026-12-31 08:20 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-ms-sport-live-del-e47b0d488029.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
