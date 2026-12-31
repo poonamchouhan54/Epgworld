@@ -30,6 +30,7 @@ EPG_URLS = [
 
 PLAYLIST_URLS = [
     os.getenv("PLAYLIST_URL", "https://mainplaylist.poonamchouhan076.workers.dev/"),
+    os.getenv("WEBHIGH_PLAYLIST_URL", "https://prtstream.vercel.app/api/webhigh"),
     os.getenv(
         "SONY_PLAYLIST_URL",
         "https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/refs/heads/main/sony.m3u",
@@ -39,6 +40,7 @@ PLAYLIST_URLS = [
         "https://raw.githubusercontent.com/Prtstream820894/Jio-tv-playlist/refs/heads/main/playlist.m3u",
     ),
 ]
+
 
 PLACEHOLDER_TITLES = {
     "the schedule is not available",
