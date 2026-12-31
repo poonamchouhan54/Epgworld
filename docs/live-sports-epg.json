@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2026-12-31 11:25:38 AM IST",
+  "checkedAt_ist": "2026-12-31 11:31:32 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 31,
-  "m3uMatchedCount": 1,
+  "liveChannelsCount": 53,
+  "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 28,
+      "liveCount": 50,
       "error": null
     },
     {
@@ -35,12 +35,12 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 134"
+      "error": "not well-formed (invalid token): line 9, column 140"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
       "status": "ok",
-      "liveCount": 0,
+      "liveCount": 1,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 9,
+      "liveCount": 23,
       "error": null
     }
   ],
@@ -103,15 +103,15 @@
       "m3u_matched": false
     },
     {
-      "channel": "Canal 5 (XHPNH)",
-      "title": "Live: Contacto deportivo",
+      "channel": "ESPN",
+      "title": "LIVE: NBL Pregame - Thursday 31 December 2026",
       "status": "live",
-      "start_ist": "2026-12-31 11:00 AM IST",
-      "stop_ist": "2026-12-31 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-canal-5-xhpnh-live-contacto-deportivo-3bd1492c7da0.png",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-nbl-pregame-thursday-31-dece-44f8cf283b0a.png",
       "sport": "default",
       "tournament": "",
-      "m3u_matched": false
+      "m3u_matched": true
     },
     {
       "channel": "ESPN Caribbean",
@@ -120,17 +120,6 @@
       "start_ist": "2026-12-31 11:00 AM IST",
       "stop_ist": "2026-12-31 12:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-caribbean-live-sportscenter-03a8a7728da2.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "ESPN Deportes HD",
-      "title": "Live: SportsCenter",
-      "status": "live",
-      "start_ist": "2026-12-31 10:30 AM IST",
-      "stop_ist": "2026-12-31 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-deportes-hd-live-sportscenter-577301860a80.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -147,17 +136,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "ESPN MX",
-      "title": "Live: SportsCenter",
-      "status": "live",
-      "start_ist": "2026-12-31 10:30 AM IST",
-      "stop_ist": "2026-12-31 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-mx-live-sportscenter-9ea4c395a762.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Fanduel Racing",
       "title": "Live: Live Racing! International",
       "status": "live",
@@ -169,45 +147,122 @@
       "m3u_matched": false
     },
     {
-      "channel": "FanDuel Sports Network West",
-      "title": "Live: Kings Live Postgame",
+      "channel": "GAME 9",
+      "title": "Live: NHL Postgame",
       "status": "live",
-      "start_ist": "2026-12-31 11:00 AM IST",
-      "stop_ist": "2026-12-31 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-west-live-kings-958d0639a8a5.png",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-9-live-nhl-postgame-bf30f0d7a572.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K09TH-D",
+      "title": "Live: Colorado Sports Night",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k09th-d-live-colorado-sports-night-91f59f4b80ac.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "K51HQ-D",
-      "title": "Live: 2 News Talkin' Sports",
+      "channel": "K22CU-D",
+      "title": "Live: Colorado Sports Night",
       "status": "live",
-      "start_ist": "2026-12-31 11:07 AM IST",
-      "stop_ist": "2026-12-31 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k51hq-d-live-2-news-talkin-sports-147256815147.png",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k22cu-d-live-colorado-sports-night-f4847e36172f.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "KFVE-DT",
-      "title": "Live: Women's College Basketball",
+      "channel": "K24KR-D",
+      "title": "Live: Colorado Sports Night",
       "status": "live",
-      "start_ist": "2026-12-31 09:30 AM IST",
-      "stop_ist": "2026-12-31 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-kfve-dt-live-women-s-college-basketbal-4e079eb51633.png",
-      "sport": "basketball",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k24kr-d-live-colorado-sports-night-1fdb4298c41e.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "KMYU-DT",
-      "title": "Live: 2 News Talkin' Sports",
+      "channel": "K27LK-D",
+      "title": "Live: Colorado Sports Night",
       "status": "live",
-      "start_ist": "2026-12-31 11:07 AM IST",
-      "stop_ist": "2026-12-31 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kmyu-dt-live-2-news-talkin-sports-49e2e800957f.png",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k27lk-d-live-colorado-sports-night-55c3b7577ef1.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K28MK-D",
+      "title": "Live: Colorado Sports Night",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k28mk-d-live-colorado-sports-night-c47f001d76b8.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K46LY-D",
+      "title": "Live: Colorado Sports Night",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k46ly-d-live-colorado-sports-night-d5d3bb5b7e63.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K48LW-D",
+      "title": "Live: Colorado Sports Night",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k48lw-d-live-colorado-sports-night-fa36348051eb.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K49MB-D",
+      "title": "Live: Colorado Sports Night",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k49mb-d-live-colorado-sports-night-4090fdb33836.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KHMT-DT",
+      "title": "Live: Colorado Sports Night",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-khmt-dt-live-colorado-sports-night-5c839bd29d01.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KWGN-DT",
+      "title": "Live: Colorado Sports Night",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kwgn-dt-live-colorado-sports-night-b85aff005ac2.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -221,6 +276,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-motorvision-tv-france-live-european-le-5e4848feee5f.png",
       "sport": "motorsport",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NBA TV Canada HD",
+      "title": "Live: The Association",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-tv-canada-hd-live-the-association-a425be0651e1.png",
+      "sport": "basketball",
+      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -249,8 +315,8 @@
       "channel": "NHL Network HD",
       "title": "Live: On the Fly",
       "status": "live",
-      "start_ist": "2026-12-31 10:30 AM IST",
-      "stop_ist": "2026-12-31 11:30 AM IST",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-nhl-network-hd-live-on-the-fly-f99bb64c5abb.png",
       "sport": "hockey",
       "tournament": "NHL",
@@ -264,6 +330,17 @@
       "stop_ist": "2026-12-31 12:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-racing-com-live-racing-live-thursday-1cb912ad7b01.png",
       "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Réseau des Sports Info",
+      "title": "Live: Sports 30",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-info-live-sports-30-27a19dcfb531.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -323,28 +400,6 @@
       "m3u_matched": true
     },
     {
-      "channel": "Space City Home Network HD",
-      "title": "Live: Rockets Postgame",
-      "status": "live",
-      "start_ist": "2026-12-31 11:00 AM IST",
-      "stop_ist": "2026-12-31 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-space-city-home-network-hd-live-rocket-fc7914cf5287.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet 4K",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2026-12-31 11:00 AM IST",
-      "stop_ist": "2026-12-31 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-4k-live-sportsnet-central-f5874033b84b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "TF1 HD",
       "title": "Live: Bonjour !",
       "status": "live",
@@ -400,12 +455,199 @@
       "m3u_matched": false
     },
     {
+      "channel": "TSN 1",
+      "title": "Live: SportsCentre",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-1-live-sportscentre-fe807c2f6a36.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
+      "channel": "TSN 3",
+      "title": "Live: SportsCentre",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-live-sportscentre-20681c67bf1f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
+      "channel": "TSN 3 HD",
+      "title": "Live: SportsCentre",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-hd-live-sportscentre-4ccc3c197f36.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TSN 4",
+      "title": "Live: SportsCentre",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-live-sportscentre-f016f4a560ae.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
+      "channel": "TSN 4 HD",
+      "title": "Live: SportsCentre",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-hd-live-sportscentre-6a7e1e1dfec7.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TSN 5",
+      "title": "Live: SportsCentre",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-5-live-sportscentre-cef1bfc043e7.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
+      "channel": "TSN 5 HD",
+      "title": "Live: SportsCentre",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-5-hd-live-sportscentre-d5cba5dfa319.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TSN HD",
+      "title": "Live: SportsCentre",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-hd-live-sportscentre-d2f811248026.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "VSIN Vegas Sports and Information Network",
       "title": "Live: Cashing Out",
       "status": "live",
-      "start_ist": "2026-12-31 10:30 AM IST",
-      "stop_ist": "2026-12-31 11:30 AM IST",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-96b40fef798e.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "WSJU-DT",
+      "title": "Live: De extremo a extremo",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wsju-dt-live-de-extremo-a-extremo-7de64cce819e.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "XHAQ-TDT",
+      "title": "Live: Los Protagonistas",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhaq-tdt-live-los-protagonistas-f9a58b6d5976.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "XHCJE-TDT",
+      "title": "Live: Los Protagonistas",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhcje-tdt-live-los-protagonistas-d221e31bf18e.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "XHFA-TDT",
+      "title": "Live: Los Protagonistas",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhfa-tdt-live-los-protagonistas-13ba2e7d7349.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "XHHE-TDT",
+      "title": "Live: Los Protagonistas",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhhe-tdt-live-los-protagonistas-a5a2a0b4e81d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "XHLNA-TDT",
+      "title": "Live: Los Protagonistas",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhlna-tdt-live-los-protagonistas-ae5be04fa689.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "XHMTA-TDT",
+      "title": "Live: Los Protagonistas",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhmta-tdt-live-los-protagonistas-4b22804035c0.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "XHPNG-TDT",
+      "title": "Live: Los Protagonistas",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhpng-tdt-live-los-protagonistas-4b2cba77d8a5.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "XHREY-TDT",
+      "title": "Live: Los Protagonistas",
+      "status": "live",
+      "start_ist": "2026-12-31 11:30 AM IST",
+      "stop_ist": "2026-12-31 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhrey-tdt-live-los-protagonistas-e3a5b8993d68.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
