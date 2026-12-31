@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 10:55:45 PM IST",
+  "checkedAt_ist": "2026-12-31 11:01:12 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 71,
+  "liveChannelsCount": 72,
   "m3uMatchedCount": 1,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 69,
+      "liveCount": 70,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 119"
+      "error": "not well-formed (invalid token): line 9, column 131"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 52,
+      "liveCount": 54,
       "error": null
     }
   ],
@@ -818,17 +818,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "TF1 HD",
-      "title": "Live: Star Academy : la quotidienne",
-      "status": "live",
-      "start_ist": "2026-12-31 10:00 PM IST",
-      "stop_ist": "2026-12-31 11:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tf1-hd-live-star-academy-la-quotidienn-6ee92649a9f5.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "VSIN Vegas Sports and Information Network",
       "title": "Live: A Numbers Game",
       "status": "live",
@@ -848,6 +837,28 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wsju-dt-live-de-extremo-a-extremo-7de64cce819e.png",
       "sport": "default",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "WZBJ-CD",
+      "title": "Live: NBA Hornets Pre-Game",
+      "status": "live",
+      "start_ist": "2026-12-31 11:00 PM IST",
+      "stop_ist": "2026-12-31 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wzbj-cd-live-nba-hornets-pre-game-9c3f13c6dbe2.png",
+      "sport": "basketball",
+      "tournament": "NBA",
+      "m3u_matched": false
+    },
+    {
+      "channel": "WZBJ-DT",
+      "title": "Live: NBA Hornets Pre-Game",
+      "status": "live",
+      "start_ist": "2026-12-31 11:00 PM IST",
+      "stop_ist": "2026-12-31 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wzbj-dt-live-nba-hornets-pre-game-ce98aef832c3.png",
+      "sport": "basketball",
+      "tournament": "NBA",
       "m3u_matched": false
     }
   ]
