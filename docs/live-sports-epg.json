@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2026-12-31 05:57:44 AM IST",
+  "checkedAt_ist": "2026-12-31 06:01:10 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 98,
-  "m3uMatchedCount": 4,
+  "liveChannelsCount": 97,
+  "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 96,
+      "liveCount": 95,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 134"
+      "error": "not well-formed (invalid token): line 9, column 140"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 55,
+      "liveCount": 51,
       "error": null
     }
   ],
@@ -100,17 +100,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-vspovis-v-sport-vinter-live-ishockey-n-72aa54cc4808.png",
       "sport": "hockey",
       "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "ACC Network",
-      "title": "Live: ACC Huddle",
-      "status": "live",
-      "start_ist": "2026-12-31 04:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-acc-network-live-acc-huddle-cf27aea20c9c.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -180,36 +169,25 @@
       "m3u_matched": false
     },
     {
-      "channel": "CHSN Chicago Sports Network",
-      "title": "Live: The Chicago Lead",
+      "channel": "ESPN",
+      "title": "Live: College Football",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-chsn-chicago-sports-network-live-the-c-b8b561f477d7.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "CHSN Plus",
-      "title": "Live: The Chicago Lead",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-chsn-plus-live-the-chicago-lead-9c08497ba84f.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 06:10 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-live-college-football-958c27505159.png",
+      "sport": "football",
+      "tournament": "COLLEGE FB",
+      "m3u_matched": true
     },
     {
       "channel": "ESPN Caribbean",
-      "title": "Live: SportsCenter",
+      "title": "Live: College Football Playoff Kickoff",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-caribbean-live-sportscenter-03a8a7728da2.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 06:10 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-caribbean-live-college-football-p-f2b2830265b1.png",
+      "sport": "football",
+      "tournament": "COLLEGE FB",
       "m3u_matched": false
     },
     {
@@ -225,35 +203,35 @@
     },
     {
       "channel": "ESPN HD",
-      "title": "Live: SportsCenter",
+      "title": "Live: College Basketball",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-sportscenter-9050107cb102.png",
-      "sport": "default",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 08:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-espn-hd-live-college-basketball-4f075e5e4604.png",
+      "sport": "basketball",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "ESPN MX",
-      "title": "Live: SportsCenter",
+      "title": "Live: Cuartos de final CFP: Fiesta Bowl",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-mx-live-sportscenter-9ea4c395a762.png",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 09:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-mx-live-cuartos-de-final-cfp-fies-d140013c511c.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "ESPN2",
-      "title": "Live: SportsCenter",
+      "channel": "ESPN2 Caribbean",
+      "title": "Live: NHL Hockey",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-live-sportscenter-2290ec2c1140.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-espn2-caribbean-live-nhl-hockey-b3336999a1f5.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -276,39 +254,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-racing-live-live-racing-west-c-056c26d59081.png",
       "sport": "motorsport",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Fanduel Sports Sun",
-      "title": "Live: HEAT Live! Pregame",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-fanduel-sports-sun-live-heat-live-preg-966486f9df2c.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Fanduel Sports Sun Alt 3",
-      "title": "Live: HEAT Live! Pregame",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-fanduel-sports-sun-alt-3-live-heat-liv-d61d2733f7b0.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Fanduel Sports Sun HD",
-      "title": "Live: HEAT Live! Pregame",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-fanduel-sports-sun-hd-live-heat-live-p-50c4b191610e.png",
-      "sport": "basketball",
-      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -345,17 +290,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "GAME 2",
-      "title": "Live: NHL Postgame",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-2-live-nhl-postgame-8903f6952cb3.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "GAME 3",
       "title": "Live: NHL Hockey",
       "status": "live",
@@ -373,6 +307,28 @@
       "start_ist": "2026-12-31 05:30 AM IST",
       "stop_ist": "2026-12-31 08:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-4-live-nhl-hockey-aebcdf5dd13e.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "GAME 5",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 09:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-5-live-nhl-hockey-0d483c714ecf.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "GAME 6",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 09:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-6-live-nhl-hockey-50578c4f7cf4.png",
       "sport": "hockey",
       "tournament": "NHL",
       "m3u_matched": false
@@ -441,6 +397,28 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-kypk-ld-live-f-tbol-premier-league-9d69fcbc0670.png",
       "sport": "soccer",
       "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Monumental Sports Network 2 HD",
+      "title": "Live: NBA Basketball",
+      "status": "live",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-monumental-sports-network-2-hd-live-nb-3a1163b4f710.png",
+      "sport": "basketball",
+      "tournament": "NBA",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Monumental Sports Network HD",
+      "title": "Live: NBA Basketball",
+      "status": "live",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-monumental-sports-network-hd-live-nba--9335ef4e372a.png",
+      "sport": "basketball",
+      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -532,36 +510,36 @@
       "m3u_matched": false
     },
     {
-      "channel": "NBA TV Canada HD",
-      "title": "Live: Raptors Game Day",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-tv-canada-hd-live-raptors-game-day-17ccbbb64929.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
       "channel": "NBA TV HD",
-      "title": "Live: The Warmup",
+      "title": "Live: NBA Basketball",
       "status": "live",
-      "start_ist": "2026-12-31 04:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-tv-hd-live-the-warmup-86fb9d9bb06f.png",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-tv-hd-live-nba-basketball-cf861aeee7d5.png",
       "sport": "basketball",
       "tournament": "NBA",
       "m3u_matched": false
     },
     {
       "channel": "NESN+ New England Sports Network Plus",
-      "title": "Live: Bruins Face-Off Live",
+      "title": "Live: NHL Hockey",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nesn-new-england-sports-network-plus-l-b884a03c3868.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-nesn-new-england-sports-network-plus-l-6020f813a953.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "New England Sports Network HD",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-new-england-sports-network-hd-live-nhl-16c3d3647a05.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -587,6 +565,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "Premier Sports 2 HD",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 09:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-premier-sports-2-hd-live-nhl-hockey-5e2ab24d4dc9.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Prime Monday Night Hockey",
+      "title": "Live: NHL Hockey",
+      "status": "live",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 09:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-prime-monday-night-hockey-live-nhl-hoc-203a232f47ee.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
       "channel": "Racing.com",
       "title": "LIVE: Giddy Up",
       "status": "live",
@@ -595,6 +595,28 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-racing-com-live-giddy-up-ff22e4130a83.png",
       "sport": "motorsport",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "RDS2",
+      "title": "Live: Basketball NBA",
+      "status": "live",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-rds2-live-basketball-nba-df7a4da2a87b.png",
+      "sport": "basketball",
+      "tournament": "NBA",
+      "m3u_matched": false
+    },
+    {
+      "channel": "RDS2 HD",
+      "title": "Live: Basketball NBA",
+      "status": "live",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-rds2-hd-live-basketball-nba-f273c7245447.png",
+      "sport": "basketball",
+      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -797,68 +819,68 @@
     },
     {
       "channel": "TBS HD",
-      "title": "Live: College Football Playoff Pregame",
+      "title": "Live: CFP Quarterfinal at the VRBO Fiesta Bowl",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-tbs-hd-live-college-football-playoff-p-c3ead715b344.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 09:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tbs-hd-live-cfp-quarterfinal-at-the-vr-06ed9fb47214.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "TBS HD (Pacific)",
-      "title": "Live: College Football Playoff Pregame",
+      "title": "Live: CFP Quarterfinal at the VRBO Fiesta Bowl",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-tbs-hd-pacific-live-college-football-p-2a22b3a67361.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 09:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tbs-hd-pacific-live-cfp-quarterfinal-a-68e806ad24d7.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "TNT HD",
-      "title": "Live: College Football Playoff Pregame",
+      "title": "Live: CFP Quarterfinal at the VRBO Fiesta Bowl",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-tnt-hd-live-college-football-playoff-p-6fb25a856c7f.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 09:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-hd-live-cfp-quarterfinal-at-the-vr-8b178a70ee49.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "TNT HD (Pacific)",
-      "title": "Live: College Football Playoff Pregame",
+      "title": "Live: CFP Quarterfinal at the VRBO Fiesta Bowl",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-tnt-hd-pacific-live-college-football-p-4ee180022261.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 09:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-hd-pacific-live-cfp-quarterfinal-a-afa23c662d97.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "truTV HD",
-      "title": "Live: College Football Playoff Pregame",
+      "title": "Live: CFP Quarterfinal at the VRBO Fiesta Bowl",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-trutv-hd-live-college-football-playoff-7cac6b8bba36.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 09:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-trutv-hd-live-cfp-quarterfinal-at-the--44f4ef80a656.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "truTV HD (Pacific)",
-      "title": "Live: College Football Playoff Pregame",
+      "title": "Live: CFP Quarterfinal at the VRBO Fiesta Bowl",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-trutv-hd-pacific-live-college-football-00aa84e3c2c7.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 09:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-trutv-hd-pacific-live-cfp-quarterfinal-5612e876cae0.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -874,44 +896,55 @@
     },
     {
       "channel": "TSN 3",
-      "title": "Live: College Football Playoffs: Pregame",
+      "title": "Live: CFP Quarterfinal at the VRBO Fiesta Bowl",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-tsn-3-live-college-football-playoffs-p-092c8771d4ad.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 09:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-live-cfp-quarterfinal-at-the-vrb-f7665391f761.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": true
     },
     {
       "channel": "TSN 3 HD",
-      "title": "Live: College Football Playoffs: Pregame",
+      "title": "Live: CFP Quarterfinal at the VRBO Fiesta Bowl",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-tsn-3-hd-live-college-football-playoff-390461306d15.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 09:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-hd-live-cfp-quarterfinal-at-the--380c550978da.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "TSN 4",
-      "title": "Live: Raptors Game Day",
+      "title": "Live: NBA Basketball",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-tsn-4-live-raptors-game-day-66f202e0cbf2.png",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-tsn-4-live-nba-basketball-16488307ac2a.png",
       "sport": "basketball",
       "tournament": "NBA",
       "m3u_matched": true
     },
     {
       "channel": "TSN 4 HD",
-      "title": "Live: Raptors Game Day",
+      "title": "Live: NBA Basketball",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-tsn-4-hd-live-raptors-game-day-ec57eaf80632.png",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-tsn-4-hd-live-nba-basketball-983d8994b210.png",
+      "sport": "basketball",
+      "tournament": "NBA",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TSN 4K",
+      "title": "Live: NBA Basketball",
+      "status": "live",
+      "start_ist": "2026-12-31 06:00 AM IST",
+      "stop_ist": "2026-12-31 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-tsn-4k-live-nba-basketball-85e49d749cfb.png",
       "sport": "basketball",
       "tournament": "NBA",
       "m3u_matched": false
@@ -1049,17 +1082,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "WPGH-DT",
-      "title": "Live: Pittsburgh Sports Tonight",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wpgh-dt-live-pittsburgh-sports-tonight-57ca07cb74bf.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "WSFL-DT",
       "title": "Live: NHL Hockey",
       "status": "live",
@@ -1079,17 +1101,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wsym-dt-live-nba-basketball-6dc5a433dd5c.png",
       "sport": "basketball",
       "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WTOV-DT2",
-      "title": "Live: Pittsburgh Sports Tonight",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wtov-dt2-live-pittsburgh-sports-tonigh-f672eef47848.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -1122,28 +1133,6 @@
       "stop_ist": "2026-12-31 07:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-wzcd-ld-live-college-basketball-5c3fda8c9591.png",
       "sport": "basketball",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "XEWT-TDT",
-      "title": "Live: Los deportes",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xewt-tdt-live-los-deportes-cc4106a4144f.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "XHBC-TDT",
-      "title": "Live: Los deportes",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 AM IST",
-      "stop_ist": "2026-12-31 06:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhbc-tdt-live-los-deportes-7551ba0d0f5c.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     }
