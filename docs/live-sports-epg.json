@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 04:10:56 AM IST",
+  "checkedAt_ist": "2027-01-01 04:15:57 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 542,
+  "liveChannelsCount": 540,
   "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 540,
+      "liveCount": 538,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 130"
+      "error": "not well-formed (invalid token): line 9, column 123"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -4323,28 +4323,6 @@
       "stop_ist": "2027-01-01 05:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-ryz-sports-network-live-college-basket-e304097600b7.png",
       "sport": "basketball",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Réseau des Sports (RDS)",
-      "title": "Live: L'antichambre",
-      "status": "live",
-      "start_ist": "2027-01-01 03:15 AM IST",
-      "stop_ist": "2027-01-01 04:15 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-rds-live-l-antichamb-da4b665defc3.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Réseau des Sports (RDS) HD",
-      "title": "Live: L'antichambre",
-      "status": "live",
-      "start_ist": "2027-01-01 03:15 AM IST",
-      "stop_ist": "2027-01-01 04:15 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-rds-hd-live-l-antich-6103a3a50208.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
