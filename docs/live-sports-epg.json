@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2026-12-31 06:25:44 PM IST",
+  "checkedAt_ist": "2026-12-31 06:31:30 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 71,
-  "m3uMatchedCount": 2,
+  "liveChannelsCount": 79,
+  "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 67,
+      "liveCount": 75,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 140"
+      "error": "not well-formed (invalid token): line 9, column 137"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 16,
+      "liveCount": 19,
       "error": null
     }
   ],
@@ -82,22 +82,22 @@
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: World Class Championship Boxing",
+      "title": "Live: Fight Quest",
       "status": "live",
-      "start_ist": "2026-12-31 04:30 PM IST",
-      "stop_ist": "2026-12-31 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-world-class--ef83c62f37af.png",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 07:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-quest-8b45343eb14b.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: World Class Championship Boxing",
+      "title": "Live: Fight Quest",
       "status": "live",
-      "start_ist": "2026-12-31 04:30 PM IST",
-      "stop_ist": "2026-12-31 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-world-cla-f085bb59ad66.png",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 07:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-que-b4c41f12aea0.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -136,6 +136,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "CHSN Chicago Sports Network",
+      "title": "Live: Haugh & Payton Show",
+      "status": "live",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-chsn-chicago-sports-network-live-haugh-17abfc019cdd.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CHSN Plus",
+      "title": "Live: Haugh & Payton Show",
+      "status": "live",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-chsn-plus-live-haugh-payton-show-7d47986c4933.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "EQUtv",
       "title": "Live: Diretta corse",
       "status": "live",
@@ -147,23 +169,34 @@
       "m3u_matched": false
     },
     {
-      "channel": "ESPN HD",
-      "title": "Live: SportsCenter",
+      "channel": "ESPN",
+      "title": "Live: Get Up",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 PM IST",
-      "stop_ist": "2026-12-31 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-sportscenter-9050107cb102.png",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-get-up-67c6b53288a7.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
+      "channel": "ESPN HD",
+      "title": "Live: Get Up",
+      "status": "live",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-get-up-ee4a20906f4c.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "ESPN2 HD",
-      "title": "Live: Unsportsmanlike with Evan, Canty and Michelle",
+      "channel": "ESPN2 Caribbean",
+      "title": "Live: Get Up",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 PM IST",
-      "stop_ist": "2026-12-31 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-hd-live-unsportsmanlike-with-eva-af6e67d8aa14.png",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-caribbean-live-get-up-eebd4e5408f7.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -532,6 +565,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "FS1 Fox Sports 1 HD",
+      "title": "Live: Wake Up Barstool",
+      "status": "live",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fs1-fox-sports-1-hd-live-wake-up-barst-571159261193.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "MASN - Mid Atlantic Sports Network",
       "title": "Live: VSiN by the Books",
       "status": "live",
@@ -645,11 +689,55 @@
       "channel": "Next Level Sports HD",
       "title": "Live: Street Cricket",
       "status": "live",
-      "start_ist": "2026-12-31 04:30 PM IST",
-      "stop_ist": "2026-12-31 06:30 PM IST",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 10:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-next-level-sports-hd-live-street-crick-88d124ae12e0.png",
       "sport": "cricket",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NFL Network",
+      "title": "Live: Good Morning Football",
+      "status": "live",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-live-good-morning-football-f4a62dc31c2a.png",
+      "sport": "football",
+      "tournament": "NFL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NFL Network ALT - Canadian Feed",
+      "title": "Live: Good Morning Football",
+      "status": "live",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-alt-canadian-feed-live-goo-280a7e1fa59b.png",
+      "sport": "football",
+      "tournament": "NFL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NFL Network ALT - Canadian Feed HD",
+      "title": "Live: Good Morning Football",
+      "status": "live",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-alt-canadian-feed-hd-live--4292a5882fd7.png",
+      "sport": "football",
+      "tournament": "NFL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NFL Network HD",
+      "title": "Live: Good Morning Football",
+      "status": "live",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-hd-live-good-morning-footb-e490301c304c.png",
+      "sport": "football",
+      "tournament": "NFL",
       "m3u_matched": false
     },
     {
@@ -664,22 +752,11 @@
       "m3u_matched": false
     },
     {
-      "channel": "Rai Sport HD",
-      "title": "Live: Atletica",
-      "status": "live",
-      "start_ist": "2026-12-31 05:15 PM IST",
-      "stop_ist": "2026-12-31 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rai-sport-hd-live-atletica-bdf237fcd3ac.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Sky Racing 1",
       "title": "LIVE: Sky Racing 1 Late Night",
       "status": "live",
-      "start_ist": "2026-12-31 04:30 PM IST",
-      "stop_ist": "2026-12-31 06:30 PM IST",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 11:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-sky-racing-1-late-ni-a6496a2c86b6.png",
       "sport": "motorsport",
       "tournament": "",
@@ -689,8 +766,8 @@
       "channel": "Sky Racing 1.au",
       "title": "LIVE: Sky Racing 1 Late Night",
       "status": "live",
-      "start_ist": "2026-12-31 04:30 PM IST",
-      "stop_ist": "2026-12-31 06:30 PM IST",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 11:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-sky-racing-1-late-9d925e2b0bc5.png",
       "sport": "motorsport",
       "tournament": "",
@@ -698,22 +775,22 @@
     },
     {
       "channel": "Sky Racing 2",
-      "title": "LIVE: Sky Racing 2 Race Night",
+      "title": "LIVE: Sky Racing 2 Late Night",
       "status": "live",
-      "start_ist": "2026-12-31 12:30 PM IST",
-      "stop_ist": "2026-12-31 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-live-sky-racing-2-race-ni-adb7a69051d1.png",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-live-sky-racing-2-late-ni-d20e335a8f0c.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 2.au",
-      "title": "LIVE: Sky Racing 2 Race Night",
+      "title": "LIVE: Sky Racing 2 Late Night",
       "status": "live",
-      "start_ist": "2026-12-31 12:30 PM IST",
-      "stop_ist": "2026-12-31 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-race-092ef2981117.png",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-late-347fb4ee0df5.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
@@ -758,6 +835,17 @@
       "start_ist": "2026-12-31 05:30 PM IST",
       "stop_ist": "2026-12-31 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-pittsburgh-plus-live-vsin-by-fa2fc5e7901f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TF1 HD",
+      "title": "Live: La météo",
+      "status": "live",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 06:35 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tf1-hd-live-la-m-t-o-1f17637c55e2.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -832,8 +920,8 @@
       "channel": "VSIN Vegas Sports and Information Network",
       "title": "Live: VSiN by the Books",
       "status": "live",
-      "start_ist": "2026-12-31 05:30 PM IST",
-      "stop_ist": "2026-12-31 06:30 PM IST",
+      "start_ist": "2026-12-31 06:30 PM IST",
+      "stop_ist": "2026-12-31 07:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-b41e660ae811.png",
       "sport": "default",
       "tournament": "",
