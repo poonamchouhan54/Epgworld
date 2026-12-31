@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 06:55:40 AM IST",
+  "checkedAt_ist": "2026-12-31 07:01:10 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 282,
+  "liveChannelsCount": 322,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 280,
+      "liveCount": 320,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 130"
+      "error": "not well-formed (invalid token): line 9, column 109"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 235,
+      "liveCount": 275,
       "error": null
     }
   ],
@@ -122,6 +122,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-vspovis-v-sport-vinter-live-ishockey-n-72aa54cc4808.png",
       "sport": "hockey",
       "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Arizona Family Sports",
+      "title": "Live: Suns Gametime",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-arizona-family-sports-live-suns-gameti-45366a1dafe0.png",
+      "sport": "basketball",
+      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -323,6 +334,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "Fox Deportes HD",
+      "title": "Live: Béisbol Liga Mexicana del Pacífico",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 10:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fox-deportes-hd-live-b-isbol-liga-mexi-8500a1d3615a.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "FS1 Fox Sports 1 HD",
       "title": "Live: College Basketball",
       "status": "live",
@@ -400,6 +422,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "K05JU-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k05ju-d-live-utah-jazz-pregame-9309e8368001.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K07UY-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k07uy-d-live-utah-jazz-pregame-04db41586c6d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K09TH-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -444,6 +488,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K16EW-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k16ew-d-live-utah-jazz-pregame-4b128f0d77dd.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K16KR-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -477,6 +532,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K17DM-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k17dm-d-live-utah-jazz-pregame-571836d10693.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K17GT-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -499,6 +565,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K18ET-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k18et-d-live-utah-jazz-pregame-e3ac50f7c179.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K18KO-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -506,6 +583,39 @@
       "stop_ist": "2026-12-31 08:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-k18ko-d-live-college-basketball-b665a5a99c85.png",
       "sport": "basketball",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K18LD-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k18ld-d-live-utah-jazz-pregame-4c3b3964bf51.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K19DU-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k19du-d-live-utah-jazz-pregame-09e97a89a562.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K19FZ-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k19fz-d-live-utah-jazz-pregame-fbfc0618273f.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -521,6 +631,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K21DY-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k21dy-d-live-utah-jazz-pregame-64f0c8cb7a3e.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K22CU-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -528,6 +649,28 @@
       "stop_ist": "2026-12-31 08:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-k22cu-d-live-college-basketball-b3d609f3c92d.png",
       "sport": "basketball",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K22GW-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k22gw-d-live-utah-jazz-pregame-8de18976c716.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K22JG-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k22jg-d-live-utah-jazz-pregame-eaada32fc770.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -543,6 +686,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K23FK-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k23fk-d-live-utah-jazz-pregame-f3e5305dd6f3.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K23FY-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -550,6 +704,28 @@
       "stop_ist": "2026-12-31 08:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-k23fy-d-live-college-basketball-dd91c9061138.png",
       "sport": "basketball",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K23GR-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k23gr-d-live-utah-jazz-pregame-3e14599a8d4d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K24CY-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k24cy-d-live-utah-jazz-pregame-c66ed6c00a29.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -642,6 +818,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K29II-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k29ii-d-live-utah-jazz-pregame-7c5cacf520be.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K29IZ-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -719,6 +906,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "K31KC-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k31kc-d-live-utah-jazz-pregame-d6b60481732c.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K31LB-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k31lb-d-live-utah-jazz-pregame-b0dfacf469a0.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K32IT-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -748,6 +957,17 @@
       "stop_ist": "2026-12-31 08:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-k33ho-d-live-college-basketball-e2af6a6c6408.png",
       "sport": "basketball",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K33HX-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k33hx-d-live-utah-jazz-pregame-6356b0088a93.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -796,6 +1016,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K36JW-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k36jw-d-live-utah-jazz-pregame-63085553a768.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K38IF-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -807,6 +1038,39 @@
       "m3u_matched": false
     },
     {
+      "channel": "K38MF-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k38mf-d-live-utah-jazz-pregame-2f6932c4fd67.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K39FQ-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k39fq-d-live-utah-jazz-pregame-d947e2ba6d0c.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K39IS-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k39is-d-live-utah-jazz-pregame-85f2ca057925.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K41KE-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -814,6 +1078,28 @@
       "stop_ist": "2026-12-31 08:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-k41ke-d-live-college-basketball-f9c8d76dc1a4.png",
       "sport": "basketball",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K42EX-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k42ex-d-live-utah-jazz-pregame-5d4bcb52eb27.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K42IW-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k42iw-d-live-utah-jazz-pregame-3b56b8d0cf52.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -862,6 +1148,61 @@
       "m3u_matched": false
     },
     {
+      "channel": "K44DR-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k44dr-d-live-utah-jazz-pregame-db54e206c41b.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K44DU-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k44du-d-live-utah-jazz-pregame-36b3c0f1bb8a.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K44JU-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k44ju-d-live-utah-jazz-pregame-469f128ef07b.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K45GM-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k45gm-d-live-utah-jazz-pregame-7d5bb444cc22.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K45LI-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k45li-d-live-utah-jazz-pregame-8180eacad23e.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K46IW-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -869,6 +1210,17 @@
       "stop_ist": "2026-12-31 08:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-k46iw-d-live-college-basketball-ceda246c6772.png",
       "sport": "basketball",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K46KK-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k46kk-d-live-utah-jazz-pregame-6eca90e8ff4a.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -917,6 +1269,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K50HL-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k50hl-d-live-utah-jazz-pregame-93ba280103c3.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K50LI-D",
       "title": "Live: College Basketball",
       "status": "live",
@@ -935,6 +1298,17 @@
       "stop_ist": "2026-12-31 08:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-k51bk-30-live-college-basketball-87485360ef72.png",
       "sport": "basketball",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K51GG-D",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k51gg-d-live-utah-jazz-pregame-1e15861bc4ef.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -958,6 +1332,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-kaut-dt-live-college-basketball-46a2ad879c46.png",
       "sport": "basketball",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KAZS-DT",
+      "title": "Live: Suns Gametime",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-kazs-dt-live-suns-gametime-5f520e90bbce.png",
+      "sport": "basketball",
+      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -1159,6 +1544,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "KJZZ-DT",
+      "title": "Live: Utah Jazz Pregame",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kjzz-dt-live-utah-jazz-pregame-da60ed9cb10a.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "KLCW-DT",
       "title": "Live: College Basketball",
       "status": "live",
@@ -1171,11 +1567,11 @@
     },
     {
       "channel": "KMCI-DT",
-      "title": "Live: Women's College Basketball",
+      "title": "Live: College Basketball",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 07:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-kmci-dt-live-women-s-college-basketbal-a4c22fa02dc7.png",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 09:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-kmci-dt-live-college-basketball-bfb5d88d925d.png",
       "sport": "basketball",
       "tournament": "",
       "m3u_matched": false
@@ -1222,6 +1618,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-kolo-dt3-live-college-basketball-c9c988b3939c.png",
       "sport": "basketball",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KPHE-LD",
+      "title": "Live: Suns Gametime",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-kphe-ld-live-suns-gametime-ad3875de5841.png",
+      "sport": "basketball",
+      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -1330,17 +1737,6 @@
       "start_ist": "2026-12-31 06:30 AM IST",
       "stop_ist": "2026-12-31 08:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-kskn-dt-live-college-basketball-2ac25e773ef9.png",
-      "sport": "basketball",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KSMO-DT",
-      "title": "Live: Women's College Basketball",
-      "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 07:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-ksmo-dt-live-women-s-college-basketbal-392807fd03c1.png",
       "sport": "basketball",
       "tournament": "",
       "m3u_matched": false
@@ -1478,17 +1874,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "KXHG-LD",
-      "title": "Live: Fútbol Premier League",
-      "status": "live",
-      "start_ist": "2026-12-31 04:30 AM IST",
-      "stop_ist": "2026-12-31 07:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-kxhg-ld-live-f-tbol-premier-league-3ae114009849.png",
-      "sport": "soccer",
-      "tournament": "EPL",
-      "m3u_matched": false
-    },
-    {
       "channel": "KXMA-DT",
       "title": "Live: College Basketball",
       "status": "live",
@@ -1566,17 +1951,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "KYPK-LD",
-      "title": "Live: Fútbol Premier League",
-      "status": "live",
-      "start_ist": "2026-12-31 04:30 AM IST",
-      "stop_ist": "2026-12-31 07:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-kypk-ld-live-f-tbol-premier-league-9d69fcbc0670.png",
-      "sport": "soccer",
-      "tournament": "EPL",
-      "m3u_matched": false
-    },
-    {
       "channel": "KYUU-LD",
       "title": "Live: College Basketball",
       "status": "live",
@@ -1632,6 +2006,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "MSG National",
+      "title": "Live: NY Knicks Pre-Game",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-national-live-ny-knicks-pre-game-4e79e18da414.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG Plus",
+      "title": "Live: NY Knicks Pre-Game",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-plus-live-ny-knicks-pre-game-cc051e06967e.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "MSG Plus (Zone 2)",
       "title": "Live: NHL Hockey",
       "status": "live",
@@ -1651,6 +2047,50 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-msg-plus-syracuse-live-nhl-hockey-935cada4dfe5.png",
       "sport": "hockey",
       "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG Sportsnet Zone 1 HD",
+      "title": "Live: NY Knicks Pre-Game",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-sportsnet-zone-1-hd-live-ny-knicks-fb72ce6aec2c.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG Sportsnet Zone 3 (MSG WNY)",
+      "title": "Live: NY Knicks Pre-Game",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-sportsnet-zone-3-msg-wny-live-ny-k-14e302f36899.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG SportsZone",
+      "title": "Live: NY Knicks Pre-Game",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-sportszone-live-ny-knicks-pre-game-c3a6058dca5b.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG Zone 1",
+      "title": "Live: NY Knicks Pre-Game",
+      "status": "live",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 07:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-zone-1-live-ny-knicks-pre-game-9ede906bf984.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -2667,11 +3107,11 @@
     },
     {
       "channel": "WJDE-CD",
-      "title": "Live: Women's College Basketball",
+      "title": "Live: College Basketball",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 AM IST",
-      "stop_ist": "2026-12-31 07:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-wjde-cd-live-women-s-college-basketbal-dea6b4b9f2fe.png",
+      "start_ist": "2026-12-31 07:00 AM IST",
+      "stop_ist": "2026-12-31 09:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-wjde-cd-live-college-basketball-cb06e4e649da.png",
       "sport": "basketball",
       "tournament": "",
       "m3u_matched": false
