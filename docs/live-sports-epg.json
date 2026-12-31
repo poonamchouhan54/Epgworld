@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 07:25:41 PM IST",
+  "checkedAt_ist": "2026-12-31 07:31:23 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 78,
+  "liveChannelsCount": 76,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 74,
+      "liveCount": 72,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 134"
+      "error": "not well-formed (invalid token): line 9, column 109"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 19,
+      "liveCount": 20,
       "error": null
     }
   ],
@@ -82,22 +82,22 @@
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Fight Quest",
+      "title": "Live: KNOCKOUTS!",
       "status": "live",
-      "start_ist": "2026-12-31 06:30 PM IST",
-      "stop_ist": "2026-12-31 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-quest-8b45343eb14b.png",
+      "start_ist": "2026-12-31 07:30 PM IST",
+      "stop_ist": "2026-12-31 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-knockouts-7abfc933e97c.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Fight Quest",
+      "title": "Live: KNOCKOUTS!",
       "status": "live",
-      "start_ist": "2026-12-31 06:30 PM IST",
-      "stop_ist": "2026-12-31 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-que-b4c41f12aea0.png",
+      "start_ist": "2026-12-31 07:30 PM IST",
+      "stop_ist": "2026-12-31 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-knockouts-3d757f081f33.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -120,6 +120,28 @@
       "start_ist": "2026-12-31 06:25 PM IST",
       "stop_ist": "2026-12-31 08:05 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-yle2-yle-tv2-live-fis-m-kihyppy-maailm-ffcb5f5a2cc3.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Altitude Sports",
+      "title": "Live: Moser, Lombardi & Kane on Altitude Radio 92.5",
+      "status": "live",
+      "start_ist": "2026-12-31 07:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-altitude-sports-live-moser-lombardi-ka-8ef50ff50655.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Altitude Sports 2 HD",
+      "title": "Live: Moser, Lombardi & Kane on Altitude Radio 92.5",
+      "status": "live",
+      "start_ist": "2026-12-31 07:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-altitude-sports-2-hd-live-moser-lombar-2bf055db85fa.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -664,17 +686,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "NBC Sports Now",
-      "title": "Live: PFT Live",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 PM IST",
-      "stop_ist": "2026-12-31 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-now-live-pft-live-5782c8b6e6d0.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "NESN+ New England Sports Network Plus",
       "title": "Live: VSiN by the Books",
       "status": "live",
@@ -840,28 +851,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "The Fight Network",
-      "title": "Live: Super RIZIN 5",
-      "status": "live",
-      "start_ist": "2026-12-31 09:30 AM IST",
-      "stop_ist": "2026-12-31 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-the-fight-network-live-super-rizin-5-0d63429b371e.png",
-      "sport": "boxing",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "The Fight Network HD",
-      "title": "Live: Super RIZIN 5",
-      "status": "live",
-      "start_ist": "2026-12-31 09:30 AM IST",
-      "stop_ist": "2026-12-31 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-the-fight-network-hd-live-super-rizin--902e463440b1.png",
-      "sport": "boxing",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "TNT Sports 1 HD",
       "title": "Live: Ski Jumping World Cup",
       "status": "live",
@@ -895,22 +884,11 @@
       "m3u_matched": false
     },
     {
-      "channel": "Virgin Radio",
-      "title": "Live: Gemma Cairney",
-      "status": "live",
-      "start_ist": "2026-12-31 03:30 PM IST",
-      "stop_ist": "2026-12-31 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-virgin-radio-live-gemma-cairney-8dce8c55e83f.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "VSIN Vegas Sports and Information Network",
       "title": "Live: VSiN by the Books",
       "status": "live",
-      "start_ist": "2026-12-31 06:30 PM IST",
-      "stop_ist": "2026-12-31 07:30 PM IST",
+      "start_ist": "2026-12-31 07:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-b41e660ae811.png",
       "sport": "default",
       "tournament": "",
