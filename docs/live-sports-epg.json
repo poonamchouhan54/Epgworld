@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2026-12-31 04:25:43 PM IST",
+  "checkedAt_ist": "2026-12-31 04:31:40 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 22,
-  "m3uMatchedCount": 1,
+  "liveChannelsCount": 35,
+  "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 19,
+      "liveCount": 30,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 4,
+      "liveCount": 6,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 150"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,40 +64,51 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 2,
+      "liveCount": 11,
       "error": null
     }
   ],
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Mega Fights in 60",
+      "title": "Live: World Class Championship Boxing",
       "status": "live",
-      "start_ist": "2026-12-31 03:30 PM IST",
-      "stop_ist": "2026-12-31 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-mega-fights--aa5e7c93e094.png",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-world-class--ef83c62f37af.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Mega Fights in 60",
+      "title": "Live: World Class Championship Boxing",
       "status": "live",
-      "start_ist": "2026-12-31 03:30 PM IST",
-      "stop_ist": "2026-12-31 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-mega-figh-4a096a82ded8.png",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-world-cla-f085bb59ad66.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "CBCT",
-      "title": "Live: Island Morning",
+      "channel": "CBS Sports Network HD",
+      "title": "Live: Boomer and Gio",
       "status": "live",
-      "start_ist": "2026-12-31 03:40 PM IST",
-      "stop_ist": "2026-12-31 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cbct-live-island-morning-c5b43e15e7df.png",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cbs-sports-network-hd-live-boomer-and--e5c3a827e949.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ESPNU HD",
+      "title": "Live: Unsportsmanlike with Evan, Canty and Michelle",
+      "status": "live",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espnu-hd-live-unsportsmanlike-with-eva-eaeb08ad0d25.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -125,13 +136,90 @@
       "m3u_matched": false
     },
     {
-      "channel": "NBC Sports Philadelphia HD",
-      "title": "Live: NBC10 News Today at 5:30a",
+      "channel": "Monumental Sports Network HD",
+      "title": "Live: The Sports Junkies",
       "status": "live",
-      "start_ist": "2026-12-31 04:00 PM IST",
-      "stop_ist": "2026-12-31 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-philadelphia-hd-live-nbc10--e045256b1163.png",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-monumental-sports-network-hd-live-the--71d6d5267f23.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Monumental Sports Network Outer Market",
+      "title": "Live: The Sports Junkies",
+      "status": "live",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-monumental-sports-network-outer-market-0b571534ad6f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG National",
+      "title": "Live: DiPietro & Rothenberg",
+      "status": "live",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-national-live-dipietro-rothenberg-fbb8bbd2e17c.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG SportsZone",
+      "title": "Live: DiPietro & Rothenberg",
+      "status": "live",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-sportszone-live-dipietro-rothenber-2451e5ea99d1.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG Zone 1",
+      "title": "Live: DiPietro & Rothenberg",
+      "status": "live",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-zone-1-live-dipietro-rothenberg-50bf15c0e093.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG Zone 3 HD",
+      "title": "Live: DiPietro & Rothenberg",
+      "status": "live",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-zone-3-hd-live-dipietro-rothenberg-ae144fa6bb76.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NBC Sports Philadelphia HD",
+      "title": "Live: NBC10 News Today at 6a",
+      "status": "live",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 05:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-philadelphia-hd-live-nbc10--586253dc593d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Next Level Sports HD",
+      "title": "Live: Street Cricket",
+      "status": "live",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-next-level-sports-hd-live-street-crick-88d124ae12e0.png",
+      "sport": "cricket",
       "tournament": "",
       "m3u_matched": false
     },
@@ -159,22 +247,22 @@
     },
     {
       "channel": "Sky Racing 1",
-      "title": "LIVE: Sky Racing 1 Race Night",
+      "title": "LIVE: Sky Racing 1 Late Night",
       "status": "live",
-      "start_ist": "2026-12-31 12:30 PM IST",
-      "stop_ist": "2026-12-31 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-sky-racing-1-race-ni-41f5242804f6.png",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-sky-racing-1-late-ni-a6496a2c86b6.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 1.au",
-      "title": "LIVE: Sky Racing 1 Race Night",
+      "title": "LIVE: Sky Racing 1 Late Night",
       "status": "live",
-      "start_ist": "2026-12-31 12:30 PM IST",
-      "stop_ist": "2026-12-31 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-sky-racing-1-race-532cd8c800da.png",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-sky-racing-1-late-9d925e2b0bc5.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
@@ -198,6 +286,17 @@
       "stop_ist": "2026-12-31 06:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-race-092ef2981117.png",
       "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports 5",
+      "title": "Live: Ref Watch",
+      "status": "live",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 05:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-5-live-ref-watch-197588df5e25.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -246,23 +345,67 @@
       "m3u_matched": false
     },
     {
-      "channel": "SkySp News HD",
-      "title": "Live: Sky Sports FC",
+      "channel": "Sky Sports News",
+      "title": "Live: Ref Watch",
       "status": "live",
-      "start_ist": "2026-12-31 03:30 PM IST",
-      "stop_ist": "2026-12-31 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-skysp-news-hd-live-sky-sports-fc-5b95d450e1e0.png",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 05:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-news-live-ref-watch-99d9a73b00b6.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports News.uk",
+      "title": "Live: Ref Watch",
+      "status": "live",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 05:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-news-uk-live-ref-watch-4c554ddfbb4e.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports Premier League.uk",
+      "title": "Live: Ref Watch",
+      "status": "live",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 05:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-sky-sports-premier-league-uk-live-ref--9109a0021a13.png",
+      "sport": "soccer",
+      "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports Racing HD",
+      "title": "Live: Raceday",
+      "status": "live",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-sports-racing-hd-live-raceday-aed7047b4bd9.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
+      "channel": "SkySp News HD",
+      "title": "Live: Ref Watch",
+      "status": "live",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 05:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-skysp-news-hd-live-ref-watch-c11c42549e4d.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "SkySp PL HD",
-      "title": "Live: Sky Sports FC",
+      "title": "Live: Ref Watch",
       "status": "live",
-      "start_ist": "2026-12-31 03:30 PM IST",
-      "stop_ist": "2026-12-31 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-skysp-pl-hd-live-sky-sports-fc-bc888af4c898.png",
+      "start_ist": "2026-12-31 04:30 PM IST",
+      "stop_ist": "2026-12-31 05:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-skysp-pl-hd-live-ref-watch-e5ca83cdd233.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
