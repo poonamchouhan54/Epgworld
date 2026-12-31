@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2026-12-31 04:46:00 PM IST",
+  "checkedAt_ist": "2026-12-31 04:50:53 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 118"
+      "error": "not well-formed (invalid token): line 9, column 127"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -511,11 +511,11 @@
     },
     {
       "channel": "Willow Cricket HD",
-      "title": "Live: Cricket Preview",
+      "title": "Live: Cricket Review",
       "status": "live",
-      "start_ist": "2026-12-31 01:30 PM IST",
-      "stop_ist": "2026-12-31 04:50 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-willow-cricket-hd-live-cricket-preview-98c5be134311.png",
+      "start_ist": "2026-12-31 04:50 PM IST",
+      "stop_ist": "2026-12-31 05:20 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-willow-cricket-hd-live-cricket-review-68716506bf4a.png",
       "sport": "cricket",
       "tournament": "",
       "m3u_matched": false
