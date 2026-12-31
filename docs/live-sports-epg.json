@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 09:31:24 PM IST",
+  "checkedAt_ist": "2026-12-31 09:35:35 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 36,
+  "liveChannelsCount": 38,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 32,
+      "liveCount": 33,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 4,
+      "liveCount": 5,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 139"
+      "error": "not well-formed (invalid token): line 9, column 137"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -330,6 +330,28 @@
       "stop_ist": "2026-12-31 10:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-next-level-sports-hd-live-street-crick-88d124ae12e0.png",
       "sport": "cricket",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Politics Punjab.uk",
+      "title": "Live: Ranjit Nagara",
+      "status": "live",
+      "start_ist": "2026-12-31 09:35 PM IST",
+      "stop_ist": "2026-12-31 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-politics-punjab-uk-live-ranjit-nagara-a2eeb38256f3.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "POLITICSPUNJAB",
+      "title": "Live: Ranjit Nagara",
+      "status": "live",
+      "start_ist": "2026-12-31 09:35 PM IST",
+      "stop_ist": "2026-12-31 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-politicspunjab-live-ranjit-nagara-863f483a6a2e.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
