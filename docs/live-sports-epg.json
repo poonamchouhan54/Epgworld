@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 09:55:39 PM IST",
+  "checkedAt_ist": "2026-12-31 10:01:11 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 36,
+  "liveChannelsCount": 41,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 31,
+      "liveCount": 36,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 150"
+      "error": "not well-formed (invalid token): line 9, column 115"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,22 +64,11 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 13,
+      "liveCount": 17,
       "error": null
     }
   ],
   "channels": [
-    {
-      "channel": "[ATGLIVE] ATG Live",
-      "title": "Live: V75 Direkt",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 PM IST",
-      "stop_ist": "2026-12-31 10:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-atglive-atg-live-live-v75-direkt-120860444851.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
     {
       "channel": "[FIGHTNO] Fight Sports",
       "title": "Live: Mega Fights in 60",
@@ -99,17 +88,6 @@
       "stop_ist": "2026-12-31 10:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-mega-figh-4a096a82ded8.png",
       "sport": "boxing",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "[TV12HD] TV12 HD",
-      "title": "Live: V75 Direkt",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 PM IST",
-      "stop_ist": "2026-12-31 10:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tv12hd-tv12-hd-live-v75-direkt-42cef9f0d340.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -257,6 +235,50 @@
       "m3u_matched": false
     },
     {
+      "channel": "Fox Sports Racing",
+      "title": "Live: Horse Racing",
+      "status": "live",
+      "start_ist": "2026-12-31 10:00 PM IST",
+      "stop_ist": "2027-01-01 03:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fox-sports-racing-live-horse-racing-0943198144de.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Fox Sports Racing HD",
+      "title": "Live: Horse Racing",
+      "status": "live",
+      "start_ist": "2026-12-31 10:00 PM IST",
+      "stop_ist": "2027-01-01 03:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fox-sports-racing-hd-live-horse-racing-7ceaf69c320b.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FS2 Fox Sports 2 HD",
+      "title": "Live: Horse Racing",
+      "status": "live",
+      "start_ist": "2026-12-31 10:00 PM IST",
+      "stop_ist": "2027-01-01 03:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fs2-fox-sports-2-hd-live-horse-racing-5f5db91f2185.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FS2 HD",
+      "title": "Live: Horse Racing",
+      "status": "live",
+      "start_ist": "2026-12-31 10:00 PM IST",
+      "stop_ist": "2027-01-01 03:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fs2-hd-live-horse-racing-7cb64cd5ddb6.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Game+ Game Plus HD",
       "title": "Live: A Numbers Game",
       "status": "live",
@@ -285,6 +307,17 @@
       "start_ist": "2026-12-31 08:30 PM IST",
       "stop_ist": "2027-01-01 12:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-monumental-sports-network-outer-market-92b3f3018bb9.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG SportsZone",
+      "title": "Live: NY Knicks Post Game",
+      "status": "live",
+      "start_ist": "2026-12-31 10:00 PM IST",
+      "stop_ist": "2026-12-31 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-sportszone-live-ny-knicks-post-gam-79cea57e8e16.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -356,6 +389,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "SEC Network HD",
+      "title": "Live: SEC Now",
+      "status": "live",
+      "start_ist": "2026-12-31 10:00 PM IST",
+      "stop_ist": "2026-12-31 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sec-network-hd-live-sec-now-027f4ec8d5b8.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Sky Racing 1",
       "title": "LIVE: Sky Racing 1 Late Night",
       "status": "live",
@@ -408,6 +452,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-sportsnet-360-hd-live-the-raptors-show-e81e5fe9ea5b.png",
       "sport": "basketball",
       "tournament": "NBA",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TF1 HD",
+      "title": "Live: Star Academy : la quotidienne",
+      "status": "live",
+      "start_ist": "2026-12-31 10:00 PM IST",
+      "stop_ist": "2026-12-31 11:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tf1-hd-live-star-academy-la-quotidienn-6ee92649a9f5.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
