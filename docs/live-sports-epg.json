@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2026-12-31 05:40:57 PM IST",
+  "checkedAt_ist": "2026-12-31 05:45:52 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 72,
-  "m3uMatchedCount": 2,
+  "liveChannelsCount": 67,
+  "m3uMatchedCount": 1,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 68,
+      "liveCount": 65,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 4,
+      "liveCount": 2,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 137"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -137,11 +137,11 @@
     },
     {
       "channel": "EQUtv",
-      "title": "Live: EQUTV mattina",
+      "title": "Live: Diretta corse",
       "status": "live",
-      "start_ist": "2026-12-31 05:00 PM IST",
-      "stop_ist": "2026-12-31 05:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-equtv-live-equtv-mattina-4a0e357b6e51.png",
+      "start_ist": "2026-12-31 05:45 PM IST",
+      "stop_ist": "2026-12-31 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-equtv-live-diretta-corse-1c88d0746b26.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -175,28 +175,6 @@
       "start_ist": "2026-12-31 04:30 PM IST",
       "stop_ist": "2026-12-31 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espnu-hd-live-unsportsmanlike-with-eva-eaeb08ad0d25.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Eurosport 1",
-      "title": "Live: FIS Skispringen Weltcup",
-      "status": "live",
-      "start_ist": "2026-12-31 04:40 PM IST",
-      "stop_ist": "2026-12-31 05:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-live-fis-skispringen-weltc-44ec7893477b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "Eurosport 1 E",
-      "title": "Live: FIS World Cup Ski Jumping: Garmisch-Partenkirchen: Women's HS 142 Qualification",
-      "status": "live",
-      "start_ist": "2026-12-31 04:40 PM IST",
-      "stop_ist": "2026-12-31 05:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-e-live-fis-world-cup-ski-j-da19e42e99d8.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -792,39 +770,6 @@
       "stop_ist": "2026-12-31 07:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-the-fight-network-hd-live-super-rizin--902e463440b1.png",
       "sport": "boxing",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 1 HD",
-      "title": "Live: Ski Jumping World Cup",
-      "status": "live",
-      "start_ist": "2026-12-31 04:45 PM IST",
-      "stop_ist": "2026-12-31 05:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-ski-jumping-world-d3d06b8c2919.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 1.uk",
-      "title": "Live: Ski Jumping World Cup",
-      "status": "live",
-      "start_ist": "2026-12-31 04:45 PM IST",
-      "stop_ist": "2026-12-31 05:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-uk-live-ski-jumping-world-75945f264c3e.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 5.uk",
-      "title": "Live: Ski Jumping Four Hills: Four Hills - Event 2",
-      "status": "live",
-      "start_ist": "2026-12-31 04:40 PM IST",
-      "stop_ist": "2026-12-31 05:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-5-uk-live-ski-jumping-four--c1147033cc84.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
