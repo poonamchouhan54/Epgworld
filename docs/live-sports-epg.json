@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 09:40:50 PM IST",
+  "checkedAt_ist": "2026-12-31 09:45:55 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 38,
+  "liveChannelsCount": 37,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 33,
+      "liveCount": 32,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 136"
+      "error": "not well-formed (invalid token): line 9, column 123"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -364,17 +364,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-premier-sports-2-hd-live-elite-ice-hoc-5b1b731c1772.png",
       "sport": "hockey",
       "tournament": "IIHF HOCKEY",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Racing UK",
-      "title": "Live: Racing",
-      "status": "live",
-      "start_ist": "2026-12-31 05:30 PM IST",
-      "stop_ist": "2026-12-31 09:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-racing-uk-live-racing-7c541218244c.png",
-      "sport": "motorsport",
-      "tournament": "",
       "m3u_matched": false
     },
     {
