@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 12:55:42 AM IST",
+  "checkedAt_ist": "2027-01-01 01:01:19 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 502,
+  "liveChannelsCount": 510,
   "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 500,
+      "liveCount": 508,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 136"
+      "error": "not well-formed (invalid token): line 9, column 137"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,29 +64,29 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 455,
+      "liveCount": 461,
       "error": null
     }
   ],
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Mega Fights",
+      "title": "Live: Xtreme Martial Arts",
       "status": "live",
-      "start_ist": "2026-12-31 10:30 PM IST",
-      "stop_ist": "2027-01-01 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-mega-fights-4036dcacebac.png",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-xtreme-marti-e55f39dce651.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Mega Fights",
+      "title": "Live: Xtreme Martial Arts",
       "status": "live",
-      "start_ist": "2026-12-31 10:30 PM IST",
-      "stop_ist": "2027-01-01 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-mega-figh-ee98429ddd0f.png",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-xtreme-ma-cbae635a69ed.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -279,6 +279,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "GAME 10",
+      "title": "Live: NHL Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-10-live-nhl-pregame-93a013d71fc4.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
       "channel": "GAME 2",
       "title": "Live: NHL Hockey",
       "status": "live",
@@ -356,11 +367,22 @@
       "m3u_matched": false
     },
     {
+      "channel": "GAME 9",
+      "title": "Live: NHL Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-9-live-nhl-pregame-be4fb2c4b545.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
       "channel": "Game+ Game Plus HD",
       "title": "Live: VSiN Best Bets",
       "status": "live",
-      "start_ist": "2027-01-01 12:30 AM IST",
-      "stop_ist": "2027-01-01 01:00 AM IST",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-game-game-plus-hd-live-vsin-best-bets-7b8cb1abfc64.png",
       "sport": "default",
       "tournament": "",
@@ -829,6 +851,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K17HB-D",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k17hb-d-live-vegas-golden-knights-preg-d5f9c36d9775.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K17HE-D",
       "title": "Live: College Football",
       "status": "live",
@@ -1134,6 +1167,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-k22na-d-live-college-football-8430639d9290.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K23DT-D",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k23dt-d-live-vegas-golden-knights-preg-d297720c2dfb.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -1599,6 +1643,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K32GW-LD",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k32gw-ld-live-vegas-golden-knights-pre-2ea94693adec.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K33DB-D",
       "title": "Live: College Football",
       "status": "live",
@@ -1907,6 +1962,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K40MV-D",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k40mv-d-live-vegas-golden-knights-preg-e1547bd8266d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K41CB-D",
       "title": "Live: College Football",
       "status": "live",
@@ -2171,6 +2237,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K47HP-D",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k47hp-d-live-vegas-golden-knights-preg-f2a9c7083d73.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "K47KU-D",
       "title": "Live: College Football",
       "status": "live",
@@ -2256,6 +2333,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-k49ct-d-live-college-football-b7f8eaa4bafe.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K49MD-D",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k49md-d-live-vegas-golden-knights-preg-b57ceccf78e2.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -3062,6 +3150,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "KNSN-DT",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-knsn-dt-live-vegas-golden-knights-preg-9ab19be4810f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "KOAM-DT",
       "title": "Live: College Football",
       "status": "live",
@@ -3865,13 +3964,13 @@
       "m3u_matched": false
     },
     {
-      "channel": "RFD TV HD",
-      "title": "Live: Commodity Talk With the Cow Guy",
+      "channel": "Ryz Sports Network",
+      "title": "Live: Women's College Basketball",
       "status": "live",
-      "start_ist": "2027-01-01 12:00 AM IST",
-      "stop_ist": "2027-01-01 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rfd-tv-hd-live-commodity-talk-with-the-3217154f047b.png",
-      "sport": "default",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 03:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-ryz-sports-network-live-women-s-colleg-e6aa99e40170.png",
+      "sport": "basketball",
       "tournament": "",
       "m3u_matched": false
     },
@@ -5108,17 +5207,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "WRDC-DT",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2026-12-31 11:30 PM IST",
-      "stop_ist": "2027-01-01 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wrdc-dt-live-nba-basketball-f14fddce6d12.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
       "channel": "WRDW-DT",
       "title": "Live: College Football",
       "status": "live",
@@ -5361,17 +5449,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "WUJX-LD",
-      "title": "Live: La trifulka",
-      "status": "live",
-      "start_ist": "2027-01-01 12:30 AM IST",
-      "stop_ist": "2027-01-01 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wujx-ld-live-la-trifulka-0f31cb8c4583.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "WUPA-DT",
       "title": "Live: College Football",
       "status": "live",
@@ -5424,6 +5501,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-wvtm-dt4-live-college-football-41588eec3f3a.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
+      "m3u_matched": false
+    },
+    {
+      "channel": "WVTV-DT2",
+      "title": "Live: Milwaukee Bucks Pre-Game",
+      "status": "live",
+      "start_ist": "2027-01-01 01:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wvtv-dt2-live-milwaukee-bucks-pre-game-3f2897662598.png",
+      "sport": "basketball",
+      "tournament": "NBA",
       "m3u_matched": false
     },
     {
