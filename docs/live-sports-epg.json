@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-01 02:55:41 AM IST",
+  "checkedAt_ist": "2027-01-01 03:01:20 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 557,
-  "m3uMatchedCount": 6,
+  "liveChannelsCount": 551,
+  "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 555,
+      "liveCount": 549,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 122"
+      "error": "not well-formed (invalid token): line 9, column 139"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 497,
+      "liveCount": 493,
       "error": null
     }
   ],
@@ -425,8 +425,8 @@
       "channel": "Game+ Game Plus HD",
       "title": "Live: VSiN Best Bets",
       "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 03:00 AM IST",
+      "start_ist": "2027-01-01 03:00 AM IST",
+      "stop_ist": "2027-01-01 03:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-game-game-plus-hd-live-vsin-best-bets-7b8cb1abfc64.png",
       "sport": "default",
       "tournament": "",
@@ -4030,17 +4030,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Monumental Sports Network HD",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 12:30 AM IST",
-      "stop_ist": "2027-01-01 03:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-monumental-sports-network-hd-live-nhl--7e1f790aebfe.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "NBA League Pass 1",
       "title": "Live: NBA Basketball",
       "status": "live",
@@ -4317,11 +4306,11 @@
     },
     {
       "channel": "Ryz Sports Network",
-      "title": "Live: Women's College Basketball",
+      "title": "Live: College Basketball",
       "status": "live",
-      "start_ist": "2027-01-01 01:00 AM IST",
-      "stop_ist": "2027-01-01 03:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-ryz-sports-network-live-women-s-colleg-e6aa99e40170.png",
+      "start_ist": "2027-01-01 03:00 AM IST",
+      "stop_ist": "2027-01-01 05:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-ryz-sports-network-live-college-basket-e304097600b7.png",
       "sport": "basketball",
       "tournament": "",
       "m3u_matched": false
@@ -4492,17 +4481,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "SportsNet Pittsburgh HD",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 12:30 AM IST",
-      "stop_ist": "2027-01-01 03:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-sportsnet-pittsburgh-hd-live-nhl-hocke-12377d445f22.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "SportsNet Pittsburgh Plus",
       "title": "Live: Follow the Money",
       "status": "live",
@@ -4534,28 +4512,6 @@
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
-    },
-    {
-      "channel": "TSN 2",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 12:30 AM IST",
-      "stop_ist": "2027-01-01 03:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-tsn-2-live-nhl-hockey-c3e0c31e52e6.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 2 HD",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 12:30 AM IST",
-      "stop_ist": "2027-01-01 03:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-tsn-2-hd-live-nhl-hockey-265e8357ce28.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
     },
     {
       "channel": "TSN 3",
@@ -4603,24 +4559,24 @@
     },
     {
       "channel": "TSN 5",
-      "title": "Live: NHL Hockey",
+      "title": "Live: 2027 IIHF World Junior Championship",
       "status": "live",
-      "start_ist": "2027-01-01 12:30 AM IST",
-      "stop_ist": "2027-01-01 03:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-tsn-5-live-nhl-hockey-98834b4bb6ab.png",
+      "start_ist": "2027-01-01 03:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-tsn-5-live-2027-iihf-world-junior-cham-64449f450970.png",
       "sport": "hockey",
-      "tournament": "NHL",
+      "tournament": "IIHF HOCKEY",
       "m3u_matched": true
     },
     {
       "channel": "TSN 5 HD",
-      "title": "Live: NHL Hockey",
+      "title": "Live: 2027 IIHF World Junior Championship",
       "status": "live",
-      "start_ist": "2027-01-01 12:30 AM IST",
-      "stop_ist": "2027-01-01 03:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-tsn-5-hd-live-nhl-hockey-f46a0a84951e.png",
+      "start_ist": "2027-01-01 03:00 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-tsn-5-hd-live-2027-iihf-world-junior-c-d1c7e7b55cae.png",
       "sport": "hockey",
-      "tournament": "NHL",
+      "tournament": "IIHF HOCKEY",
       "m3u_matched": false
     },
     {
@@ -5149,17 +5105,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-wfsb-dt-live-college-football-550ce220950b.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WFXU-DT",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 12:30 AM IST",
-      "stop_ist": "2027-01-01 03:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-wfxu-dt-live-nhl-hockey-aa203b9eae13.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -6128,17 +6073,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wxix-dt-live-nba-basketball-3c0730afdea6.png",
       "sport": "basketball",
       "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WXPX-DT",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-01 12:30 AM IST",
-      "stop_ist": "2027-01-01 03:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-wxpx-dt-live-nhl-hockey-e41158348603.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
