@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 12:10:57 PM IST",
+  "checkedAt_ist": "2026-12-31 12:15:55 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 30,
+  "liveChannelsCount": 31,
   "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 27,
+      "liveCount": 28,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 122"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 2,
+      "liveCount": 3,
       "error": null
     }
   ],
@@ -121,6 +121,17 @@
       "stop_ist": "2026-12-31 10:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-racing-live-live-racing-intern-0142c7277817.png",
       "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KSWB-DT",
+      "title": "Live: FOX 5 Sports Final",
+      "status": "live",
+      "start_ist": "2026-12-31 12:15 PM IST",
+      "stop_ist": "2026-12-31 12:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kswb-dt-live-fox-5-sports-final-75b17da47d6a.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
