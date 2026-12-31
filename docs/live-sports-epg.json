@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 11:05:45 AM IST",
+  "checkedAt_ist": "2026-12-31 11:10:55 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 36,
+  "liveChannelsCount": 39,
   "m3uMatchedCount": 1,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 33,
+      "liveCount": 36,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 122"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 7,
+      "liveCount": 9,
       "error": null
     }
   ],
@@ -213,6 +213,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "K51HQ-D",
+      "title": "Live: 2 News Talkin' Sports",
+      "status": "live",
+      "start_ist": "2026-12-31 11:07 AM IST",
+      "stop_ist": "2026-12-31 11:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k51hq-d-live-2-news-talkin-sports-147256815147.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "KFVE-DT",
       "title": "Live: Women's College Basketball",
       "status": "live",
@@ -220,6 +231,28 @@
       "stop_ist": "2026-12-31 11:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-kfve-dt-live-women-s-college-basketbal-4e079eb51633.png",
       "sport": "basketball",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KMYU-DT",
+      "title": "Live: 2 News Talkin' Sports",
+      "status": "live",
+      "start_ist": "2026-12-31 11:07 AM IST",
+      "stop_ist": "2026-12-31 11:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kmyu-dt-live-2-news-talkin-sports-49e2e800957f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Motorvision.TV France",
+      "title": "Live: European Le Mans Series Motor Racing",
+      "status": "live",
+      "start_ist": "2026-12-31 11:10 AM IST",
+      "stop_ist": "2026-12-31 12:05 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-motorvision-tv-france-live-european-le-5e4848feee5f.png",
+      "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
