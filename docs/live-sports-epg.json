@@ -1,28 +1,28 @@
 {
-  "checkedAt_ist": "2026-12-31 02:55:41 PM IST",
+  "checkedAt_ist": "2026-12-31 03:01:29 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 19,
+  "liveChannelsCount": 21,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz",
       "status": "ok",
-      "liveCount": 0,
+      "liveCount": 1,
       "error": null
     },
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 16,
+      "liveCount": 17,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 3,
+      "liveCount": 5,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 137"
+      "error": "not well-formed (invalid token): line 9, column 119"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -71,22 +71,22 @@
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Judo for the World",
+      "title": "Live: Wide World of Fights",
       "status": "live",
-      "start_ist": "2026-12-31 02:30 PM IST",
-      "stop_ist": "2026-12-31 03:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-judo-for-the-ea3fd2afa2b7.png",
+      "start_ist": "2026-12-31 03:00 PM IST",
+      "stop_ist": "2026-12-31 03:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-wide-world-o-e3def2c152f7.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Judo for the World",
+      "title": "Live: Wide World of Fights",
       "status": "live",
-      "start_ist": "2026-12-31 02:30 PM IST",
-      "stop_ist": "2026-12-31 03:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-judo-for--f67832945710.png",
+      "start_ist": "2026-12-31 03:00 PM IST",
+      "stop_ist": "2026-12-31 03:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-wide-worl-80516e788713.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -133,6 +133,28 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-fox-cricket-live-bbl-strikers-v-stars-0d4cd78a1d1e.png",
       "sport": "cricket",
       "tournament": "BBL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Real Madrid TV",
+      "title": "Live: Open Doors Training Session",
+      "status": "live",
+      "start_ist": "2026-12-31 03:00 PM IST",
+      "stop_ist": "2026-12-31 05:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-real-madrid-tv-live-open-doors-trainin-16cf41cee65e.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Real Madrid TV.id",
+      "title": "Live: Open Doors Training Session",
+      "status": "live",
+      "start_ist": "2026-12-31 03:00 PM IST",
+      "stop_ist": "2026-12-31 05:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-real-madrid-tv-id-live-open-doors-trai-eb5c3d76f98e.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
