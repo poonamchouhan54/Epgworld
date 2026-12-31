@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 04:55:36 AM IST",
+  "checkedAt_ist": "2027-01-01 05:01:13 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 128,
+  "liveChannelsCount": 113,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 126,
+      "liveCount": 111,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 109"
+      "error": "not well-formed (invalid token): line 9, column 140"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 62,
+      "liveCount": 48,
       "error": null
     }
   ],
@@ -110,39 +110,6 @@
       "stop_ist": "2027-01-01 06:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-acc-network-live-women-s-college-baske-71c5008d9e62.png",
       "sport": "basketball",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Altitude Sports",
-      "title": "Live: Baloncesto NBA",
-      "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-altitude-sports-live-baloncesto-nba-529e4358844b.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Altitude Sports 2 HD",
-      "title": "Live: Baloncesto NBA",
-      "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-altitude-sports-2-hd-live-baloncesto-n-a69e1a87e235.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "CBS Sports Golazo Network",
-      "title": "Live: MASL Soccer",
-      "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-soccer-cbs-sports-golazo-network-live-masl-so-3cc7a2244775.png",
-      "sport": "soccer",
       "tournament": "",
       "m3u_matched": false
     },
@@ -389,6 +356,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "CTV Two - Vancouver/Victoria",
+      "title": "Live: CTV News Vancouver Island",
+      "status": "live",
+      "start_ist": "2027-01-01 05:00 AM IST",
+      "stop_ist": "2027-01-01 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-ctv-two-vancouver-victoria-live-ctv-ne-9badc3d006b4.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "CTV Vancouver HD",
       "title": "Live: 2027 IIHF World Junior Championship",
       "status": "live",
@@ -532,34 +510,34 @@
       "m3u_matched": false
     },
     {
-      "channel": "Fanduel Sports Sun",
-      "title": "Live: FanDuel Sports Network Countdown Live",
+      "channel": "FanDuel Sports Network South",
+      "title": "Live: Braves Live! Pregame",
       "status": "live",
-      "start_ist": "2027-01-01 04:00 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-live-fanduel-sports-f2d2ccc430ee.png",
+      "start_ist": "2027-01-01 05:00 AM IST",
+      "stop_ist": "2027-01-01 05:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-south-live-brav-3dbbe10cf79c.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "Fanduel Sports Sun Alt 3",
-      "title": "Live: FanDuel Sports Network Countdown Live",
+      "channel": "FanDuel Sports Network South- Carolinas",
+      "title": "Live: Braves Live! Pregame",
       "status": "live",
-      "start_ist": "2027-01-01 04:00 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-alt-3-live-fanduel--5e164e8e8f22.png",
+      "start_ist": "2027-01-01 05:00 AM IST",
+      "stop_ist": "2027-01-01 05:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-south-carolinas-2ae176093bef.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "Fanduel Sports Sun HD",
-      "title": "Live: FanDuel Sports Network Countdown Live",
+      "channel": "FanDuel Sports Network South- Tennessee (USA)",
+      "title": "Live: Braves Live! Pregame",
       "status": "live",
-      "start_ist": "2027-01-01 04:00 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-hd-live-fanduel-spo-e122cd678171.png",
+      "start_ist": "2027-01-01 05:00 AM IST",
+      "stop_ist": "2027-01-01 05:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-south-tennessee-fdce1dc01e14.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -587,28 +565,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "GAME 10",
-      "title": "Live: NHL Postgame",
-      "status": "live",
-      "start_ist": "2027-01-01 04:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-10-live-nhl-postgame-bc2af961ace7.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "GAME 9",
-      "title": "Live: NHL Postgame",
-      "status": "live",
-      "start_ist": "2027-01-01 04:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-9-live-nhl-postgame-bf30f0d7a572.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "K13AAQ-D",
       "title": "Live: PWHL Hockey",
       "status": "live",
@@ -628,17 +584,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-k18el-d-live-pwhl-hockey-eb3198ebb50c.png",
       "sport": "hockey",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K19HZ-D",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-k19hz-d-live-nba-basketball-5d36228ee359.png",
-      "sport": "basketball",
-      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -675,17 +620,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "K22KU-D",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-k22ku-d-live-nba-basketball-83a137225880.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
       "channel": "K23DB-D",
       "title": "Live: PWHL Hockey",
       "status": "live",
@@ -697,39 +631,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "K24KT-D",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-k24kt-d-live-nba-basketball-8d99e8ff3a1f.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K26CL-D",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-k26cl-d-live-nba-basketball-25ae76cf0aa3.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K32GX-D",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-k32gx-d-live-nba-basketball-e0dfffb655e2.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
       "channel": "K38LZ-D",
       "title": "Live: PWHL Hockey",
       "status": "live",
@@ -738,28 +639,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-k38lz-d-live-pwhl-hockey-928d62ee9216.png",
       "sport": "hockey",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K39FE-D",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-k39fe-d-live-nba-basketball-6e22d054d277.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KARE-DT",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-kare-dt-live-nba-basketball-2b0aaf04e5af.png",
-      "sport": "basketball",
-      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -808,11 +687,11 @@
     },
     {
       "channel": "KXLT-DT",
-      "title": "Live: NBA Basketball",
+      "title": "Live: NBA Timberwolves Post Game",
       "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-kxlt-dt-live-nba-basketball-59190e532311.png",
+      "start_ist": "2027-01-01 05:00 AM IST",
+      "stop_ist": "2027-01-01 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-kxlt-dt-live-nba-timberwolves-post-gam-a17b6ef11ad1.png",
       "sport": "basketball",
       "tournament": "NBA",
       "m3u_matched": false
@@ -984,22 +863,22 @@
     },
     {
       "channel": "NBC Sports Boston HD",
-      "title": "Live: Quick Slants",
+      "title": "Live: Early Edition",
       "status": "live",
-      "start_ist": "2027-01-01 04:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-boston-hd-live-quick-slants-e0638489a029.png",
+      "start_ist": "2027-01-01 05:00 AM IST",
+      "stop_ist": "2027-01-01 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-boston-hd-live-early-editio-fd2024112b61.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "NBC Sports Boston Outer Market",
-      "title": "Live: Quick Slants",
+      "title": "Live: Early Edition",
       "status": "live",
-      "start_ist": "2027-01-01 04:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-boston-outer-market-live-qu-11126c61e3ca.png",
+      "start_ist": "2027-01-01 05:00 AM IST",
+      "stop_ist": "2027-01-01 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-boston-outer-market-live-ea-b374e9ecb055.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1024,17 +903,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nbc-sports-california-plus-live-nba-ba-48ad51d411b9.png",
       "sport": "basketball",
       "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBC Sports Philadelphia HD",
-      "title": "Live: Birds Huddle",
-      "status": "live",
-      "start_ist": "2027-01-01 04:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-philadelphia-hd-live-birds--6ba17350b0fe.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -1071,17 +939,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Prime Monday Night Hockey",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-prime-monday-night-hockey-live-nba-bas-b0322633cdfc.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
       "channel": "Racing.com",
       "title": "LIVE: Giddy Up",
       "status": "live",
@@ -1089,17 +946,6 @@
       "stop_ist": "2027-01-01 05:20 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-racing-com-live-giddy-up-ff22e4130a83.png",
       "sport": "motorsport",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Ryz Sports Network",
-      "title": "Live: College Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 03:00 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-ryz-sports-network-live-college-basket-e304097600b7.png",
-      "sport": "basketball",
       "tournament": "",
       "m3u_matched": false
     },
@@ -1126,12 +972,12 @@
       "m3u_matched": false
     },
     {
-      "channel": "SEC Network HD",
-      "title": "Live: The Paul Finebaum Show",
+      "channel": "Réseau des Sports Info",
+      "title": "Live: Sports 30",
       "status": "live",
-      "start_ist": "2027-01-01 01:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sec-network-hd-live-the-paul-finebaum--b4d479193ee0.png",
+      "start_ist": "2027-01-01 05:00 AM IST",
+      "stop_ist": "2027-01-01 05:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-info-live-sports-30-27a19dcfb531.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1424,22 +1270,11 @@
     },
     {
       "channel": "WANF-DT",
-      "title": "Live: NBA Basketball",
+      "title": "Live: NBA Hawks Post Game",
       "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wanf-dt-live-nba-basketball-3eeef28787bf.png",
-      "sport": "basketball",
-      "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WEAU-DT",
-      "title": "Live: NBA Basketball",
-      "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-weau-dt-live-nba-basketball-0241e8c4287c.png",
+      "start_ist": "2027-01-01 05:00 AM IST",
+      "stop_ist": "2027-01-01 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-wanf-dt-live-nba-hawks-post-game-31ce03fa5be2.png",
       "sport": "basketball",
       "tournament": "NBA",
       "m3u_matched": false
