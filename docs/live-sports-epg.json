@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 11:55:55 PM IST",
+  "checkedAt_ist": "2027-01-01 12:01:13 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 58,
+  "liveChannelsCount": 63,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 55,
+      "liveCount": 60,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 115"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 28,
+      "liveCount": 26,
       "error": null
     }
   ],
@@ -279,11 +279,66 @@
       "m3u_matched": false
     },
     {
+      "channel": "GAME 3",
+      "title": "Live: NHL Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 12:00 AM IST",
+      "stop_ist": "2027-01-01 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-3-live-nhl-pregame-152467617b1a.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "GAME 4",
+      "title": "Live: NHL Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 12:00 AM IST",
+      "stop_ist": "2027-01-01 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-4-live-nhl-pregame-94599f29d161.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "GAME 5",
+      "title": "Live: NHL Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 12:00 AM IST",
+      "stop_ist": "2027-01-01 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-5-live-nhl-pregame-ddbd49e5c211.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "GAME 7",
+      "title": "Live: NHL Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 12:00 AM IST",
+      "stop_ist": "2027-01-01 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-7-live-nhl-pregame-b8b8035616cb.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "GAME 8",
+      "title": "Live: NHL Pregame",
+      "status": "live",
+      "start_ist": "2027-01-01 12:00 AM IST",
+      "stop_ist": "2027-01-01 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-8-live-nhl-pregame-47980788215d.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
       "channel": "Game+ Game Plus HD",
       "title": "Live: VSiN Best Bets",
       "status": "live",
-      "start_ist": "2026-12-31 11:30 PM IST",
-      "stop_ist": "2027-01-01 12:00 AM IST",
+      "start_ist": "2027-01-01 12:00 AM IST",
+      "stop_ist": "2027-01-01 12:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-game-game-plus-hd-live-vsin-best-bets-7b8cb1abfc64.png",
       "sport": "default",
       "tournament": "",
@@ -297,28 +352,6 @@
       "stop_ist": "2027-01-01 01:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-monumental-sports-network-2-hd-live-co-432f1af7db16.png",
       "sport": "basketball",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Monumental Sports Network HD",
-      "title": "Live: BMitch & Finlay",
-      "status": "live",
-      "start_ist": "2026-12-31 08:30 PM IST",
-      "stop_ist": "2027-01-01 12:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-monumental-sports-network-hd-live-bmit-38d473493480.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Monumental Sports Network Outer Market",
-      "title": "Live: BMitch & Finlay",
-      "status": "live",
-      "start_ist": "2026-12-31 08:30 PM IST",
-      "stop_ist": "2027-01-01 12:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-monumental-sports-network-outer-market-92b3f3018bb9.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -430,6 +463,39 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-nhl-network-hd-live-2027-iihf-world-ju-33b807793f09.png",
       "sport": "hockey",
       "tournament": "IIHF HOCKEY",
+      "m3u_matched": false
+    },
+    {
+      "channel": "RFD TV HD",
+      "title": "Live: Commodity Talk With the Cow Guy",
+      "status": "live",
+      "start_ist": "2027-01-01 12:00 AM IST",
+      "stop_ist": "2027-01-01 01:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rfd-tv-hd-live-commodity-talk-with-the-3217154f047b.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Réseau des Sports (RDS)",
+      "title": "Live: L'avant-match des Canadiens",
+      "status": "live",
+      "start_ist": "2027-01-01 12:00 AM IST",
+      "stop_ist": "2027-01-01 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-rds-live-l-avant-mat-8415510ec264.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Réseau des Sports (RDS) HD",
+      "title": "Live: L'avant-match des Canadiens",
+      "status": "live",
+      "start_ist": "2027-01-01 12:00 AM IST",
+      "stop_ist": "2027-01-01 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-rds-hd-live-l-avant--0f5e66515825.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -562,17 +628,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-sportsnet-one-hd-live-nba-basketball-f42b0949ace6.png",
       "sport": "basketball",
       "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "SportsNet Pittsburgh HD",
-      "title": "Live: Penguins Tonight",
-      "status": "live",
-      "start_ist": "2026-12-31 11:30 PM IST",
-      "stop_ist": "2027-01-01 12:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-pittsburgh-hd-live-penguins--8e6831cb7bfb.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
