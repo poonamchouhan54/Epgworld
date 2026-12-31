@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-01 05:16:01 AM IST",
+  "checkedAt_ist": "2027-01-01 05:20:49 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 115"
+      "error": "not well-formed (invalid token): line 9, column 130"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -953,8 +953,8 @@
       "channel": "Racing.com",
       "title": "LIVE: Giddy Up",
       "status": "live",
-      "start_ist": "2027-01-01 02:30 AM IST",
-      "stop_ist": "2027-01-01 05:20 AM IST",
+      "start_ist": "2027-01-01 05:20 AM IST",
+      "stop_ist": "2027-01-01 06:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-racing-com-live-giddy-up-ff22e4130a83.png",
       "sport": "motorsport",
       "tournament": "",
