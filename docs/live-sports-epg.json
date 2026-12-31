@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 10:41:14 AM IST",
+  "checkedAt_ist": "2026-12-31 10:45:54 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 57,
+  "liveChannelsCount": 59,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 55,
+      "liveCount": 56,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 2,
+      "liveCount": 3,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 119"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -660,6 +660,28 @@
       "stop_ist": "2026-12-31 07:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-the-fight-network-hd-live-super-rizin--902e463440b1.png",
       "sport": "boxing",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 1 HD",
+      "title": "Live: A-League Women",
+      "status": "live",
+      "start_ist": "2026-12-31 10:45 AM IST",
+      "stop_ist": "2026-12-31 12:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-a-league-women-611e373cf318.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 1.uk",
+      "title": "Live: Mariners W v Melbourne C W",
+      "status": "live",
+      "start_ist": "2026-12-31 10:45 AM IST",
+      "stop_ist": "2026-12-31 12:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-uk-live-mariners-w-v-melb-9baf244593af.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
