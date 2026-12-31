@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 07:01:10 AM IST",
+  "checkedAt_ist": "2026-12-31 07:05:41 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 322,
+  "liveChannelsCount": 321,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 320,
+      "liveCount": 319,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 109"
+      "error": "not well-formed (invalid token): line 9, column 119"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -1992,17 +1992,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-monumental-sports-network-hd-live-nba--9335ef4e372a.png",
       "sport": "basketball",
       "tournament": "NBA",
-      "m3u_matched": false
-    },
-    {
-      "channel": "MS Sport",
-      "title": "Live: IIHF U20 Eishockey-WM 2027",
-      "status": "live",
-      "start_ist": "2026-12-31 04:00 AM IST",
-      "stop_ist": "2026-12-31 07:05 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-ms-sport-live-iihf-u20-eishockey-wm-20-4da5c521a056.png",
-      "sport": "hockey",
-      "tournament": "IIHF HOCKEY",
       "m3u_matched": false
     },
     {
