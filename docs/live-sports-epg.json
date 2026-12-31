@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 01:31:22 AM IST",
+  "checkedAt_ist": "2027-01-01 01:35:40 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 548,
+  "liveChannelsCount": 549,
   "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 544,
+      "liveCount": 545,
       "error": null
     },
     {
@@ -89,6 +89,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-knockouts-3d757f081f33.png",
       "sport": "boxing",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[VSPOVIS] V Sport Vinter",
+      "title": "Live: Ishockey: NHL",
+      "status": "live",
+      "start_ist": "2027-01-01 01:35 AM IST",
+      "stop_ist": "2027-01-01 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-vspovis-v-sport-vinter-live-ishockey-n-72aa54cc4808.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
