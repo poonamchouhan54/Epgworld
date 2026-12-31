@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2026-12-31 09:35:43 AM IST",
+  "checkedAt_ist": "2026-12-31 09:40:54 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 143,
+  "liveChannelsCount": 142,
   "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 141,
+      "liveCount": 140,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 118"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -161,23 +161,12 @@
       "channel": "ESPN",
       "title": "Live: College Football",
       "status": "live",
-      "start_ist": "2026-12-31 06:10 AM IST",
-      "stop_ist": "2026-12-31 09:40 AM IST",
+      "start_ist": "2026-12-31 09:40 AM IST",
+      "stop_ist": "2026-12-31 09:50 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-live-college-football-958c27505159.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
       "m3u_matched": true
-    },
-    {
-      "channel": "ESPN Caribbean",
-      "title": "Live: College Football Playoff Postgame",
-      "status": "live",
-      "start_ist": "2026-12-31 09:30 AM IST",
-      "stop_ist": "2026-12-31 09:40 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-caribbean-live-college-football-p-ad7a9980444e.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
-      "m3u_matched": false
     },
     {
       "channel": "ESPN Deportes HD",
