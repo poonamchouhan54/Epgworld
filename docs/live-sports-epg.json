@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 10:35:39 AM IST",
+  "checkedAt_ist": "2027-01-01 10:40:49 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 52,
+  "liveChannelsCount": 51,
   "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 47,
+      "liveCount": 46,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 134"
+      "error": "not well-formed (invalid token): line 9, column 109"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -88,17 +88,6 @@
       "stop_ist": "2027-01-01 01:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-mega-figh-ee98429ddd0f.png",
       "sport": "boxing",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "[SVT1HD] SVT1 HD",
-      "title": "Live: Ishockey: Junior-VM 2027",
-      "status": "live",
-      "start_ist": "2027-01-01 06:45 AM IST",
-      "stop_ist": "2027-01-01 10:40 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-svt1hd-svt1-hd-live-ishockey-junior-vm-152aa99c8025.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
