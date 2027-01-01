@@ -8,3 +8,17 @@ https://prtstream-sports-channel.poonamchouhan076.workers.dev/?wt4ur49u1mzmddrnn
 
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-sports-racing-hd-live-stateside-a0f60442ad34.png",Live: Stateside
 https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F362d68a2d5d5b48dbf23522573e64d57%2Findex.m3u8%3Fs%3D6bnWD3PZMSkhKk60sdV4sg%26e%3D2075228089%26scheme%3Dhttps
+
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tsn-4-live-all-elite-wrestling-dynamit-5a3480126704.png",Live: All Elite Wrestling: Dynamite
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tsn-5-live-all-elite-wrestling-dynamit-6e9a3ee5e1ff.png",Live: All Elite Wrestling: Dynamite
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd

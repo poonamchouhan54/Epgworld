@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 02:11:17 AM IST",
+  "checkedAt_ist": "2027-01-02 02:15:53 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 516,
-  "m3uMatchedCount": 3,
+  "liveChannelsCount": 517,
+  "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 510,
+      "liveCount": 511,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 449,
+      "liveCount": 447,
       "error": null
     }
   ],
@@ -111,17 +111,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-tntlc-tnt-live-f-tbol-premier-league-5c2fe99fb68c.png",
       "sport": "soccer",
       "tournament": "EPL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "[TV2NRHD] TV 2 Direkte HD",
-      "title": "Live: Sporten",
-      "status": "live",
-      "start_ist": "2027-01-02 02:00 AM IST",
-      "stop_ist": "2027-01-02 02:15 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tv2nrhd-tv-2-direkte-hd-live-sporten-3a5d02458cd6.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -4185,24 +4174,24 @@
     },
     {
       "channel": "TBS HD",
-      "title": "Live: College Football Playoff Studio",
+      "title": "Live: All Elite Wrestling: Dynamite",
       "status": "live",
-      "start_ist": "2027-01-02 02:00 AM IST",
-      "stop_ist": "2027-01-02 02:15 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-tbs-hd-live-college-football-playoff-s-a18072e1e62b.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2027-01-02 02:15 AM IST",
+      "stop_ist": "2027-01-02 04:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tbs-hd-live-all-elite-wrestling-dynami-5830f11ecee5.png",
+      "sport": "wrestling",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "TBS HD (Pacific)",
-      "title": "Live: College Football Playoff Studio",
+      "title": "Live: All Elite Wrestling: Dynamite",
       "status": "live",
-      "start_ist": "2027-01-02 02:00 AM IST",
-      "stop_ist": "2027-01-02 02:15 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-tbs-hd-pacific-live-college-football-p-02e6627d357e.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2027-01-02 02:15 AM IST",
+      "stop_ist": "2027-01-02 04:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tbs-hd-pacific-live-all-elite-wrestlin-d625c40e0945.png",
+      "sport": "wrestling",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -4261,25 +4250,47 @@
       "m3u_matched": false
     },
     {
-      "channel": "truTV HD",
-      "title": "Live: College Football Playoff Studio",
+      "channel": "TSN 4",
+      "title": "Live: All Elite Wrestling: Dynamite",
       "status": "live",
-      "start_ist": "2027-01-02 02:00 AM IST",
-      "stop_ist": "2027-01-02 02:15 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-trutv-hd-live-college-football-playoff-bc21706db250.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2027-01-02 02:15 AM IST",
+      "stop_ist": "2027-01-02 04:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tsn-4-live-all-elite-wrestling-dynamit-5a3480126704.png",
+      "sport": "wrestling",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
+      "channel": "TSN 4 HD",
+      "title": "Live: All Elite Wrestling: Dynamite",
+      "status": "live",
+      "start_ist": "2027-01-02 02:15 AM IST",
+      "stop_ist": "2027-01-02 04:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tsn-4-hd-live-all-elite-wrestling-dyna-19123420866f.png",
+      "sport": "wrestling",
+      "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "truTV HD (Pacific)",
-      "title": "Live: College Football Playoff Studio",
+      "channel": "TSN 5",
+      "title": "Live: All Elite Wrestling: Dynamite",
       "status": "live",
-      "start_ist": "2027-01-02 02:00 AM IST",
-      "stop_ist": "2027-01-02 02:15 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-trutv-hd-pacific-live-college-football-791bc3e20b9c.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2027-01-02 02:15 AM IST",
+      "stop_ist": "2027-01-02 04:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tsn-5-live-all-elite-wrestling-dynamit-6e9a3ee5e1ff.png",
+      "sport": "wrestling",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
+      "channel": "TSN 5 HD",
+      "title": "Live: All Elite Wrestling: Dynamite",
+      "status": "live",
+      "start_ist": "2027-01-02 02:15 AM IST",
+      "stop_ist": "2027-01-02 04:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tsn-5-hd-live-all-elite-wrestling-dyna-2db7a2300fc7.png",
+      "sport": "wrestling",
+      "tournament": "",
       "m3u_matched": false
     },
     {
