@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 02:31:25 AM IST",
+  "checkedAt_ist": "2027-01-02 02:45:58 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 579,
+  "liveChannelsCount": 580,
   "m3uMatchedCount": 7,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 573,
+      "liveCount": 574,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 115"
+      "error": "not well-formed (invalid token): line 9, column 139"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -114,17 +114,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "[TV4HD] TV4 HD",
-      "title": "Live: TV4 Nyheterna och Sporten",
-      "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 02:39 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tv4hd-tv4-hd-live-tv4-nyheterna-och-sp-f87cedadf585.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "[USA] USA Network",
       "title": "Live: Premier League Soccer",
       "status": "live",
@@ -133,6 +122,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-usa-network-live-premier-league-so-d2dbd86dc1ae.png",
       "sport": "soccer",
       "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[VIASPHD] V Sport 1 HD",
+      "title": "Live: Ishockey: NHL",
+      "status": "live",
+      "start_ist": "2027-01-02 02:35 AM IST",
+      "stop_ist": "2027-01-02 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-viasphd-v-sport-1-hd-live-ishockey-nhl-b50dfeb8e46a.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -153,6 +153,17 @@
       "start_ist": "2027-01-02 01:35 AM IST",
       "stop_ist": "2027-01-02 04:35 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-vspovis-v-sport-vinter-live-ishockey-n-72aa54cc4808.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[VSSPXHD] V Sport Extra HD",
+      "title": "Live: Ishockey: NHL",
+      "status": "live",
+      "start_ist": "2027-01-02 02:35 AM IST",
+      "stop_ist": "2027-01-02 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-vsspxhd-v-sport-extra-hd-live-ishockey-adf1e84caf57.png",
       "sport": "hockey",
       "tournament": "NHL",
       "m3u_matched": false
@@ -238,8 +249,8 @@
       "channel": "ESPN",
       "title": "Live: College Football",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 02:40 AM IST",
+      "start_ist": "2027-01-02 02:40 AM IST",
+      "stop_ist": "2027-01-02 06:10 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-live-college-football-958c27505159.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
@@ -258,13 +269,13 @@
     },
     {
       "channel": "ESPN Caribbean",
-      "title": "Live: College Football Playoff Kickoff",
+      "title": "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 02:40 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-caribbean-live-college-football-p-f2b2830265b1.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2027-01-02 02:40 AM IST",
+      "stop_ist": "2027-01-02 06:10 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-caribbean-live-cfp-quarterfinal-a-1d05f263e668.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -280,13 +291,13 @@
     },
     {
       "channel": "ESPN HD",
-      "title": "Live: College Football Playoff Kickoff",
+      "title": "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 02:40 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-hd-live-college-football-playoff--0eb9be6ee3af.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2027-01-02 02:40 AM IST",
+      "stop_ist": "2027-01-02 06:10 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-cfp-quarterfinal-at-the-c-0888ba995894.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -302,46 +313,46 @@
     },
     {
       "channel": "ESPN2 Caribbean",
-      "title": "Live: College Football Playoff Kickoff",
+      "title": "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 02:40 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn2-caribbean-live-college-football--719a0ebaba74.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2027-01-02 02:40 AM IST",
+      "stop_ist": "2027-01-02 06:10 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-caribbean-live-cfp-quarterfinal--0a57beb7b08e.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "ESPN2 HD",
-      "title": "Live: College Football Playoff Kickoff",
+      "title": "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 02:40 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn2-hd-live-college-football-playoff-834d07776340.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2027-01-02 02:40 AM IST",
+      "stop_ist": "2027-01-02 06:10 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-hd-live-cfp-quarterfinal-at-the--38df6bf3e935.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "ESPNEWS HD",
-      "title": "Live: College Football Playoff Kickoff",
+      "title": "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 02:40 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espnews-hd-live-college-football-playo-7a26ffac586d.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2027-01-02 02:40 AM IST",
+      "stop_ist": "2027-01-02 06:10 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espnews-hd-live-cfp-quarterfinal-at-th-2d0fea121165.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "ESPNU HD",
-      "title": "Live: College Football Playoff Kickoff",
+      "title": "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 02:40 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espnu-hd-live-college-football-playoff-9b7a66dcb362.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2027-01-02 02:40 AM IST",
+      "stop_ist": "2027-01-02 06:10 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espnu-hd-live-cfp-quarterfinal-at-the--d9a889fb8f56.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -4251,13 +4262,13 @@
     },
     {
       "channel": "SEC Network HD",
-      "title": "Live: College Football Playoff Kickoff",
+      "title": "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 02:40 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-sec-network-hd-live-college-football-p-b51ad96e0e17.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2027-01-02 02:40 AM IST",
+      "stop_ist": "2027-01-02 06:10 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sec-network-hd-live-cfp-quarterfinal-a-9c575c95e75e.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
