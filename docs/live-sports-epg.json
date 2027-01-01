@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 04:25:33 PM IST",
+  "checkedAt_ist": "2027-01-01 04:31:22 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 22,
+  "liveChannelsCount": 27,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 19,
+      "liveCount": 24,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 136"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,30 +64,41 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 2,
+      "liveCount": 8,
       "error": null
     }
   ],
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Fight Quest",
+      "title": "Live: Mega Fights",
       "status": "live",
-      "start_ist": "2027-01-01 03:30 PM IST",
-      "stop_ist": "2027-01-01 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-quest-8b45343eb14b.png",
+      "start_ist": "2027-01-01 04:30 PM IST",
+      "stop_ist": "2027-01-01 07:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-mega-fights-4036dcacebac.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Fight Sports MMA",
+      "title": "Live: Mega Fights",
       "status": "live",
-      "start_ist": "2027-01-01 03:30 PM IST",
-      "stop_ist": "2027-01-01 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-spo-1c8b73362d63.png",
+      "start_ist": "2027-01-01 04:30 PM IST",
+      "stop_ist": "2027-01-01 07:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-mega-figh-ee98429ddd0f.png",
       "sport": "boxing",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ESPNU HD",
+      "title": "Live: Unsportsmanlike with Evan, Canty and Michelle",
+      "status": "live",
+      "start_ist": "2027-01-01 04:30 PM IST",
+      "stop_ist": "2027-01-01 07:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espnu-hd-live-unsportsmanlike-with-eva-eaeb08ad0d25.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -136,13 +147,68 @@
       "m3u_matched": false
     },
     {
-      "channel": "NBC Sports Philadelphia HD",
-      "title": "Live: NBC10 News Today at 5:30a",
+      "channel": "MSG National",
+      "title": "Live: DiPietro & Rothenberg",
       "status": "live",
-      "start_ist": "2027-01-01 04:00 PM IST",
-      "stop_ist": "2027-01-01 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-philadelphia-hd-live-nbc10--e045256b1163.png",
+      "start_ist": "2027-01-01 04:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-national-live-dipietro-rothenberg-fbb8bbd2e17c.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG SportsZone",
+      "title": "Live: DiPietro & Rothenberg",
+      "status": "live",
+      "start_ist": "2027-01-01 04:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-sportszone-live-dipietro-rothenber-2451e5ea99d1.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG Zone 1",
+      "title": "Live: DiPietro & Rothenberg",
+      "status": "live",
+      "start_ist": "2027-01-01 04:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-zone-1-live-dipietro-rothenberg-50bf15c0e093.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG Zone 3 HD",
+      "title": "Live: DiPietro & Rothenberg",
+      "status": "live",
+      "start_ist": "2027-01-01 04:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-zone-3-hd-live-dipietro-rothenberg-ae144fa6bb76.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NBC Sports Philadelphia HD",
+      "title": "Live: NBC10 News Today at 6a",
+      "status": "live",
+      "start_ist": "2027-01-01 04:30 PM IST",
+      "stop_ist": "2027-01-01 05:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-philadelphia-hd-live-nbc10--586253dc593d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Next Level Sports HD",
+      "title": "Live: Street Cricket",
+      "status": "live",
+      "start_ist": "2027-01-01 04:30 PM IST",
+      "stop_ist": "2027-01-01 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-next-level-sports-hd-live-street-crick-88d124ae12e0.png",
+      "sport": "cricket",
       "tournament": "",
       "m3u_matched": false
     },
@@ -158,34 +224,23 @@
       "m3u_matched": false
     },
     {
-      "channel": "Odyssey Greek TV",
-      "title": "Live: Psixagogiko Programma",
-      "status": "live",
-      "start_ist": "2027-01-01 02:45 PM IST",
-      "stop_ist": "2027-01-01 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-odyssey-greek-tv-live-psixagogiko-prog-bfd00b14e123.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Sky Racing 1",
-      "title": "LIVE: Race Night Friday",
+      "title": "LIVE: Sky Racing 1 Late Night",
       "status": "live",
-      "start_ist": "2027-01-01 12:30 PM IST",
-      "stop_ist": "2027-01-01 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-race-night-friday-76892b0e25f1.png",
+      "start_ist": "2027-01-01 04:30 PM IST",
+      "stop_ist": "2027-01-01 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-sky-racing-1-late-ni-a6496a2c86b6.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 1.au",
-      "title": "LIVE: Race Night Friday",
+      "title": "LIVE: Sky Racing 1 Late Night",
       "status": "live",
-      "start_ist": "2027-01-01 12:30 PM IST",
-      "stop_ist": "2027-01-01 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-race-night-friday-4df3cf23814a.png",
+      "start_ist": "2027-01-01 04:30 PM IST",
+      "stop_ist": "2027-01-01 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-sky-racing-1-late-9d925e2b0bc5.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
@@ -271,8 +326,8 @@
       "channel": "Tennis Channel HD",
       "title": "Live: 2027 United Cup Tennis",
       "status": "live",
-      "start_ist": "2027-01-01 02:30 PM IST",
-      "stop_ist": "2027-01-01 04:30 PM IST",
+      "start_ist": "2027-01-01 04:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-tennis-tennis-channel-hd-live-2027-united-cup-0900c31868d8.png",
       "sport": "tennis",
       "tournament": "",
