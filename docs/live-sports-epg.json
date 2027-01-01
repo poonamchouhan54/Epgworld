@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-01 10:55:38 PM IST",
+  "checkedAt_ist": "2027-01-01 11:01:15 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 137"
+      "error": "not well-formed (invalid token): line 9, column 109"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 57,
+      "liveCount": 58,
       "error": null
     }
   ],
@@ -125,17 +125,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "[YLE2] Yle TV2",
-      "title": "Live: FIS Mäkihyppy Maailmancup",
-      "status": "live",
-      "start_ist": "2027-01-01 08:55 PM IST",
-      "stop_ist": "2027-01-01 11:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-yle2-yle-tv2-live-fis-m-kihyppy-maailm-ffcb5f5a2cc3.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Big Ten Network HD",
       "title": "Live: Women's College Basketball",
       "status": "live",
@@ -180,12 +169,34 @@
       "m3u_matched": false
     },
     {
+      "channel": "CBS Sports Golazo Network",
+      "title": "Live: EFL Championship",
+      "status": "live",
+      "start_ist": "2027-01-01 11:00 PM IST",
+      "stop_ist": "2027-01-02 01:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cbs-sports-golazo-network-live-efl-cha-d0b1a98f53a7.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "CBS Sports HQ",
       "title": "Live: HQ Gameday Scoreboard",
       "status": "live",
       "start_ist": "2027-01-01 10:30 PM IST",
       "stop_ist": "2027-01-02 01:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cbs-sports-hq-live-hq-gameday-scoreboa-fc29e4bcb9c5.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "COSMOTE Sport 1 HD",
+      "title": "Live: Ποδόσφαιρο: Μπέρνλι - Σέφιλντ Γιουνάιτεντ",
+      "status": "live",
+      "start_ist": "2027-01-01 11:00 PM IST",
+      "stop_ist": "2027-01-02 01:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-1-hd-live-5f8bb87ca1b6.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -763,6 +774,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "Magenta Sport 1",
+      "title": "Live: Ποδόσφαιρο: Μπέρνλι - Σέφιλντ Γιουνάιτεντ",
+      "status": "live",
+      "start_ist": "2027-01-01 11:00 PM IST",
+      "stop_ist": "2027-01-02 01:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-1-live-b95d51197f3d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Next Level Sports HD",
       "title": "Live: Street Cricket",
       "status": "live",
@@ -972,17 +994,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "TF1 HD",
-      "title": "Live: Star Academy : la quotidienne",
-      "status": "live",
-      "start_ist": "2027-01-01 10:00 PM IST",
-      "stop_ist": "2027-01-01 11:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tf1-hd-live-star-academy-la-quotidienn-6ee92649a9f5.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "TNT HD",
       "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
       "status": "live",
@@ -1176,17 +1187,6 @@
       "start_ist": "2027-01-01 09:30 PM IST",
       "stop_ist": "2027-01-01 11:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wtap-dt-live-138th-rose-parade-1e7f03820539.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Yle TV2 HD",
-      "title": "Live: FIS Mäkihyppy Maailmancup",
-      "status": "live",
-      "start_ist": "2027-01-01 08:55 PM IST",
-      "stop_ist": "2027-01-01 11:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-yle-tv2-hd-live-fis-m-kihyppy-maailman-4545341931a2.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
