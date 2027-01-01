@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 05:15:49 PM IST",
+  "checkedAt_ist": "2027-01-01 05:20:47 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 23,
+  "liveChannelsCount": 21,
   "m3uMatchedCount": 1,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 21,
+      "liveCount": 19,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 139"
+      "error": "not well-formed (invalid token): line 9, column 127"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 9,
+      "liveCount": 8,
       "error": null
     }
   ],
@@ -122,17 +122,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-racing-live-live-racing-intern-0142c7277817.png",
       "sport": "motorsport",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Fox Cricket",
-      "title": "LIVE: BBL - Post-Game Heat v Hurricanes",
-      "status": "live",
-      "start_ist": "2027-01-01 05:00 PM IST",
-      "stop_ist": "2027-01-01 05:20 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-fox-cricket-live-bbl-post-game-heat-v--d87fbe32ea6d.png",
-      "sport": "basketball",
-      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -308,17 +297,6 @@
       "stop_ist": "2027-01-01 07:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-virgin-radio-live-gemma-cairney-8dce8c55e83f.png",
       "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Willow Cricket HD",
-      "title": "Live: Cricket Review",
-      "status": "live",
-      "start_ist": "2027-01-01 04:50 PM IST",
-      "stop_ist": "2027-01-01 05:20 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-willow-cricket-hd-live-cricket-review-68716506bf4a.png",
-      "sport": "cricket",
       "tournament": "",
       "m3u_matched": false
     }
