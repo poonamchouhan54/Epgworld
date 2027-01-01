@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 10:41:06 PM IST",
+  "checkedAt_ist": "2027-01-01 10:45:55 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 99,
+  "liveChannelsCount": 100,
   "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 95,
+      "liveCount": 96,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 136"
+      "error": "not well-formed (invalid token): line 9, column 139"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -796,17 +796,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Racing UK",
-      "title": "Live: Racing",
-      "status": "live",
-      "start_ist": "2027-01-01 05:00 PM IST",
-      "stop_ist": "2027-01-01 10:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-racing-uk-live-racing-7c541218244c.png",
-      "sport": "motorsport",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "S4C",
       "title": "Live: Sgorio",
       "status": "live",
@@ -874,22 +863,44 @@
     },
     {
       "channel": "Sky Sports Football",
-      "title": "Live: EFL League Two",
+      "title": "Live: EFL Championship",
       "status": "live",
-      "start_ist": "2027-01-01 08:15 PM IST",
-      "stop_ist": "2027-01-01 10:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-football-live-efl-league-tw-cd1104016c63.png",
+      "start_ist": "2027-01-01 10:45 PM IST",
+      "stop_ist": "2027-01-02 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-football-live-efl-champions-89d64037a06a.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Sports Football HD",
-      "title": "Live: EFL League Two",
+      "title": "Live: EFL Championship",
       "status": "live",
-      "start_ist": "2027-01-01 08:15 PM IST",
-      "stop_ist": "2027-01-01 10:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-football-hd-live-efl-league-2fcd2bb5a3e0.png",
+      "start_ist": "2027-01-01 10:45 PM IST",
+      "stop_ist": "2027-01-02 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-football-hd-live-efl-champi-8bc3eb8df53d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports Main Event",
+      "title": "Live: EFL Championship",
+      "status": "live",
+      "start_ist": "2027-01-01 10:45 PM IST",
+      "stop_ist": "2027-01-02 01:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-live-efl-champio-b76a8bc7d2e2.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports Main Event HD",
+      "title": "Live: EFL Championship",
+      "status": "live",
+      "start_ist": "2027-01-01 10:45 PM IST",
+      "stop_ist": "2027-01-02 01:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-hd-live-efl-cham-9b337253c6e8.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -907,11 +918,11 @@
     },
     {
       "channel": "Sky Sports Ultra HD 2",
-      "title": "Live: EFL League Two",
+      "title": "Live: EFL Championship",
       "status": "live",
-      "start_ist": "2027-01-01 08:15 PM IST",
-      "stop_ist": "2027-01-01 10:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-ultra-hd-2-live-efl-league--83b6764cef44.png",
+      "start_ist": "2027-01-01 10:45 PM IST",
+      "stop_ist": "2027-01-02 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-ultra-hd-2-live-efl-champio-a07438938ec0.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
