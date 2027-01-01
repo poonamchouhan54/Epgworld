@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 06:05:39 AM IST",
+  "checkedAt_ist": "2027-01-01 06:10:51 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 111,
+  "liveChannelsCount": 110,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 108,
+      "liveCount": 107,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 109"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -760,17 +760,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-iihf-mctv-ctv-timmins-live-2027-iihf-world--80f56b00e8db.png",
       "sport": "hockey",
       "tournament": "IIHF HOCKEY",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Motorvision.TV France",
-      "title": "Live: European Le Mans Series Motor Racing",
-      "status": "live",
-      "start_ist": "2027-01-01 05:15 AM IST",
-      "stop_ist": "2027-01-01 06:10 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-motorvision-tv-france-live-european-le-5e4848feee5f.png",
-      "sport": "motorsport",
-      "tournament": "",
       "m3u_matched": false
     },
     {
