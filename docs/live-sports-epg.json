@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 08:20:46 PM IST",
+  "checkedAt_ist": "2027-01-01 08:25:40 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 87,
+  "liveChannelsCount": 89,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 83,
+      "liveCount": 85,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 115"
+      "error": "not well-formed (invalid token): line 9, column 140"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -103,11 +103,33 @@
       "m3u_matched": false
     },
     {
+      "channel": "[VIAFOHD] V Sport Fotboll HD",
+      "title": "Live: Fotboll: Engelska Championship",
+      "status": "live",
+      "start_ist": "2027-01-01 08:22 PM IST",
+      "stop_ist": "2027-01-01 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-viafohd-v-sport-fotboll-hd-live-fotbol-36a519008b18.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[VIASPHD] V Sport 1 HD",
+      "title": "Live: Fotboll: Engelska Championship",
+      "status": "live",
+      "start_ist": "2027-01-01 08:22 PM IST",
+      "stop_ist": "2027-01-01 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-viasphd-v-sport-1-hd-live-fotboll-enge-92519786af98.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "[VIASPOH] V Sport Premium HD",
       "title": "Live: Fotboll: Engelska Championship",
       "status": "live",
-      "start_ist": "2027-01-01 05:52 PM IST",
-      "stop_ist": "2027-01-01 08:22 PM IST",
+      "start_ist": "2027-01-01 08:22 PM IST",
+      "stop_ist": "2027-01-01 10:52 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-viaspoh-v-sport-premium-hd-live-fotbol-6213a8a1b4ce.png",
       "sport": "default",
       "tournament": "",
