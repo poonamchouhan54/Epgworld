@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 07:40:51 PM IST",
+  "checkedAt_ist": "2027-01-01 07:45:57 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 92,
+  "liveChannelsCount": 93,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -22,7 +22,7 @@
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 5,
+      "liveCount": 6,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 131"
+      "error": "not well-formed (invalid token): line 9, column 137"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -571,6 +571,17 @@
       "start_ist": "2027-01-01 07:30 PM IST",
       "stop_ist": "2027-01-01 08:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-islam-channel-live-gardens-of-the-righ-b070c1888c8e.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Islam Channel.uk",
+      "title": "Live: Gardens of the Righteous",
+      "status": "live",
+      "start_ist": "2027-01-01 07:45 PM IST",
+      "stop_ist": "2027-01-01 08:15 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-islam-channel-uk-live-gardens-of-the-r-fa1ba8257d47.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
