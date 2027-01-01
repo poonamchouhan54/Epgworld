@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-01 10:21:13 AM IST",
+  "checkedAt_ist": "2027-01-01 10:25:36 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 74,
-  "m3uMatchedCount": 5,
+  "liveChannelsCount": 76,
+  "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 69,
+      "liveCount": 71,
       "error": null
     },
     {
@@ -562,6 +562,28 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-sky-sports-action-hd-live-nfl-football-27411d71d6e7.png",
       "sport": "football",
       "tournament": "NFL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports Cricket",
+      "title": "Live: Big Bash",
+      "status": "live",
+      "start_ist": "2027-01-01 10:25 AM IST",
+      "stop_ist": "2027-01-01 02:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-sky-sports-cricket-live-big-bash-877c1a8f8209.png",
+      "sport": "cricket",
+      "tournament": "BBL",
+      "m3u_matched": true
+    },
+    {
+      "channel": "Sky Sports Cricket HD",
+      "title": "Live: Big Bash",
+      "status": "live",
+      "start_ist": "2027-01-01 10:25 AM IST",
+      "stop_ist": "2027-01-01 02:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-sky-sports-cricket-hd-live-big-bash-09353914a1b2.png",
+      "sport": "cricket",
+      "tournament": "BBL",
       "m3u_matched": false
     },
     {
