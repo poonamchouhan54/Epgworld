@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-01 11:10:52 PM IST",
+  "checkedAt_ist": "2027-01-01 11:15:50 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 104,
-  "m3uMatchedCount": 6,
+  "liveChannelsCount": 98,
+  "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 100,
+      "liveCount": 96,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 4,
+      "liveCount": 2,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 150"
+      "error": "not well-formed (invalid token): line 9, column 130"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -265,28 +265,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn2-live-college-football-066101fdf714.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Eurosport 1",
-      "title": "Live: FIS Skispringen Weltcup",
-      "status": "live",
-      "start_ist": "2027-01-01 08:30 PM IST",
-      "stop_ist": "2027-01-01 11:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-live-fis-skispringen-weltc-44ec7893477b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "Eurosport 1 E",
-      "title": "Live: FIS World Cup Ski Jumping: Garmisch-Partenkirchen: Men's HS 142",
-      "status": "live",
-      "start_ist": "2027-01-01 08:30 PM IST",
-      "stop_ist": "2027-01-01 11:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-e-live-fis-world-cup-ski-j-a7b1fc3b65a3.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -1033,50 +1011,6 @@
       "start_ist": "2027-01-01 10:30 PM IST",
       "stop_ist": "2027-01-02 02:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-hd-pacific-live-cfp-quarterfinal-a-e558b53889d0.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 1 HD",
-      "title": "Live: Ski Jumping World Cup",
-      "status": "live",
-      "start_ist": "2027-01-01 08:45 PM IST",
-      "stop_ist": "2027-01-01 11:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-ski-jumping-world-d3d06b8c2919.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 1.uk",
-      "title": "Live: Ski Jumping World Cup",
-      "status": "live",
-      "start_ist": "2027-01-01 08:45 PM IST",
-      "stop_ist": "2027-01-01 11:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-uk-live-ski-jumping-world-75945f264c3e.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 2 HD",
-      "title": "Live: Ski Jumping World Cup",
-      "status": "live",
-      "start_ist": "2027-01-01 08:30 PM IST",
-      "stop_ist": "2027-01-01 11:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-hd-live-ski-jumping-world-f6289e14dff6.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 2.uk",
-      "title": "Live: Ski Jumping World Cup",
-      "status": "live",
-      "start_ist": "2027-01-01 08:30 PM IST",
-      "stop_ist": "2027-01-01 11:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-uk-live-ski-jumping-world-f97144e481ed.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
