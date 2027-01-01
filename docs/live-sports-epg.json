@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-02 04:31:25 AM IST",
+  "checkedAt_ist": "2027-01-02 04:35:44 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -117,8 +117,8 @@
       "channel": "[VSPOVIS] V Sport Vinter",
       "title": "Live: Ishockey: NHL",
       "status": "live",
-      "start_ist": "2027-01-02 01:35 AM IST",
-      "stop_ist": "2027-01-02 04:35 AM IST",
+      "start_ist": "2027-01-02 04:35 AM IST",
+      "stop_ist": "2027-01-02 12:20 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-vspovis-v-sport-vinter-live-ishockey-n-72aa54cc4808.png",
       "sport": "hockey",
       "tournament": "NHL",
