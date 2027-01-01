@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 05:55:38 PM IST",
+  "checkedAt_ist": "2027-01-01 06:01:09 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 65,
+  "liveChannelsCount": 74,
   "m3uMatchedCount": 1,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 63,
+      "liveCount": 72,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 136"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 13,
+      "liveCount": 14,
       "error": null
     }
   ],
@@ -109,6 +109,28 @@
       "start_ist": "2027-01-01 05:52 PM IST",
       "stop_ist": "2027-01-01 08:22 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-viaspoh-v-sport-premium-hd-live-fotbol-6213a8a1b4ce.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CBS Sports Network HD",
+      "title": "Live: EFL Championship",
+      "status": "live",
+      "start_ist": "2027-01-01 06:00 PM IST",
+      "stop_ist": "2027-01-01 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cbs-sports-network-hd-live-efl-champio-48acfd65d30d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "COSMOTE Sport 1 HD",
+      "title": "Live: Ποδόσφαιρο: Μίλγουολ - Γουλβς",
+      "status": "live",
+      "start_ist": "2027-01-01 06:00 PM IST",
+      "stop_ist": "2027-01-01 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-1-hd-live-e8ae40b29c47.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -455,6 +477,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "Fox Sports More",
+      "title": "LIVE: World Darts Championship - Day 18 Day Session",
+      "status": "live",
+      "start_ist": "2027-01-01 06:00 PM IST",
+      "stop_ist": "2027-01-01 10:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fox-sports-more-live-world-darts-champ-cb8aa04c0d65.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "ITV Meridian South East HD",
       "title": "Live: ITV Racing Live",
       "status": "live",
@@ -488,6 +521,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "Magenta Sport 1",
+      "title": "Live: Ποδόσφαιρο: Μίλγουολ - Γουλβς",
+      "status": "live",
+      "start_ist": "2027-01-01 06:00 PM IST",
+      "stop_ist": "2027-01-01 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-1-live-9d22b02582c5.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Magenta Sport Start HD",
+      "title": "Live: Ποδόσφαιρο: Μίλγουολ - Γουλβς",
+      "status": "live",
+      "start_ist": "2027-01-01 06:00 PM IST",
+      "stop_ist": "2027-01-01 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-start-hd-live-abaaa1a115ad.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "MASN - Mid Atlantic Sports Network",
       "title": "Live: VSiN by the Books",
       "status": "live",
@@ -495,17 +550,6 @@
       "stop_ist": "2027-01-01 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-masn-mid-atlantic-sports-network-live--c86adc9d601c.png",
       "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Motorvision.TV France",
-      "title": "Live: European Le Mans Series Motor Racing: 4 Hours of Silverstone, Silverstone Circuit, UK",
-      "status": "live",
-      "start_ist": "2027-01-01 05:10 PM IST",
-      "stop_ist": "2027-01-01 06:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-motorvision-tv-france-live-european-le-65dd6a0db827.png",
-      "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
@@ -642,6 +686,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "Sky Sports F1",
+      "title": "Live: PDC World Darts Championship",
+      "status": "live",
+      "start_ist": "2027-01-01 06:00 PM IST",
+      "stop_ist": "2027-01-01 10:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-f1-sky-sports-f1-live-pdc-world-darts-cha-ccf8b9a871f0.png",
+      "sport": "motorsport",
+      "tournament": "F1",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports F1 HD",
+      "title": "Live: PDC World Darts Championship",
+      "status": "live",
+      "start_ist": "2027-01-01 06:00 PM IST",
+      "stop_ist": "2027-01-01 10:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-f1-sky-sports-f1-hd-live-pdc-world-darts--fdfd4b9dba24.png",
+      "sport": "motorsport",
+      "tournament": "F1",
+      "m3u_matched": false
+    },
+    {
       "channel": "Sky Sports Football",
       "title": "Live: EFL Championship",
       "status": "live",
@@ -659,6 +725,28 @@
       "start_ist": "2027-01-01 05:30 PM IST",
       "stop_ist": "2027-01-01 08:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-football-hd-live-efl-champi-8bc3eb8df53d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports Main Event",
+      "title": "Live: PDC World Darts Championship",
+      "status": "live",
+      "start_ist": "2027-01-01 06:00 PM IST",
+      "stop_ist": "2027-01-01 10:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-live-pdc-world-d-858917308d75.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports Main Event HD",
+      "title": "Live: PDC World Darts Championship",
+      "status": "live",
+      "start_ist": "2027-01-01 06:00 PM IST",
+      "stop_ist": "2027-01-01 10:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-hd-live-pdc-worl-067b5555be6d.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -687,11 +775,11 @@
     },
     {
       "channel": "SPORT1",
-      "title": "Live: Darts Highlights",
+      "title": "Live: Darts",
       "status": "live",
-      "start_ist": "2027-01-01 05:30 PM IST",
-      "stop_ist": "2027-01-01 06:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sport1-live-darts-highlights-c47d390a0c22.png",
+      "start_ist": "2027-01-01 06:00 PM IST",
+      "stop_ist": "2027-01-01 10:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sport1-live-darts-2573c9e37f10.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -780,6 +868,17 @@
       "start_ist": "2027-01-01 05:30 PM IST",
       "stop_ist": "2027-01-01 06:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-b41e660ae811.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "VTM 2",
+      "title": "Live: WK Darts 2027",
+      "status": "live",
+      "start_ist": "2027-01-01 06:00 PM IST",
+      "stop_ist": "2027-01-01 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vtm-2-live-wk-darts-2027-ebe2507cdc15.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
