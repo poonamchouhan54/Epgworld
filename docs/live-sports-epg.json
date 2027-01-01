@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 03:25:41 AM IST",
+  "checkedAt_ist": "2027-01-02 03:31:25 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 572,
-  "m3uMatchedCount": 7,
+  "liveChannelsCount": 561,
+  "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 567,
+      "liveCount": 558,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 5,
+      "liveCount": 3,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 131"
+      "error": "not well-formed (invalid token): line 9, column 140"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,62 +64,51 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 494,
+      "liveCount": 489,
       "error": null
     }
   ],
   "channels": [
     {
-      "channel": "[EPN2HAA] ESPN2 Argentina",
-      "title": "Live: English Premier League",
-      "status": "live",
-      "start_ist": "2027-01-02 01:20 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-epn2haa-espn2-argentina-live-english-p-f969c9537fc1.png",
-      "sport": "soccer",
-      "tournament": "EPL",
-      "m3u_matched": false
-    },
-    {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Judo for the World",
+      "title": "Live: FS MMA",
       "status": "live",
-      "start_ist": "2027-01-02 03:00 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-judo-for-the-ea3fd2afa2b7.png",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fs-mma-3e763ca3539a.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Judo for the World",
+      "title": "Live: FS MMA",
       "status": "live",
-      "start_ist": "2027-01-02 03:00 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-judo-for--f67832945710.png",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fs-mma-9080dcad602d.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[TNTLC] TNT",
-      "title": "Live: Fútbol Premier League",
+      "title": "Live: Premier League 2026-27: Post partido",
       "status": "live",
-      "start_ist": "2027-01-02 01:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-tntlc-tnt-live-f-tbol-premier-league-5c2fe99fb68c.png",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 03:35 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-tntlc-tnt-live-premier-league-2026-27--d590d3e2e2ce.png",
       "sport": "soccer",
       "tournament": "EPL",
       "m3u_matched": false
     },
     {
       "channel": "[USA] USA Network",
-      "title": "Live: Premier League Soccer",
+      "title": "Live: Premier League Goal Zone",
       "status": "live",
-      "start_ist": "2027-01-02 01:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-usa-network-live-premier-league-so-d2dbd86dc1ae.png",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 04:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-usa-network-live-premier-league-go-ef2eb41a19eb.png",
       "sport": "soccer",
       "tournament": "EPL",
       "m3u_matched": false
@@ -133,17 +122,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-viasphd-v-sport-1-hd-live-ishockey-nhl-b50dfeb8e46a.png",
       "sport": "hockey",
       "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "[VIASPOH] V Sport Premium HD",
-      "title": "Live: Fotboll: Engelska Premier League",
-      "status": "live",
-      "start_ist": "2027-01-02 01:25 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-viaspoh-v-sport-premium-hd-live-fotbol-366a32e36e2a.png",
-      "sport": "soccer",
-      "tournament": "EPL",
       "m3u_matched": false
     },
     {
@@ -246,6 +224,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "COSMOTE Sport 4 HD",
+      "title": "Live: Μπάσκετ: Ουάσινγκτον Ουίζαρντς - Σαν Αντόνιο Σπερς",
+      "status": "live",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-4-hd-live-822f9500253a.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "ESPN",
       "title": "Live: College Football",
       "status": "live",
@@ -254,17 +243,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-live-college-football-958c27505159.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
-      "m3u_matched": true
-    },
-    {
-      "channel": "ESPN 2",
-      "title": "Live: English Premier League",
-      "status": "live",
-      "start_ist": "2027-01-02 01:20 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-espn-2-live-english-premier-league-8b7c737a38a0.png",
-      "sport": "soccer",
-      "tournament": "EPL",
       "m3u_matched": true
     },
     {
@@ -467,11 +445,11 @@
     },
     {
       "channel": "GAME 2",
-      "title": "Live: NHL Hockey",
+      "title": "Live: NHL Postgame",
       "status": "live",
-      "start_ist": "2027-01-02 12:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-2-live-nhl-hockey-c39628638bc9.png",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 04:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-2-live-nhl-postgame-8903f6952cb3.png",
       "sport": "hockey",
       "tournament": "NHL",
       "m3u_matched": false
@@ -540,17 +518,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-8-live-nhl-hockey-27179e69cfef.png",
       "sport": "hockey",
       "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Game+ Game Plus HD",
-      "title": "Live: VSiN Best Bets",
-      "status": "live",
-      "start_ist": "2027-01-02 03:00 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-game-game-plus-hd-live-vsin-best-bets-7b8cb1abfc64.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -2699,17 +2666,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "KBBV-CD",
-      "title": "Live: Fútbol Premier League",
-      "status": "live",
-      "start_ist": "2027-01-02 01:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-kbbv-cd-live-f-tbol-premier-league-309a1188b3f2.png",
-      "sport": "soccer",
-      "tournament": "EPL",
-      "m3u_matched": false
-    },
-    {
       "channel": "KBMT-DT",
       "title": "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
       "status": "live",
@@ -3557,17 +3513,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "KSOY-LD",
-      "title": "Live: Fútbol Premier League",
-      "status": "live",
-      "start_ist": "2027-01-02 01:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-ksoy-ld-live-f-tbol-premier-league-e2b053793fb2.png",
-      "sport": "soccer",
-      "tournament": "EPL",
-      "m3u_matched": false
-    },
-    {
       "channel": "KSPR-LD",
       "title": "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
       "status": "live",
@@ -3799,17 +3744,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "KUPT-DT",
-      "title": "Live: Fútbol Premier League",
-      "status": "live",
-      "start_ist": "2027-01-02 01:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-kupt-dt-live-f-tbol-premier-league-7f04696bbe8a.png",
-      "sport": "soccer",
-      "tournament": "EPL",
-      "m3u_matched": false
-    },
-    {
       "channel": "KVEW-DT",
       "title": "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
       "status": "live",
@@ -4008,6 +3942,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "Magenta Sport 4",
+      "title": "Live: Μπάσκετ: Ουάσινγκτον Ουίζαρντς - Σαν Αντόνιο Σπερς",
+      "status": "live",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-4-live-bdaa97e7089f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "MASN - Mid Atlantic Sports Network",
       "title": "Live: Follow the Money",
       "status": "live",
@@ -4016,6 +3961,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-masn-mid-atlantic-sports-network-live--1d3ba68e7c9e.png",
       "sport": "default",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Monumental Sports Network HD",
+      "title": "Live: NBA Basketball",
+      "status": "live",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 06:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-monumental-sports-network-hd-live-nba--9335ef4e372a.png",
+      "sport": "basketball",
+      "tournament": "NBA",
       "m3u_matched": false
     },
     {
@@ -4108,11 +4064,11 @@
     },
     {
       "channel": "NBA TV HD",
-      "title": "Live: NBA G League Basketball",
+      "title": "Live: NBA Basketball",
       "status": "live",
-      "start_ist": "2027-01-02 01:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-tv-hd-live-nba-g-league-basketball-3e32b0a45623.png",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 06:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-tv-hd-live-nba-basketball-cf861aeee7d5.png",
       "sport": "basketball",
       "tournament": "NBA",
       "m3u_matched": false
@@ -4176,22 +4132,11 @@
       "channel": "NFL Network",
       "title": "Live: Αμερικάνικο Ποδόσφαιρο: NFL 2026 - 27 - Κανονική διάρκεια",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 04:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-live-nfl-2026-27-96141a3962e7.png",
       "sport": "football",
       "tournament": "NFL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NHL Centre Ice HD 1",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-02 12:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-nhl-centre-ice-hd-1-live-nhl-hockey-e598e79f7312.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -4214,17 +4159,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-nhl-centre-ice-hd-3-live-nhl-hockey-bf6e8ecdaf26.png",
       "sport": "hockey",
       "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Novasports Premier League HD",
-      "title": "Live: Ποδόσφαιρο: Λιντς - Έβερτον",
-      "status": "live",
-      "start_ist": "2027-01-02 01:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-novasports-premier-league-hd-live-6f8636c1a6a2.png",
-      "sport": "soccer",
-      "tournament": "EPL",
       "m3u_matched": false
     },
     {
@@ -4294,17 +4228,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Sky Sport Austria 1 HD",
-      "title": "Live: PL",
-      "status": "live",
-      "start_ist": "2027-01-02 01:20 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sport-austria-1-hd-live-pl-98f18350633c.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Sky Sport Austria 2 HD",
       "title": "Live: NHL",
       "status": "live",
@@ -4339,22 +4262,22 @@
     },
     {
       "channel": "Sky Sports Main Event",
-      "title": "Live: Friday Night Football",
+      "title": "Live: PDC World Darts Championship",
       "status": "live",
-      "start_ist": "2027-01-02 01:00 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-live-friday-nigh-e425a1a21a39.png",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-live-pdc-world-d-858917308d75.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Sports Main Event HD",
-      "title": "Live: Friday Night Football",
+      "title": "Live: PDC World Darts Championship",
       "status": "live",
-      "start_ist": "2027-01-02 01:00 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-hd-live-friday-n-b0fe2545087a.png",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-hd-live-pdc-worl-067b5555be6d.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -4525,6 +4448,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "Sportsnet One",
+      "title": "Live: NBA Basketball",
+      "status": "live",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 06:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-sportsnet-one-live-nba-basketball-41e5634b502c.png",
+      "sport": "basketball",
+      "tournament": "NBA",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sportsnet One HD",
+      "title": "Live: NBA Basketball",
+      "status": "live",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 06:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-sportsnet-one-hd-live-nba-basketball-f42b0949ace6.png",
+      "sport": "basketball",
+      "tournament": "NBA",
+      "m3u_matched": false
+    },
+    {
       "channel": "Sportsnet Ontario HD",
       "title": "Live: NHL Hockey",
       "status": "live",
@@ -4533,6 +4478,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-sportsnet-ontario-hd-live-nhl-hockey-8b45eb660586.png",
       "sport": "hockey",
       "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "SportsNet Pittsburgh HD",
+      "title": "Live: Penguins Tonight",
+      "status": "live",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 04:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-pittsburgh-hd-live-penguins--8e6831cb7bfb.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -4576,50 +4532,6 @@
       "stop_ist": "2027-01-02 04:15 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tbs-hd-pacific-live-all-elite-wrestlin-d625c40e0945.png",
       "sport": "wrestling",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 1 HD",
-      "title": "Live: The Gallagher PREM",
-      "status": "live",
-      "start_ist": "2027-01-02 12:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-the-gallagher-pre-db1279e1715a.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 1.uk",
-      "title": "Live: Gloucester v Bristol",
-      "status": "live",
-      "start_ist": "2027-01-02 12:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-uk-live-gloucester-v-bris-8a95512841a3.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports Ultimate HD",
-      "title": "Live: The Gallagher PREM",
-      "status": "live",
-      "start_ist": "2027-01-02 12:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-ultimate-hd-live-the-gallag-50bd0fd4f2b1.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports Ultimate.uk",
-      "title": "Live: Gloucester v Bristol",
-      "status": "live",
-      "start_ist": "2027-01-02 12:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-ultimate-uk-live-gloucester-d88d2de15112.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -4723,34 +4635,23 @@
       "m3u_matched": false
     },
     {
-      "channel": "UNIVERSO HD",
-      "title": "Live: Fútbol Premier League",
-      "status": "live",
-      "start_ist": "2027-01-02 01:25 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-universo-hd-live-f-tbol-premier-league-97b22426d41f.png",
-      "sport": "soccer",
-      "tournament": "EPL",
-      "m3u_matched": false
-    },
-    {
       "channel": "USA Network HD",
-      "title": "Live: Premier League Soccer",
+      "title": "Live: Premier League Goal Zone",
       "status": "live",
-      "start_ist": "2027-01-02 01:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-network-hd-live-premier-league-soc-71900b8b5bd5.png",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 04:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-network-hd-live-premier-league-goa-50fc44c13034.png",
       "sport": "soccer",
       "tournament": "EPL",
       "m3u_matched": false
     },
     {
       "channel": "USA Network HD (Pacific)",
-      "title": "Live: Premier League Soccer",
+      "title": "Live: Premier League Goal Zone",
       "status": "live",
-      "start_ist": "2027-01-02 01:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-network-hd-pacific-live-premier-le-6af715046a0f.png",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 04:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-network-hd-pacific-live-premier-le-41ccf972b4d3.png",
       "sport": "soccer",
       "tournament": "EPL",
       "m3u_matched": false
@@ -4759,8 +4660,8 @@
       "channel": "VSIN Vegas Sports and Information Network",
       "title": "Live: VSIN's Follow the Money",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 04:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-9ec7878dfcba.png",
       "sport": "default",
       "tournament": "",
@@ -5048,6 +4949,17 @@
       "start_ist": "2027-01-02 02:30 AM IST",
       "stop_ist": "2027-01-02 06:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wbup-dt-live-cfp-quarterfinal-at-the-c-0d2ae4e1fec0.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "WCEE-LD",
+      "title": "Live: La trifulka",
+      "status": "live",
+      "start_ist": "2027-01-02 03:30 AM IST",
+      "stop_ist": "2027-01-02 04:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wcee-ld-live-la-trifulka-971a393d65b6.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -5368,39 +5280,6 @@
       "stop_ist": "2027-01-02 06:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-whas-dt-live-cfp-quarterfinal-at-the-c-5df4952a397a.png",
       "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WHDN-CD",
-      "title": "Live: Florida Panther Hockey Postgame",
-      "status": "live",
-      "start_ist": "2027-01-02 03:00 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-whdn-cd-live-florida-panther-hockey-po-37f09723d9c4.png",
-      "sport": "hockey",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WHDT-DT",
-      "title": "Live: Florida Panther Hockey Postgame",
-      "status": "live",
-      "start_ist": "2027-01-02 03:00 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-whdt-dt-live-florida-panther-hockey-po-a0610edde8f5.png",
-      "sport": "hockey",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WHDT-LD",
-      "title": "Live: Florida Panther Hockey Postgame",
-      "status": "live",
-      "start_ist": "2027-01-02 03:00 AM IST",
-      "stop_ist": "2027-01-02 03:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-whdt-ld-live-florida-panther-hockey-po-a618ac134991.png",
-      "sport": "hockey",
       "tournament": "",
       "m3u_matched": false
     },
