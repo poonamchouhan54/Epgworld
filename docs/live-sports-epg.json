@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 12:55:39 AM IST",
+  "checkedAt_ist": "2027-01-02 01:01:11 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 119,
+  "liveChannelsCount": 123,
   "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 115,
+      "liveCount": 118,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 4,
+      "liveCount": 5,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 122"
+      "error": "not well-formed (invalid token): line 9, column 139"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,33 +64,11 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 68,
+      "liveCount": 67,
       "error": null
     }
   ],
   "channels": [
-    {
-      "channel": "[ESP2ME] ESPN 2",
-      "title": "Live: English Championship Soccer",
-      "status": "live",
-      "start_ist": "2027-01-01 10:50 PM IST",
-      "stop_ist": "2027-01-02 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-soccer-esp2me-espn-2-live-english-championshi-66575c87b786.png",
-      "sport": "soccer",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "[ESPN5SH] ESPN 5",
-      "title": "Live: Fútbol EFL Championship",
-      "status": "live",
-      "start_ist": "2027-01-01 10:50 PM IST",
-      "stop_ist": "2027-01-02 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn5sh-espn-5-live-f-tbol-efl-champio-162553802450.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
     {
       "channel": "[FIGHTNO] Fight Sports",
       "title": "Live: Fight Quest",
@@ -180,34 +158,12 @@
       "m3u_matched": false
     },
     {
-      "channel": "CBS Sports Golazo Network",
-      "title": "Live: EFL Championship",
-      "status": "live",
-      "start_ist": "2027-01-01 11:00 PM IST",
-      "stop_ist": "2027-01-02 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cbs-sports-golazo-network-live-efl-cha-d0b1a98f53a7.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "CBS Sports HQ",
       "title": "Live: HQ Gameday Scoreboard",
       "status": "live",
       "start_ist": "2027-01-01 10:30 PM IST",
       "stop_ist": "2027-01-02 01:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cbs-sports-hq-live-hq-gameday-scoreboa-fc29e4bcb9c5.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "COSMOTE Sport 1 HD",
-      "title": "Live: Ποδόσφαιρο: Μπέρνλι - Σέφιλντ Γιουνάιτεντ",
-      "status": "live",
-      "start_ist": "2027-01-01 11:00 PM IST",
-      "stop_ist": "2027-01-02 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-1-hd-live-5f8bb87ca1b6.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -367,11 +323,22 @@
       "m3u_matched": false
     },
     {
+      "channel": "GAME 3",
+      "title": "Live: NHL Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-3-live-nhl-pregame-152467617b1a.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
       "channel": "Game+ Game Plus HD",
       "title": "Live: VSiN Best Bets",
       "status": "live",
-      "start_ist": "2027-01-02 12:30 AM IST",
-      "stop_ist": "2027-01-02 01:00 AM IST",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 01:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-game-game-plus-hd-live-vsin-best-bets-7b8cb1abfc64.png",
       "sport": "default",
       "tournament": "",
@@ -763,17 +730,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Magenta Sport 1",
-      "title": "Live: Ποδόσφαιρο: Μπέρνλι - Σέφιλντ Γιουνάιτεντ",
-      "status": "live",
-      "start_ist": "2027-01-01 11:00 PM IST",
-      "stop_ist": "2027-01-02 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-1-live-b95d51197f3d.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "MASN - Mid Atlantic Sports Network",
       "title": "Live: Women's College Basketball",
       "status": "live",
@@ -785,6 +741,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "MSG SportsZone",
+      "title": "Live: NY Knicks Post Game",
+      "status": "live",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-sportszone-live-ny-knicks-post-gam-79cea57e8e16.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "NESN+ New England Sports Network Plus",
       "title": "Live: Women's College Basketball",
       "status": "live",
@@ -792,17 +759,6 @@
       "stop_ist": "2027-01-02 01:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-nesn-new-england-sports-network-plus-l-ddac3abcb09b.png",
       "sport": "basketball",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "New England Sports Network HD",
-      "title": "Live: Bruins Breakaway",
-      "status": "live",
-      "start_ist": "2027-01-02 12:30 AM IST",
-      "stop_ist": "2027-01-02 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-new-england-sports-network-hd-live-bru-51667ffdb5bb.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -962,22 +918,22 @@
     },
     {
       "channel": "Sky Sports Main Event",
-      "title": "Live: EFL Championship",
+      "title": "Live: Friday Night Football",
       "status": "live",
-      "start_ist": "2027-01-01 10:45 PM IST",
-      "stop_ist": "2027-01-02 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-live-efl-champio-b76a8bc7d2e2.png",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 03:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-live-friday-nigh-e425a1a21a39.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Sports Main Event HD",
-      "title": "Live: EFL Championship",
+      "title": "Live: Friday Night Football",
       "status": "live",
-      "start_ist": "2027-01-01 10:45 PM IST",
-      "stop_ist": "2027-01-02 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-hd-live-efl-cham-9b337253c6e8.png",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 03:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-hd-live-friday-n-b0fe2545087a.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1005,6 +961,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "Sky Sports Premier League",
+      "title": "Live: Friday Night Football",
+      "status": "live",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 04:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-sky-sports-premier-league-live-friday--68894697845d.png",
+      "sport": "soccer",
+      "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports Premier League HD",
+      "title": "Live: Friday Night Football",
+      "status": "live",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 04:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-sky-sports-premier-league-hd-live-frid-d5b276c21cf8.png",
+      "sport": "soccer",
+      "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
       "channel": "Sky Sports Racing HD",
       "title": "Live: Stateside",
       "status": "live",
@@ -1016,6 +994,17 @@
       "m3u_matched": true
     },
     {
+      "channel": "Sky Sports Ultra HD 1",
+      "title": "Live: Friday Night Football",
+      "status": "live",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 04:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-ultra-hd-1-live-friday-nigh-c52e6cb613a3.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Sky Sports Ultra HD 2",
       "title": "Live: EFL Championship",
       "status": "live",
@@ -1023,6 +1012,28 @@
       "stop_ist": "2027-01-02 01:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-ultra-hd-2-live-efl-champio-a07438938ec0.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Thoroughbred Central",
+      "title": "LIVE: Racing HQ",
+      "status": "live",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-thoroughbred-central-live-racing-h-4354147cb127.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Thoroughbred Central.au",
+      "title": "LIVE: Racing HQ",
+      "status": "live",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 04:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-thoroughbred-central-au-live-racin-c72898463906.png",
+      "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
@@ -1045,6 +1056,28 @@
       "stop_ist": "2027-01-02 04:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sport1-live-darts-2573c9e37f10.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sportsnet World",
+      "title": "Live: Premiership Rugby",
+      "status": "live",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 03:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-football-sportsnet-world-live-premiership-rugby-372669c524be.png",
+      "sport": "football",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sportsnet World HD",
+      "title": "Live: Premiership Rugby",
+      "status": "live",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 03:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-football-sportsnet-world-hd-live-premiership-ru-538acc621ede.png",
+      "sport": "football",
       "tournament": "",
       "m3u_matched": false
     },
@@ -1236,6 +1269,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "TVA Sports HD",
+      "title": "Live: Avant-match LNH",
+      "status": "live",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tva-sports-hd-live-avant-match-lnh-3f1cbe7a0171.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "UNIVERSO HD",
+      "title": "Live: Fútbol estelar",
+      "status": "live",
+      "start_ist": "2027-01-02 01:00 AM IST",
+      "stop_ist": "2027-01-02 01:25 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-universo-hd-live-f-tbol-estelar-7ca8857d5bde.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "USA Network HD",
       "title": "Live: Premier League Mornings",
       "status": "live",
@@ -1352,17 +1407,6 @@
       "start_ist": "2027-01-01 10:30 PM IST",
       "stop_ist": "2027-01-02 01:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wsju-dt-live-de-extremo-a-extremo-7de64cce819e.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WUJX-LD",
-      "title": "Live: La trifulka",
-      "status": "live",
-      "start_ist": "2027-01-02 12:30 AM IST",
-      "stop_ist": "2027-01-02 01:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wujx-ld-live-la-trifulka-0f31cb8c4583.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
