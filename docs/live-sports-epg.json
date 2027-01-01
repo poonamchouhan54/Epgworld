@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 09:31:26 PM IST",
+  "checkedAt_ist": "2027-01-01 09:35:43 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 63,
+  "liveChannelsCount": 65,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 59,
+      "liveCount": 60,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 4,
+      "liveCount": 5,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 123"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -408,6 +408,28 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-alt-canadian-feed-hd-live--4292a5882fd7.png",
       "sport": "football",
       "tournament": "NFL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Politics Punjab.uk",
+      "title": "Live: Ranjit Nagara",
+      "status": "live",
+      "start_ist": "2027-01-01 09:35 PM IST",
+      "stop_ist": "2027-01-01 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-politics-punjab-uk-live-ranjit-nagara-a2eeb38256f3.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "POLITICSPUNJAB",
+      "title": "Live: Ranjit Nagara",
+      "status": "live",
+      "start_ist": "2027-01-01 09:35 PM IST",
+      "stop_ist": "2027-01-01 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-politicspunjab-live-ranjit-nagara-863f483a6a2e.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
