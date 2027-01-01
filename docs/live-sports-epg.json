@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 11:25:58 PM IST",
+  "checkedAt_ist": "2027-01-01 11:31:25 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 99,
+  "liveChannelsCount": 63,
   "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 97,
+      "liveCount": 61,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 142"
+      "error": "not well-formed (invalid token): line 9, column 115"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 58,
+      "liveCount": 24,
       "error": null
     }
   ],
@@ -114,28 +114,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "[RAIDUE] Rai 2",
-      "title": "Live: Tg Sport",
-      "status": "live",
-      "start_ist": "2027-01-01 11:05 PM IST",
-      "stop_ist": "2027-01-01 11:28 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-raidue-rai-2-live-tg-sport-3d2b5708e90a.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "[TV2NRHD] TV 2 Direkte HD",
-      "title": "Live: Sporten",
-      "status": "live",
-      "start_ist": "2027-01-01 11:20 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tv2nrhd-tv-2-direkte-hd-live-sporten-3a5d02458cd6.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "[VIASPOH] V Sport Premium HD",
       "title": "Live: Fotboll: Engelska Championship",
       "status": "live",
@@ -180,17 +158,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "BYU-TV",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-byu-tv-live-byu-sports-nation-26e6ec48e7a6.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "CBS Sports Golazo Network",
       "title": "Live: EFL Championship",
       "status": "live",
@@ -219,17 +186,6 @@
       "start_ist": "2027-01-01 11:00 PM IST",
       "stop_ist": "2027-01-02 01:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-1-hd-live-5f8bb87ca1b6.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "EQUtv",
-      "title": "Live: Diretta corse",
-      "status": "live",
-      "start_ist": "2027-01-01 05:45 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-equtv-live-diretta-corse-1c88d0746b26.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -268,17 +224,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "ESPN2",
-      "title": "Live: College Football",
-      "status": "live",
-      "start_ist": "2027-01-01 09:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn2-live-college-football-066101fdf714.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
-      "m3u_matched": false
-    },
-    {
       "channel": "Fanduel Racing",
       "title": "Live: Live Racing! East Coast",
       "status": "live",
@@ -290,23 +235,45 @@
       "m3u_matched": false
     },
     {
+      "channel": "FanDuel Sports Network South",
+      "title": "Live: Foul Territory",
+      "status": "live",
+      "start_ist": "2027-01-01 11:30 PM IST",
+      "stop_ist": "2027-01-02 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-south-live-foul-de6e89a41f48.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network South- Carolinas",
+      "title": "Live: Foul Territory",
+      "status": "live",
+      "start_ist": "2027-01-01 11:30 PM IST",
+      "stop_ist": "2027-01-02 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-south-carolinas-aae0d6c1630f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FanDuel Sports Network South- Tennessee (USA)",
+      "title": "Live: Foul Territory",
+      "status": "live",
+      "start_ist": "2027-01-01 11:30 PM IST",
+      "stop_ist": "2027-01-02 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-south-tennessee-3fe49b190ca5.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "FanDuel TV",
       "title": "Live: Live Racing! East Coast",
       "status": "live",
       "start_ist": "2027-01-01 10:30 PM IST",
       "stop_ist": "2027-01-02 01:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-tv-live-live-racing-east-coast-8dc44eae1630.png",
-      "sport": "motorsport",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "FloRacing 24/7",
-      "title": "Live: Tulsa Shootout Racing",
-      "status": "live",
-      "start_ist": "2027-01-01 08:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-floracing-24-7-live-tulsa-shootout-rac-dbdd7d6cf37a.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
@@ -401,374 +368,11 @@
     },
     {
       "channel": "Game+ Game Plus HD",
-      "title": "Live: A Numbers Game",
+      "title": "Live: VSiN Best Bets",
       "status": "live",
-      "start_ist": "2027-01-01 08:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-game-game-plus-hd-live-a-numbers-game-4697eb69340c.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K14DE-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k14de-d-live-byu-sports-nation-805b728963b9.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K17DG-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k17dg-d-live-byu-sports-nation-c121fbd18382.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K18DN-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k18dn-d-live-byu-sports-nation-054f440f1ba5.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K18HO-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k18ho-d-live-byu-sports-nation-a721e1673a56.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K20JZ-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k20jz-d-live-byu-sports-nation-c7d36556df1b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K23FQ-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k23fq-d-live-byu-sports-nation-3e7fa69e2af0.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K25HG-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k25hg-d-live-byu-sports-nation-21e4e33e2af5.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K26EM-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k26em-d-live-byu-sports-nation-f31ef54d2a5d.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K27GN-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k27gn-d-live-byu-sports-nation-9a846abd7d88.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K27ID-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k27id-d-live-byu-sports-nation-ea58d30312c9.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K27KD-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k27kd-d-live-byu-sports-nation-fa65869f0cf1.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K32JP-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k32jp-d-live-byu-sports-nation-6883a4cdc568.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K33GE-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k33ge-d-live-byu-sports-nation-0a5c3728c4a8.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K35IK-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k35ik-d-live-byu-sports-nation-1048fe1abab8.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K36FM-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k36fm-d-live-byu-sports-nation-b36de87db2cf.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K36FT-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k36ft-d-live-byu-sports-nation-51d3cc87d65a.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K36KV-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k36kv-d-live-byu-sports-nation-9f8920b6cbb6.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K38AJ-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k38aj-d-live-byu-sports-nation-ee4ba32299fd.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K38AQ-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k38aq-d-live-byu-sports-nation-64dd51a509a8.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K38LA-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k38la-d-live-byu-sports-nation-540ac7e35c3a.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K39HS-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k39hs-d-live-byu-sports-nation-ef5196eceee0.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K39JL-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k39jl-d-live-byu-sports-nation-f909e00ac961.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K39JZ-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k39jz-d-live-byu-sports-nation-06496da2e719.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K42AF-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k42af-d-live-byu-sports-nation-33055971860b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K43OP-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k43op-d-live-byu-sports-nation-2e8f85dca565.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K44IS-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k44is-d-live-byu-sports-nation-1eeae17636e7.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K45HD-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k45hd-d-live-byu-sports-nation-11fa18e5962b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K46HO-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k46ho-d-live-byu-sports-nation-39694d59b03b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K47KS-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k47ks-d-live-byu-sports-nation-09b62835f8dd.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K47KX-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k47kx-d-live-byu-sports-nation-ad3f2f3e736c.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K48IJ-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k48ij-d-live-byu-sports-nation-c69cc23aab86.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K49LR-D",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k49lr-d-live-byu-sports-nation-7c5c75ad8cf0.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KBYU-DT",
-      "title": "Live: BYU Sports Nation",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kbyu-dt-live-byu-sports-nation-8c021cd5f57b.png",
+      "start_ist": "2027-01-01 11:30 PM IST",
+      "stop_ist": "2027-01-02 12:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-game-game-plus-hd-live-vsin-best-bets-7b8cb1abfc64.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -781,6 +385,28 @@
       "stop_ist": "2027-01-02 01:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-1-live-b95d51197f3d.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MASN - Mid Atlantic Sports Network",
+      "title": "Live: Women's College Basketball",
+      "status": "live",
+      "start_ist": "2027-01-01 11:30 PM IST",
+      "stop_ist": "2027-01-02 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-masn-mid-atlantic-sports-network-live--75c06da13a10.png",
+      "sport": "basketball",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NESN+ New England Sports Network Plus",
+      "title": "Live: Women's College Basketball",
+      "status": "live",
+      "start_ist": "2027-01-01 11:30 PM IST",
+      "stop_ist": "2027-01-02 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-nesn-new-england-sports-network-plus-l-ddac3abcb09b.png",
+      "sport": "basketball",
       "tournament": "",
       "m3u_matched": false
     },
@@ -840,17 +466,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Rai 2 HD",
-      "title": "Live: Tg Sport",
-      "status": "live",
-      "start_ist": "2027-01-01 11:05 PM IST",
-      "stop_ist": "2027-01-01 11:28 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rai-2-hd-live-tg-sport-2850d1bd6775.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "S4C",
       "title": "Live: Sgorio",
       "status": "live",
@@ -873,45 +488,56 @@
       "m3u_matched": false
     },
     {
-      "channel": "Sky Racing 1",
-      "title": "LIVE: Sky Racing 1 Late Night",
+      "channel": "SEC Network HD",
+      "title": "Live: Marty & McGee",
       "status": "live",
-      "start_ist": "2027-01-01 06:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-sky-racing-1-late-ni-a6496a2c86b6.png",
+      "start_ist": "2027-01-01 11:30 PM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sec-network-hd-live-marty-mcgee-00eb9a486f1a.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Racing 1",
+      "title": "LIVE: Sky Racing 1 Early Morning",
+      "status": "live",
+      "start_ist": "2027-01-01 11:30 PM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-sky-racing-1-early-m-1361068a112b.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 1.au",
-      "title": "LIVE: Sky Racing 1 Late Night",
+      "title": "LIVE: Sky Racing 1 Early Morning",
       "status": "live",
-      "start_ist": "2027-01-01 06:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-sky-racing-1-late-9d925e2b0bc5.png",
+      "start_ist": "2027-01-01 11:30 PM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-sky-racing-1-earl-50595137bda0.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 2",
-      "title": "LIVE: Sky Racing 2 Late Night",
+      "title": "LIVE: Sky Racing 2 Early Morning",
       "status": "live",
-      "start_ist": "2027-01-01 06:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-live-sky-racing-2-late-ni-d20e335a8f0c.png",
+      "start_ist": "2027-01-01 11:30 PM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-live-sky-racing-2-early-m-953c998843f8.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 2.au",
-      "title": "LIVE: Sky Racing 2 Late Night",
+      "title": "LIVE: Sky Racing 2 Early Morning",
       "status": "live",
-      "start_ist": "2027-01-01 06:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-late-347fb4ee0df5.png",
+      "start_ist": "2027-01-01 11:30 PM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-earl-ebf66328779b.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
@@ -962,11 +588,11 @@
     },
     {
       "channel": "Sky Sports Racing HD",
-      "title": "Live: Raceday",
+      "title": "Live: Stateside",
       "status": "live",
-      "start_ist": "2027-01-01 05:00 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-sports-racing-hd-live-raceday-aed7047b4bd9.png",
+      "start_ist": "2027-01-01 11:30 PM IST",
+      "stop_ist": "2027-01-02 06:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-sports-racing-hd-live-stateside-a0f60442ad34.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": true
@@ -1116,11 +742,11 @@
     },
     {
       "channel": "VSIN Vegas Sports and Information Network",
-      "title": "Live: A Numbers Game",
+      "title": "Live: Prop Points",
       "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-a524c6c57177.png",
+      "start_ist": "2027-01-01 11:30 PM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-f0fc5a9b32fc.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1132,28 +758,6 @@
       "start_ist": "2027-01-01 10:30 PM IST",
       "stop_ist": "2027-01-02 01:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wsju-dt-live-de-extremo-a-extremo-7de64cce819e.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WTAE-DT",
-      "title": "Live: The Rose Parade",
-      "status": "live",
-      "start_ist": "2027-01-01 09:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wtae-dt-live-the-rose-parade-95c75e9f0c69.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WTAP-DT",
-      "title": "Live: 138th Rose Parade",
-      "status": "live",
-      "start_ist": "2027-01-01 09:30 PM IST",
-      "stop_ist": "2027-01-01 11:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wtap-dt-live-138th-rose-parade-1e7f03820539.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
