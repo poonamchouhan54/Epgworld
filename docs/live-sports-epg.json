@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 04:10:53 AM IST",
+  "checkedAt_ist": "2027-01-02 04:15:56 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 538,
-  "m3uMatchedCount": 6,
+  "liveChannelsCount": 532,
+  "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 535,
+      "liveCount": 529,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 123"
+      "error": "not well-formed (invalid token): line 9, column 137"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 480,
+      "liveCount": 478,
       "error": null
     }
   ],
@@ -4305,28 +4305,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "TBS HD",
-      "title": "Live: All Elite Wrestling: Dynamite",
-      "status": "live",
-      "start_ist": "2027-01-02 02:15 AM IST",
-      "stop_ist": "2027-01-02 04:15 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tbs-hd-live-all-elite-wrestling-dynami-5830f11ecee5.png",
-      "sport": "wrestling",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TBS HD (Pacific)",
-      "title": "Live: All Elite Wrestling: Dynamite",
-      "status": "live",
-      "start_ist": "2027-01-02 02:15 AM IST",
-      "stop_ist": "2027-01-02 04:15 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tbs-hd-pacific-live-all-elite-wrestlin-d625c40e0945.png",
-      "sport": "wrestling",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "TSN 1",
       "title": "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
       "status": "live",
@@ -4356,50 +4334,6 @@
       "stop_ist": "2027-01-02 06:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-hd-live-cfp-quarterfinal-at-the--b9ae637946c0.png",
       "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TSN 4",
-      "title": "Live: All Elite Wrestling: Dynamite",
-      "status": "live",
-      "start_ist": "2027-01-02 02:15 AM IST",
-      "stop_ist": "2027-01-02 04:15 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tsn-4-live-all-elite-wrestling-dynamit-5a3480126704.png",
-      "sport": "wrestling",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 4 HD",
-      "title": "Live: All Elite Wrestling: Dynamite",
-      "status": "live",
-      "start_ist": "2027-01-02 02:15 AM IST",
-      "stop_ist": "2027-01-02 04:15 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tsn-4-hd-live-all-elite-wrestling-dyna-19123420866f.png",
-      "sport": "wrestling",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TSN 5",
-      "title": "Live: All Elite Wrestling: Dynamite",
-      "status": "live",
-      "start_ist": "2027-01-02 02:15 AM IST",
-      "stop_ist": "2027-01-02 04:15 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tsn-5-live-all-elite-wrestling-dynamit-6e9a3ee5e1ff.png",
-      "sport": "wrestling",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 5 HD",
-      "title": "Live: All Elite Wrestling: Dynamite",
-      "status": "live",
-      "start_ist": "2027-01-02 02:15 AM IST",
-      "stop_ist": "2027-01-02 04:15 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-wrestling-tsn-5-hd-live-all-elite-wrestling-dyna-2db7a2300fc7.png",
-      "sport": "wrestling",
       "tournament": "",
       "m3u_matched": false
     },
