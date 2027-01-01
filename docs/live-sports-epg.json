@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-01 06:25:58 PM IST",
+  "checkedAt_ist": "2027-01-01 06:31:40 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 78,
-  "m3uMatchedCount": 1,
+  "liveChannelsCount": 85,
+  "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 74,
+      "liveCount": 80,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 4,
+      "liveCount": 5,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 14,
+      "liveCount": 15,
       "error": null
     }
   ],
@@ -158,23 +158,34 @@
       "m3u_matched": false
     },
     {
-      "channel": "ESPN Caribbean",
-      "title": "Live: SportsCenter",
+      "channel": "ESPN",
+      "title": "Live: Get Up",
       "status": "live",
-      "start_ist": "2027-01-01 05:30 PM IST",
-      "stop_ist": "2027-01-01 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-caribbean-live-sportscenter-03a8a7728da2.png",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 07:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-get-up-67c6b53288a7.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
+      "channel": "ESPN Caribbean",
+      "title": "Live: Get Up",
+      "status": "live",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 07:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-caribbean-live-get-up-c36ffe3c49f6.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "ESPN HD",
-      "title": "Live: SportsCenter",
+      "title": "Live: Get Up",
       "status": "live",
-      "start_ist": "2027-01-01 05:30 PM IST",
-      "stop_ist": "2027-01-01 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-sportscenter-9050107cb102.png",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 07:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-get-up-ee4a20906f4c.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -186,17 +197,6 @@
       "start_ist": "2027-01-01 05:50 PM IST",
       "stop_ist": "2027-01-01 08:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-mx-live-f-tbol-efl-championship-97007a139de2.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "ESPN2 HD",
-      "title": "Live: Unsportsmanlike with Evan, Canty and Michelle",
-      "status": "live",
-      "start_ist": "2027-01-01 05:30 PM IST",
-      "stop_ist": "2027-01-01 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-hd-live-unsportsmanlike-with-eva-af6e67d8aa14.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -499,6 +499,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "FS1 Fox Sports 1 HD",
+      "title": "Live: Wake Up Barstool",
+      "status": "live",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fs1-fox-sports-1-hd-live-wake-up-barst-571159261193.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "ITV Meridian South East HD",
       "title": "Live: ITV Racing Live",
       "status": "live",
@@ -623,8 +634,8 @@
       "channel": "Next Level Sports HD",
       "title": "Live: Street Cricket",
       "status": "live",
-      "start_ist": "2027-01-01 04:30 PM IST",
-      "stop_ist": "2027-01-01 06:30 PM IST",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 10:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-next-level-sports-hd-live-street-crick-88d124ae12e0.png",
       "sport": "cricket",
       "tournament": "",
@@ -632,11 +643,44 @@
     },
     {
       "channel": "NFL Network",
-      "title": "Live: Αμερικάνικο Ποδόσφαιρο: Σινσινάτι Μπένγκαλς - Μπάλτιμορ Ρέιβενς",
+      "title": "Live: Good Morning Football",
       "status": "live",
-      "start_ist": "2027-01-01 03:30 PM IST",
-      "stop_ist": "2027-01-01 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-live-ea14a774e0e1.png",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-live-good-morning-football-f4a62dc31c2a.png",
+      "sport": "football",
+      "tournament": "NFL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NFL Network ALT - Canadian Feed",
+      "title": "Live: Good Morning Football",
+      "status": "live",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-alt-canadian-feed-live-goo-280a7e1fa59b.png",
+      "sport": "football",
+      "tournament": "NFL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NFL Network ALT - Canadian Feed HD",
+      "title": "Live: Good Morning Football",
+      "status": "live",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-alt-canadian-feed-hd-live--4292a5882fd7.png",
+      "sport": "football",
+      "tournament": "NFL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NFL Network HD",
+      "title": "Live: Good Morning Football",
+      "status": "live",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-hd-live-good-morning-footb-e490301c304c.png",
       "sport": "football",
       "tournament": "NFL",
       "m3u_matched": false
@@ -656,8 +700,8 @@
       "channel": "Sky Racing 1",
       "title": "LIVE: Sky Racing 1 Late Night",
       "status": "live",
-      "start_ist": "2027-01-01 04:30 PM IST",
-      "stop_ist": "2027-01-01 06:30 PM IST",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 11:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-sky-racing-1-late-ni-a6496a2c86b6.png",
       "sport": "motorsport",
       "tournament": "",
@@ -667,8 +711,8 @@
       "channel": "Sky Racing 1.au",
       "title": "LIVE: Sky Racing 1 Late Night",
       "status": "live",
-      "start_ist": "2027-01-01 04:30 PM IST",
-      "stop_ist": "2027-01-01 06:30 PM IST",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 11:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-sky-racing-1-late-9d925e2b0bc5.png",
       "sport": "motorsport",
       "tournament": "",
@@ -676,22 +720,22 @@
     },
     {
       "channel": "Sky Racing 2",
-      "title": "LIVE: Sky Racing 2 Race Night",
+      "title": "LIVE: Sky Racing 2 Late Night",
       "status": "live",
-      "start_ist": "2027-01-01 12:30 PM IST",
-      "stop_ist": "2027-01-01 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-live-sky-racing-2-race-ni-adb7a69051d1.png",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-live-sky-racing-2-late-ni-d20e335a8f0c.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 2.au",
-      "title": "LIVE: Sky Racing 2 Race Night",
+      "title": "LIVE: Sky Racing 2 Late Night",
       "status": "live",
-      "start_ist": "2027-01-01 12:30 PM IST",
-      "stop_ist": "2027-01-01 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-race-092ef2981117.png",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-late-347fb4ee0df5.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
@@ -829,12 +873,45 @@
       "m3u_matched": false
     },
     {
+      "channel": "TF1 HD",
+      "title": "Live: La météo",
+      "status": "live",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 06:35 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tf1-hd-live-la-m-t-o-1f17637c55e2.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "TNT Sports 1 HD",
       "title": "Live: Cyclocross",
       "status": "live",
       "start_ist": "2027-01-01 06:15 PM IST",
       "stop_ist": "2027-01-01 07:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-cyclocross-c7fdf3faa0b6.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 3 HD",
+      "title": "Live: Cross Country Skiing World Cup",
+      "status": "live",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-hd-live-cross-country-ski-1219cec2955a.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 3.uk",
+      "title": "Live: Cross Country Skiing WC",
+      "status": "live",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-uk-live-cross-country-ski-2ebeb64cd866.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -909,8 +986,8 @@
       "channel": "VSIN Vegas Sports and Information Network",
       "title": "Live: VSiN by the Books",
       "status": "live",
-      "start_ist": "2027-01-01 05:30 PM IST",
-      "stop_ist": "2027-01-01 06:30 PM IST",
+      "start_ist": "2027-01-01 06:30 PM IST",
+      "stop_ist": "2027-01-01 07:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-b41e660ae811.png",
       "sport": "default",
       "tournament": "",
