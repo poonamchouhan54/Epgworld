@@ -1,6 +1,6 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-get-up-67c6b53288a7.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live: Get Up
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-college-gameday-b3aa76b60867.png" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live: College GameDay
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?970jtnv9mw71332m8g6u/index.m3u8
 
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-live-fis-skilanglauf-weltc-ca169ec348dd.png",Live: FIS Skilanglauf Weltcup
@@ -12,3 +12,10 @@ https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-sports-racing-hd-live-raceday-aed7047b4bd9.png",Live: Raceday
 https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F362d68a2d5d5b48dbf23522573e64d57%2Findex.m3u8%3Fs%3D6bnWD3PZMSkhKk60sdV4sg%26e%3D2075228089%26scheme%3Dhttps
+
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-1-live-college-gameday-3fe943806b40.png",Live: College GameDay
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://otte-qw.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd

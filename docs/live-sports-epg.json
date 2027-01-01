@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-01 07:25:35 PM IST",
+  "checkedAt_ist": "2027-01-01 07:31:20 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 88,
-  "m3uMatchedCount": 3,
+  "liveChannelsCount": 92,
+  "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 83,
+      "liveCount": 87,
       "error": null
     },
     {
@@ -35,12 +35,12 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 115"
+      "error": "not well-formed (invalid token): line 9, column 134"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
       "status": "ok",
-      "liveCount": 0,
+      "liveCount": 1,
       "error": null
     },
     {
@@ -93,22 +93,22 @@
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Xtreme Martial Arts",
+      "title": "Live: KNOCKOUTS!",
       "status": "live",
-      "start_ist": "2027-01-01 07:00 PM IST",
-      "stop_ist": "2027-01-01 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-xtreme-marti-e55f39dce651.png",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-knockouts-7abfc933e97c.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Xtreme Martial Arts",
+      "title": "Live: KNOCKOUTS!",
       "status": "live",
-      "start_ist": "2027-01-01 07:00 PM IST",
-      "stop_ist": "2027-01-01 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-xtreme-ma-cbae635a69ed.png",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-knockouts-3d757f081f33.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -159,33 +159,33 @@
     },
     {
       "channel": "ESPN",
-      "title": "Live: Get Up",
+      "title": "Live: College GameDay",
       "status": "live",
-      "start_ist": "2027-01-01 06:30 PM IST",
-      "stop_ist": "2027-01-01 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-get-up-67c6b53288a7.png",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-college-gameday-b3aa76b60867.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
     },
     {
       "channel": "ESPN Caribbean",
-      "title": "Live: Get Up",
+      "title": "Live: College GameDay",
       "status": "live",
-      "start_ist": "2027-01-01 06:30 PM IST",
-      "stop_ist": "2027-01-01 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-caribbean-live-get-up-c36ffe3c49f6.png",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-caribbean-live-college-gameday-41982c1e4d12.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "ESPN HD",
-      "title": "Live: Get Up",
+      "title": "Live: College GameDay",
       "status": "live",
-      "start_ist": "2027-01-01 06:30 PM IST",
-      "stop_ist": "2027-01-01 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-get-up-ee4a20906f4c.png",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-college-gameday-d64aaf8cdccb.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -202,12 +202,45 @@
       "m3u_matched": false
     },
     {
-      "channel": "ESPNU HD",
-      "title": "Live: Unsportsmanlike with Evan, Canty and Michelle",
+      "channel": "ESPN2",
+      "title": "Live: Get Up",
       "status": "live",
-      "start_ist": "2027-01-01 04:30 PM IST",
-      "stop_ist": "2027-01-01 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espnu-hd-live-unsportsmanlike-with-eva-eaeb08ad0d25.png",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-live-get-up-67b066235bc8.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ESPN2 Caribbean",
+      "title": "Live: Get Up",
+      "status": "live",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-caribbean-live-get-up-eebd4e5408f7.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ESPN2 HD",
+      "title": "Live: Get Up",
+      "status": "live",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-hd-live-get-up-600de0f44343.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ESPNU HD",
+      "title": "Live: College GameDay",
+      "status": "live",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espnu-hd-live-college-gameday-ffc22e953233.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -238,8 +271,8 @@
       "channel": "Fanduel Racing",
       "title": "Live: Live Racing! International",
       "status": "live",
-      "start_ist": "2027-01-01 03:30 PM IST",
-      "stop_ist": "2027-01-01 07:30 PM IST",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 10:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-racing-live-live-racing-intern-0142c7277817.png",
       "sport": "motorsport",
       "tournament": "",
@@ -527,6 +560,17 @@
       "start_ist": "2027-01-01 06:30 PM IST",
       "stop_ist": "2027-01-01 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fs1-fox-sports-1-hd-live-wake-up-barst-571159261193.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Islam Channel",
+      "title": "Live: Gardens of the Righteous",
+      "status": "live",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-islam-channel-live-gardens-of-the-righ-b070c1888c8e.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -884,17 +928,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "SportsNet Pittsburgh Plus",
-      "title": "Live: VSiN by the Books",
-      "status": "live",
-      "start_ist": "2027-01-01 05:30 PM IST",
-      "stop_ist": "2027-01-01 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-pittsburgh-plus-live-vsin-by-fa2fc5e7901f.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Tennis Channel HD",
       "title": "Live: 2027 United Cup Tennis",
       "status": "live",
@@ -909,8 +942,8 @@
       "channel": "TNT Sports 1 HD",
       "title": "Live: Cyclocross",
       "status": "live",
-      "start_ist": "2027-01-01 06:15 PM IST",
-      "stop_ist": "2027-01-01 07:30 PM IST",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 08:45 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-cyclocross-c7fdf3faa0b6.png",
       "sport": "default",
       "tournament": "",
@@ -942,8 +975,8 @@
       "channel": "TNT Sports 5.uk",
       "title": "Live: Cyclo-Cross X2O Badkamers Trofee",
       "status": "live",
-      "start_ist": "2027-01-01 06:12 PM IST",
-      "stop_ist": "2027-01-01 07:27 PM IST",
+      "start_ist": "2027-01-01 07:27 PM IST",
+      "stop_ist": "2027-01-01 08:50 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-5-uk-live-cyclo-cross-x2o-b-254be97f67b3.png",
       "sport": "default",
       "tournament": "",
@@ -953,9 +986,31 @@
       "channel": "TNT Sports 6.uk",
       "title": "Live: Cyclo-Cross X2O Badkamers Trofee",
       "status": "live",
-      "start_ist": "2027-01-01 06:12 PM IST",
-      "stop_ist": "2027-01-01 07:27 PM IST",
+      "start_ist": "2027-01-01 07:27 PM IST",
+      "stop_ist": "2027-01-01 08:50 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-6-uk-live-cyclo-cross-x2o-b-4d1b98178ee6.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TSN 1",
+      "title": "Live: College GameDay",
+      "status": "live",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-1-live-college-gameday-3fe943806b40.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
+      "channel": "TSN HD",
+      "title": "Live: College GameDay",
+      "status": "live",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-hd-live-college-gameday-cf3234819933.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -994,17 +1049,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Virgin Radio",
-      "title": "Live: Gemma Cairney",
-      "status": "live",
-      "start_ist": "2027-01-01 03:30 PM IST",
-      "stop_ist": "2027-01-01 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-virgin-radio-live-gemma-cairney-8dce8c55e83f.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "VRT 1",
       "title": "Live: Sporza: Veldrijden",
       "status": "live",
@@ -1019,8 +1063,8 @@
       "channel": "VSIN Vegas Sports and Information Network",
       "title": "Live: VSiN by the Books",
       "status": "live",
-      "start_ist": "2027-01-01 06:30 PM IST",
-      "stop_ist": "2027-01-01 07:30 PM IST",
+      "start_ist": "2027-01-01 07:30 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-b41e660ae811.png",
       "sport": "default",
       "tournament": "",
