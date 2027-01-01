@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-01 01:01:07 PM IST",
+  "checkedAt_ist": "2027-01-01 01:05:36 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 123"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -236,11 +236,11 @@
     },
     {
       "channel": "Sky Thoroughbred Central",
-      "title": "LIVE: Sky Thoroughbred Central Race Day",
+      "title": "LIVE: Formline Extra Live",
       "status": "live",
-      "start_ist": "2027-01-01 08:00 AM IST",
-      "stop_ist": "2027-01-01 01:05 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-thoroughbred-central-live-sky-thor-0cbe21705d1f.png",
+      "start_ist": "2027-01-01 01:05 PM IST",
+      "stop_ist": "2027-01-01 02:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-thoroughbred-central-live-formline-32b3615eb246.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
