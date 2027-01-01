@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 01:55:39 PM IST",
+  "checkedAt_ist": "2027-01-01 02:01:09 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 25,
+  "liveChannelsCount": 23,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 22,
+      "liveCount": 20,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 123"
+      "error": "not well-formed (invalid token): line 9, column 118"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -71,22 +71,22 @@
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2027-01-01 01:30 PM IST",
-      "stop_ist": "2027-01-01 02:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-knockouts-7abfc933e97c.png",
+      "start_ist": "2027-01-01 02:00 PM IST",
+      "stop_ist": "2027-01-01 02:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-sports-379058bf0d7b.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2027-01-01 01:30 PM IST",
-      "stop_ist": "2027-01-01 02:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-knockouts-3d757f081f33.png",
+      "start_ist": "2027-01-01 02:00 PM IST",
+      "stop_ist": "2027-01-01 02:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-spo-7404c685ad92.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -104,11 +104,11 @@
     },
     {
       "channel": "ESPN",
-      "title": "LIVE: NBL Pregame - Friday 1 January 2027",
+      "title": "LIVE: NBL - Wildcats vs. JJumpers",
       "status": "live",
-      "start_ist": "2027-01-01 01:30 PM IST",
-      "stop_ist": "2027-01-01 02:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-nbl-pregame-friday-1-january-62ef46b0d386.png",
+      "start_ist": "2027-01-01 02:00 PM IST",
+      "stop_ist": "2027-01-01 04:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-nbl-wildcats-vs-jjumpers-a11f4498133f.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
@@ -227,8 +227,8 @@
       "channel": "Sky Sports Cricket",
       "title": "Live: Big Bash",
       "status": "live",
-      "start_ist": "2027-01-01 10:25 AM IST",
-      "stop_ist": "2027-01-01 02:00 PM IST",
+      "start_ist": "2027-01-01 02:00 PM IST",
+      "stop_ist": "2027-01-01 05:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-sky-sports-cricket-live-big-bash-877c1a8f8209.png",
       "sport": "cricket",
       "tournament": "BBL",
@@ -238,8 +238,8 @@
       "channel": "Sky Sports Cricket HD",
       "title": "Live: Big Bash",
       "status": "live",
-      "start_ist": "2027-01-01 10:25 AM IST",
-      "stop_ist": "2027-01-01 02:00 PM IST",
+      "start_ist": "2027-01-01 02:00 PM IST",
+      "stop_ist": "2027-01-01 05:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-sky-sports-cricket-hd-live-big-bash-09353914a1b2.png",
       "sport": "cricket",
       "tournament": "BBL",
@@ -265,17 +265,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-sky-sports-plus-hd-live-big-bash-f289cd50157d.png",
       "sport": "cricket",
       "tournament": "BBL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sky Thoroughbred Central",
-      "title": "LIVE: Formline Extra Live",
-      "status": "live",
-      "start_ist": "2027-01-01 01:05 PM IST",
-      "stop_ist": "2027-01-01 02:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-thoroughbred-central-live-formline-32b3615eb246.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -318,17 +307,6 @@
       "start_ist": "2027-01-01 01:30 PM IST",
       "stop_ist": "2027-01-01 03:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-uk-live-western-sydney-v--5bb1b2c39d0e.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 3 HD",
-      "title": "Live: FIS Tour de Ski",
-      "status": "live",
-      "start_ist": "2027-01-01 01:00 PM IST",
-      "stop_ist": "2027-01-01 02:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-hd-live-fis-tour-de-ski-5c1433b6c80f.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
