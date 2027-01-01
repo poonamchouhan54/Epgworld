@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 01:15:55 AM IST",
+  "checkedAt_ist": "2027-01-02 01:20:47 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 123,
-  "m3uMatchedCount": 5,
+  "liveChannelsCount": 128,
+  "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 117,
+      "liveCount": 122,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 123"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -70,6 +70,17 @@
   ],
   "channels": [
     {
+      "channel": "[EPN2HAA] ESPN2 Argentina",
+      "title": "Live: English Premier League",
+      "status": "live",
+      "start_ist": "2027-01-02 01:20 AM IST",
+      "stop_ist": "2027-01-02 03:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-epn2haa-espn2-argentina-live-english-p-f969c9537fc1.png",
+      "sport": "soccer",
+      "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
       "channel": "[FIGHTNO] Fight Sports",
       "title": "Live: Fight Quest",
       "status": "live",
@@ -89,6 +100,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-que-b4c41f12aea0.png",
       "sport": "boxing",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[TNTLC] TNT",
+      "title": "Live: Premier League 2026-27: Previa",
+      "status": "live",
+      "start_ist": "2027-01-02 01:20 AM IST",
+      "stop_ist": "2027-01-02 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-tntlc-tnt-live-premier-league-2026-27--0f926e409ba9.png",
+      "sport": "soccer",
+      "tournament": "EPL",
       "m3u_matched": false
     },
     {
@@ -177,6 +199,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-live-college-football-958c27505159.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
+      "m3u_matched": true
+    },
+    {
+      "channel": "ESPN 2",
+      "title": "Live: English Premier League",
+      "status": "live",
+      "start_ist": "2027-01-02 01:20 AM IST",
+      "stop_ist": "2027-01-02 03:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-espn-2-live-english-premier-league-8b7c737a38a0.png",
+      "sport": "soccer",
+      "tournament": "EPL",
       "m3u_matched": true
     },
     {
@@ -862,6 +895,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "Sky Sport Austria 1 HD",
+      "title": "Live: PL",
+      "status": "live",
+      "start_ist": "2027-01-02 01:20 AM IST",
+      "stop_ist": "2027-01-02 03:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sport-austria-1-hd-live-pl-98f18350633c.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Sky Sport Austria 2 HD",
       "title": "Live: NHL",
       "status": "live",
@@ -1099,6 +1143,17 @@
       "start_ist": "2027-01-01 10:30 PM IST",
       "stop_ist": "2027-01-02 02:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tbs-hd-pacific-live-cfp-quarterfinal-a-ffcb195dd0c9.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TF1 HD",
+      "title": "Live: My Million",
+      "status": "live",
+      "start_ist": "2027-01-02 01:20 AM IST",
+      "stop_ist": "2027-01-02 01:25 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tf1-hd-live-my-million-b4914e637cb3.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
