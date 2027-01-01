@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 05:40:46 PM IST",
+  "checkedAt_ist": "2027-01-01 05:45:54 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 57,
+  "liveChannelsCount": 62,
   "m3uMatchedCount": 1,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 55,
+      "liveCount": 60,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -93,11 +93,11 @@
     },
     {
       "channel": "EQUtv",
-      "title": "Live: EQUTV mattina",
+      "title": "Live: Diretta corse",
       "status": "live",
-      "start_ist": "2027-01-01 05:00 PM IST",
-      "stop_ist": "2027-01-01 05:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-equtv-live-equtv-mattina-4a0e357b6e51.png",
+      "start_ist": "2027-01-01 05:45 PM IST",
+      "stop_ist": "2027-01-01 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-equtv-live-diretta-corse-1c88d0746b26.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -422,6 +422,39 @@
       "m3u_matched": false
     },
     {
+      "channel": "ITV Meridian South East HD",
+      "title": "Live: ITV Racing Live",
+      "status": "live",
+      "start_ist": "2027-01-01 05:45 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv-meridian-south-east-hd-live-itv-ra-f7da972b8b80.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ITV1",
+      "title": "Live: ITV Racing Live: Cheltenham",
+      "status": "live",
+      "start_ist": "2027-01-01 05:45 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv1-live-itv-racing-live-cheltenham-92c45bdce7ac.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ITV1 (London)",
+      "title": "Live: ITV Racing Live",
+      "status": "live",
+      "start_ist": "2027-01-01 05:45 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv1-london-live-itv-racing-live-fc8c8a39afb6.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "MASN - Mid Atlantic Sports Network",
       "title": "Live: VSiN by the Books",
       "status": "live",
@@ -671,6 +704,28 @@
       "stop_ist": "2027-01-01 06:20 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tf1-hd-live-le-journal-de-13h-e17f07e95f94.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Ulster TV",
+      "title": "Live: ITV Racing Live",
+      "status": "live",
+      "start_ist": "2027-01-01 05:45 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-ulster-tv-live-itv-racing-live-7bbccb56cd96.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Virgin Media One HD",
+      "title": "Live: Horse Racing",
+      "status": "live",
+      "start_ist": "2027-01-01 05:45 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-virgin-media-one-hd-live-horse-racing-104b2ac69dc9.png",
+      "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
