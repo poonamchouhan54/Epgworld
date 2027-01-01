@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 09:50:47 PM IST",
+  "checkedAt_ist": "2027-01-01 09:55:59 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 68,
+  "liveChannelsCount": 67,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 63,
+      "liveCount": 62,
       "error": null
     },
     {
@@ -88,17 +88,6 @@
       "stop_ist": "2027-01-01 10:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-spo-1c8b73362d63.png",
       "sport": "boxing",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "[REDEGL] Globo",
-      "title": "Live: Globo Esporte",
-      "status": "live",
-      "start_ist": "2027-01-01 09:30 PM IST",
-      "stop_ist": "2027-01-01 09:55 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-redegl-globo-live-globo-esporte-42689bf6bd33.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
