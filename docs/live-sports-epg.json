@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 07:55:37 PM IST",
+  "checkedAt_ist": "2027-01-01 08:01:08 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 93,
+  "liveChannelsCount": 86,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 87,
+      "liveCount": 80,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 142"
+      "error": "not well-formed (invalid token): line 9, column 115"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,22 +64,11 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 15,
+      "liveCount": 14,
       "error": null
     }
   ],
   "channels": [
-    {
-      "channel": "[ESPN5SH] ESPN 5",
-      "title": "Live: Fútbol EFL Championship",
-      "status": "live",
-      "start_ist": "2027-01-01 05:50 PM IST",
-      "stop_ist": "2027-01-01 08:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn5sh-espn-5-live-f-tbol-efl-champio-162553802450.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
     {
       "channel": "[EURSP2H] Eurosport 2 HD",
       "title": "Live: X2O Badkamers Trophy Cyclo-cross Series",
@@ -93,22 +82,22 @@
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2027-01-01 07:30 PM IST",
-      "stop_ist": "2027-01-01 08:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-knockouts-7abfc933e97c.png",
+      "start_ist": "2027-01-01 08:00 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-sports-379058bf0d7b.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2027-01-01 07:30 PM IST",
-      "stop_ist": "2027-01-01 08:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-knockouts-3d757f081f33.png",
+      "start_ist": "2027-01-01 08:00 PM IST",
+      "stop_ist": "2027-01-01 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-spo-7404c685ad92.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -120,28 +109,6 @@
       "start_ist": "2027-01-01 05:52 PM IST",
       "stop_ist": "2027-01-01 08:22 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-viaspoh-v-sport-premium-hd-live-fotbol-6213a8a1b4ce.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "CBS Sports Network HD",
-      "title": "Live: EFL Championship",
-      "status": "live",
-      "start_ist": "2027-01-01 06:00 PM IST",
-      "stop_ist": "2027-01-01 08:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cbs-sports-network-hd-live-efl-champio-48acfd65d30d.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "COSMOTE Sport 1 HD",
-      "title": "Live: Ποδόσφαιρο: Μίλγουολ - Γουλβς",
-      "status": "live",
-      "start_ist": "2027-01-01 06:00 PM IST",
-      "stop_ist": "2027-01-01 08:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-1-hd-live-e8ae40b29c47.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -186,17 +153,6 @@
       "start_ist": "2027-01-01 07:30 PM IST",
       "stop_ist": "2027-01-01 10:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-college-gameday-d64aaf8cdccb.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "ESPN MX",
-      "title": "Live: Fútbol EFL Championship",
-      "status": "live",
-      "start_ist": "2027-01-01 05:50 PM IST",
-      "stop_ist": "2027-01-01 08:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-mx-live-f-tbol-efl-championship-97007a139de2.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -565,17 +521,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Islam Channel",
-      "title": "Live: Gardens of the Righteous",
-      "status": "live",
-      "start_ist": "2027-01-01 07:30 PM IST",
-      "stop_ist": "2027-01-01 08:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-islam-channel-live-gardens-of-the-righ-b070c1888c8e.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Islam Channel.uk",
       "title": "Live: Gardens of the Righteous",
       "status": "live",
@@ -627,28 +572,6 @@
       "stop_ist": "2027-01-01 09:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv1-1-live-itv-racing-live-6880388687c7.png",
       "sport": "motorsport",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Magenta Sport 1",
-      "title": "Live: Ποδόσφαιρο: Μίλγουολ - Γουλβς",
-      "status": "live",
-      "start_ist": "2027-01-01 06:00 PM IST",
-      "stop_ist": "2027-01-01 08:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-1-live-9d22b02582c5.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Magenta Sport Start HD",
-      "title": "Live: Ποδόσφαιρο: Μίλγουολ - Γουλβς",
-      "status": "live",
-      "start_ist": "2027-01-01 06:00 PM IST",
-      "stop_ist": "2027-01-01 08:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-start-hd-live-abaaa1a115ad.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
