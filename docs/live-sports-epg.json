@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-01 10:55:58 AM IST",
+  "checkedAt_ist": "2027-01-01 11:01:10 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 44,
-  "m3uMatchedCount": 6,
+  "liveChannelsCount": 36,
+  "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 40,
+      "liveCount": 32,
       "error": null
     },
     {
@@ -35,12 +35,12 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 122"
+      "error": "not well-formed (invalid token): line 9, column 127"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
       "status": "ok",
-      "liveCount": 1,
+      "liveCount": 0,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 10,
+      "liveCount": 13,
       "error": null
     }
   ],
@@ -147,25 +147,47 @@
       "m3u_matched": false
     },
     {
-      "channel": "GAME 13",
-      "title": "Live: NHL Postgame",
+      "channel": "K21EA-D",
+      "title": "Live: Vegas Golden Knights Postgame",
       "status": "live",
-      "start_ist": "2027-01-01 10:30 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-13-live-nhl-postgame-a718bdf61ac4.png",
-      "sport": "hockey",
-      "tournament": "NHL",
+      "start_ist": "2027-01-01 11:00 AM IST",
+      "stop_ist": "2027-01-01 11:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k21ea-d-live-vegas-golden-knights-post-d22b5a1b8a13.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "GAME 14",
-      "title": "Live: NHL Postgame",
+      "channel": "K34EE-D",
+      "title": "Live: Vegas Golden Knights Postgame",
       "status": "live",
-      "start_ist": "2027-01-01 10:30 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-14-live-nhl-postgame-1dff7984b061.png",
-      "sport": "hockey",
-      "tournament": "NHL",
+      "start_ist": "2027-01-01 11:00 AM IST",
+      "stop_ist": "2027-01-01 11:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k34ee-d-live-vegas-golden-knights-post-31c5e01d6aae.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K34EF-D",
+      "title": "Live: Vegas Golden Knights Postgame",
+      "status": "live",
+      "start_ist": "2027-01-01 11:00 AM IST",
+      "stop_ist": "2027-01-01 11:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k34ef-d-live-vegas-golden-knights-post-4225852fbf7d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KASW-DT",
+      "title": "Live: Vegas Golden Knights Postgame",
+      "status": "live",
+      "start_ist": "2027-01-01 11:00 AM IST",
+      "stop_ist": "2027-01-01 11:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kasw-dt-live-vegas-golden-knights-post-b1889e033dcf.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -191,45 +213,23 @@
       "m3u_matched": false
     },
     {
+      "channel": "NBA TV Canada HD",
+      "title": "Live: Inside the NBA",
+      "status": "live",
+      "start_ist": "2027-01-01 11:00 AM IST",
+      "stop_ist": "2027-01-01 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-nba-tv-canada-hd-live-inside-the-nba-3f198e0596b8.png",
+      "sport": "basketball",
+      "tournament": "NBA",
+      "m3u_matched": false
+    },
+    {
       "channel": "NFL Network",
-      "title": "Live: NFL GameDay",
+      "title": "Live: Αμερικάνικο Ποδόσφαιρο: Σινσινάτι Μπένγκαλς - Μπάλτιμορ Ρέιβενς",
       "status": "live",
-      "start_ist": "2027-01-01 10:00 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-live-nfl-gameday-7b67abaf787a.png",
-      "sport": "football",
-      "tournament": "NFL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NFL Network ALT - Canadian Feed",
-      "title": "Live: NFL GameDay Final",
-      "status": "live",
-      "start_ist": "2027-01-01 10:00 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-alt-canadian-feed-live-nfl-56ca60cacf2c.png",
-      "sport": "football",
-      "tournament": "NFL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NFL Network ALT - Canadian Feed HD",
-      "title": "Live: NFL GameDay Final",
-      "status": "live",
-      "start_ist": "2027-01-01 10:00 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-alt-canadian-feed-hd-live--cf98cbe45e1a.png",
-      "sport": "football",
-      "tournament": "NFL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NFL Network HD",
-      "title": "Live: NFL GameDay Final",
-      "status": "live",
-      "start_ist": "2027-01-01 10:00 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-hd-live-nfl-gameday-final-848952b293cc.png",
+      "start_ist": "2027-01-01 11:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-live-ea14a774e0e1.png",
       "sport": "football",
       "tournament": "NFL",
       "m3u_matched": false
@@ -271,8 +271,8 @@
       "channel": "RDS2",
       "title": "Live: Sports 30",
       "status": "live",
-      "start_ist": "2027-01-01 10:30 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
+      "start_ist": "2027-01-01 11:00 AM IST",
+      "stop_ist": "2027-01-01 11:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-live-sports-30-da8a4d03eaa9.png",
       "sport": "default",
       "tournament": "",
@@ -282,8 +282,8 @@
       "channel": "RDS2 HD",
       "title": "Live: Sports 30",
       "status": "live",
-      "start_ist": "2027-01-01 10:30 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
+      "start_ist": "2027-01-01 11:00 AM IST",
+      "stop_ist": "2027-01-01 11:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-hd-live-sports-30-949d2a4d1c6c.png",
       "sport": "default",
       "tournament": "",
@@ -293,8 +293,8 @@
       "channel": "Réseau des Sports Info",
       "title": "Live: Sports 30",
       "status": "live",
-      "start_ist": "2027-01-01 10:30 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
+      "start_ist": "2027-01-01 11:00 AM IST",
+      "stop_ist": "2027-01-01 11:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-info-live-sports-30-27a19dcfb531.png",
       "sport": "default",
       "tournament": "",
@@ -433,94 +433,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "TSN 1",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 10:00 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-1-live-sportscentre-fe807c2f6a36.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 3",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 10:00 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-live-sportscentre-20681c67bf1f.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 3 HD",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 10:00 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-hd-live-sportscentre-4ccc3c197f36.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TSN 4",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 10:00 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-live-sportscentre-f016f4a560ae.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 4 HD",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 10:00 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-hd-live-sportscentre-6a7e1e1dfec7.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TSN 5",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 10:00 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-5-live-sportscentre-cef1bfc043e7.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 5 HD",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 10:00 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-5-hd-live-sportscentre-d5cba5dfa319.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TSN HD",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 10:00 AM IST",
-      "stop_ist": "2027-01-01 11:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-hd-live-sportscentre-d2f811248026.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "VSIN Vegas Sports and Information Network",
       "title": "Live: Cashing Out",
       "status": "live",
@@ -546,8 +458,8 @@
       "channel": "WTAE-DT",
       "title": "Live: Dick Clark's New Year's Rockin' Eve With Ryan Seacrest 2027",
       "status": "live",
-      "start_ist": "2027-01-01 10:00 AM IST",
-      "stop_ist": "2027-01-01 10:59 AM IST",
+      "start_ist": "2027-01-01 10:59 AM IST",
+      "stop_ist": "2027-01-01 01:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wtae-dt-live-dick-clark-s-new-year-s-r-2adaa35f34e2.png",
       "sport": "default",
       "tournament": "",
