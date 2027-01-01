@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 04:55:41 AM IST",
+  "checkedAt_ist": "2027-01-02 05:01:16 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 533,
+  "liveChannelsCount": 531,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 531,
+      "liveCount": 529,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 123"
+      "error": "not well-formed (invalid token): line 9, column 139"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 480,
+      "liveCount": 477,
       "error": null
     }
   ],
@@ -154,6 +154,28 @@
       "stop_ist": "2027-01-02 06:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-abc-national-feed-pacific-live-cfp-qua-646c321e3456.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ATN Cricket Plus",
+      "title": "Live: Women's Super Smash T20 Cricket",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 09:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-atn-cricket-plus-live-women-s-super-sm-ae5f01b65e64.png",
+      "sport": "cricket",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "CBN Commonwealth Broadcasting Network",
+      "title": "Live: Women's Super Smash T20 Cricket",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 09:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-cbn-commonwealth-broadcasting-network--acbdb682e612.png",
+      "sport": "cricket",
       "tournament": "",
       "m3u_matched": false
     },
@@ -290,39 +312,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Fanduel Sports Sun",
-      "title": "Live: FanDuel Sports Network Countdown Live",
-      "status": "live",
-      "start_ist": "2027-01-02 04:00 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-live-fanduel-sports-f2d2ccc430ee.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Fanduel Sports Sun Alt 3",
-      "title": "Live: FanDuel Sports Network Countdown Live",
-      "status": "live",
-      "start_ist": "2027-01-02 04:00 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-alt-3-live-fanduel--5e164e8e8f22.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Fanduel Sports Sun HD",
-      "title": "Live: FanDuel Sports Network Countdown Live",
-      "status": "live",
-      "start_ist": "2027-01-02 04:00 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-hd-live-fanduel-spo-e122cd678171.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "FanDuel TV",
       "title": "Live: Live Racing! West Coast",
       "status": "live",
@@ -351,17 +340,6 @@
       "start_ist": "2027-01-02 04:30 AM IST",
       "stop_ist": "2027-01-02 07:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-10-live-nhl-hockey-aa8736da1380.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "GAME 3",
-      "title": "Live: NHL Postgame",
-      "status": "live",
-      "start_ist": "2027-01-02 04:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-3-live-nhl-postgame-5a2bb6d541c1.png",
       "sport": "hockey",
       "tournament": "NHL",
       "m3u_matched": false
@@ -1478,17 +1456,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "K29HT-D",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k29ht-d-live-nhl-hockey-f9f15473c762.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "K29IF-D",
       "title": "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
       "status": "live",
@@ -1739,17 +1706,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k33dr-d-live-cfp-quarterfinal-at-the-c-e07c3708218d.png",
       "sport": "default",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K33ID-D",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k33id-d-live-nhl-hockey-596f4efa2464.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -2237,17 +2193,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "K48AD-D",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-k48ad-d-live-nhl-hockey-99402d3859a2.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
       "channel": "K48CQ-D",
       "title": "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
       "status": "live",
@@ -2597,17 +2542,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kcau-dt-live-cfp-quarterfinal-at-the-c-651072524695.png",
       "sport": "default",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KCOP-DT",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-kcop-dt-live-nhl-hockey-91fd70dab90d.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -3899,46 +3833,46 @@
     },
     {
       "channel": "MSG Plus",
-      "title": "Live: NHL Hockey",
+      "title": "Live: NJ Devils Post Game",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-msg-plus-live-nhl-hockey-f844278e5add.png",
-      "sport": "hockey",
-      "tournament": "NHL",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-plus-live-nj-devils-post-game-2075d16e43af.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "MSG Plus (Zone 2)",
-      "title": "Live: NHL Hockey",
+      "title": "Live: NJ Devils Post Game",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-msg-plus-zone-2-live-nhl-hockey-3b43f4a275d3.png",
-      "sport": "hockey",
-      "tournament": "NHL",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-plus-zone-2-live-nj-devils-post-ga-74ef4d75e684.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "MSG Plus - Syracuse",
-      "title": "Live: NHL Hockey",
+      "title": "Live: NJ Devils Post Game",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-msg-plus-syracuse-live-nhl-hockey-935cada4dfe5.png",
-      "sport": "hockey",
-      "tournament": "NHL",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-plus-syracuse-live-nj-devils-post--286600298b98.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "MSG Sportsnet Zone 1 HD",
-      "title": "Live: NHL Hockey",
+      "title": "Live: NJ Devils Post Game",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-msg-sportsnet-zone-1-hd-live-nhl-hocke-ec7d62897c85.png",
-      "sport": "hockey",
-      "tournament": "NHL",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-sportsnet-zone-1-hd-live-nj-devils-ae5070d0ec42.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -3965,57 +3899,46 @@
     },
     {
       "channel": "NBC Sports Boston HD",
-      "title": "Live: The Next Pats Podcast",
+      "title": "Live: Early Edition",
       "status": "live",
-      "start_ist": "2027-01-02 04:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-boston-hd-live-the-next-pat-0d5fd4e2b169.png",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-boston-hd-live-early-editio-fd2024112b61.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "NBC Sports Boston Outer Market",
-      "title": "Live: The Next Pats Podcast",
+      "title": "Live: Early Edition",
       "status": "live",
-      "start_ist": "2027-01-02 04:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-boston-outer-market-live-th-803b061f2dc1.png",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-boston-outer-market-live-ea-b374e9ecb055.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "NBC Sports California HD",
-      "title": "Live: NHL Hockey",
+      "title": "Live: Sharks Postgame",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-nbc-sports-california-hd-live-nhl-hock-73304b78fa92.png",
-      "sport": "hockey",
-      "tournament": "NHL",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-california-hd-live-sharks-p-eabc52fa1b36.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "NBC Sports California Outer Market",
-      "title": "Live: NHL Hockey",
+      "title": "Live: Sharks Postgame",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-nbc-sports-california-outer-market-liv-d23ea719118d.png",
-      "sport": "hockey",
-      "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NBC Sports Philadelphia HD",
-      "title": "Live: NHL Hockey",
-      "status": "live",
-      "start_ist": "2027-01-02 02:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-nbc-sports-philadelphia-hd-live-nhl-ho-8a7c96650386.png",
-      "sport": "hockey",
-      "tournament": "NHL",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 05:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-california-outer-market-liv-ed4fed64583a.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -4031,11 +3954,11 @@
     },
     {
       "channel": "New England Sports Network HD",
-      "title": "Live: Bruins Postgame Final",
+      "title": "Live: Boston's Entered the Chat",
       "status": "live",
-      "start_ist": "2027-01-02 04:30 AM IST",
-      "stop_ist": "2027-01-02 05:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-new-england-sports-network-hd-live-bru-fe5a3738e594.png",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 07:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-new-england-sports-network-hd-live-bos-cd16b6c42958.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -4082,6 +4005,50 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-premier-sports-2-hd-live-nhl-hockey-5e2ab24d4dc9.png",
       "sport": "hockey",
       "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Rush Sports 3",
+      "title": "Live: 2027 United Cup Tennis",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 09:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-tennis-rush-sports-3-live-2027-united-cup-ten-a253fe800110.png",
+      "sport": "tennis",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Réseau des Sports (RDS)",
+      "title": "Live: Sports 30",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 05:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-rds-live-sports-30-dcb9ee8a8962.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Réseau des Sports (RDS) HD",
+      "title": "Live: Sports 30",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 05:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-rds-hd-live-sports-3-9dfab445c1cd.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Réseau des Sports Info",
+      "title": "Live: Sports 30",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 05:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-info-live-sports-30-27a19dcfb531.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -4291,6 +4258,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-sportsnet-west-hd-live-nhl-hockey-237cc8062567.png",
       "sport": "hockey",
       "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Tennis Channel HD",
+      "title": "Live: 2026 United Cup Tennis",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 AM IST",
+      "stop_ist": "2027-01-02 12:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-tennis-tennis-channel-hd-live-2026-united-cup-6b20c9d2e43c.png",
+      "sport": "tennis",
+      "tournament": "",
       "m3u_matched": false
     },
     {
