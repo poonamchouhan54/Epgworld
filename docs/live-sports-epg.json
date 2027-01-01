@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 08:50:44 PM IST",
+  "checkedAt_ist": "2027-01-01 08:55:59 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 56,
+  "liveChannelsCount": 57,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 52,
+      "liveCount": 53,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 123"
+      "error": "not well-formed (invalid token): line 9, column 140"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -131,6 +131,17 @@
       "start_ist": "2027-01-01 08:20 PM IST",
       "stop_ist": "2027-01-01 10:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsspxhd-v-sport-extra-hd-live-fotboll--6ec9f1befb95.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[YLE2] Yle TV2",
+      "title": "Live: FIS Mäkihyppy Maailmancup",
+      "status": "live",
+      "start_ist": "2027-01-01 08:55 PM IST",
+      "stop_ist": "2027-01-01 11:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-yle2-yle-tv2-live-fis-m-kihyppy-maailm-ffcb5f5a2cc3.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -653,17 +664,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "VRT 1",
-      "title": "Live: Sporza: Veldrijden",
-      "status": "live",
-      "start_ist": "2027-01-01 06:45 PM IST",
-      "stop_ist": "2027-01-01 08:55 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vrt-1-live-sporza-veldrijden-2b9b9d7d2e6d.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "VSIN Vegas Sports and Information Network",
       "title": "Live: A Numbers Game",
       "status": "live",
@@ -681,6 +681,17 @@
       "start_ist": "2027-01-01 06:00 PM IST",
       "stop_ist": "2027-01-01 09:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vtm-2-live-wk-darts-2027-ebe2507cdc15.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Yle TV2 HD",
+      "title": "Live: FIS Mäkihyppy Maailmancup",
+      "status": "live",
+      "start_ist": "2027-01-01 08:55 PM IST",
+      "stop_ist": "2027-01-01 11:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-yle-tv2-hd-live-fis-m-kihyppy-maailman-4545341931a2.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
