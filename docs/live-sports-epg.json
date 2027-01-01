@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-01 02:40:46 PM IST",
+  "checkedAt_ist": "2027-01-01 02:45:48 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 137"
+      "error": "not well-formed (invalid token): line 9, column 131"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -139,8 +139,8 @@
       "channel": "Odyssey Greek TV",
       "title": "Live: Psixagogiko Programma",
       "status": "live",
-      "start_ist": "2027-01-01 12:30 PM IST",
-      "stop_ist": "2027-01-01 02:45 PM IST",
+      "start_ist": "2027-01-01 02:45 PM IST",
+      "stop_ist": "2027-01-01 04:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-odyssey-greek-tv-live-psixagogiko-prog-bfd00b14e123.png",
       "sport": "default",
       "tournament": "",
