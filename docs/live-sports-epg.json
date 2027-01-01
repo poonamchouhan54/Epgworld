@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-01 01:41:12 PM IST",
+  "checkedAt_ist": "2027-01-01 01:45:46 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 139"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -137,13 +137,13 @@
     },
     {
       "channel": "Fox Cricket",
-      "title": "LIVE: BBL - Renegades v Sixers",
+      "title": "LIVE: BBL - Heat v Hurricanes",
       "status": "live",
-      "start_ist": "2027-01-01 10:30 AM IST",
-      "stop_ist": "2027-01-01 01:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-fox-cricket-live-bbl-renegades-v-sixer-520a6d84355f.png",
-      "sport": "cricket",
-      "tournament": "BBL",
+      "start_ist": "2027-01-01 01:45 PM IST",
+      "stop_ist": "2027-01-01 05:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-fox-cricket-live-bbl-heat-v-hurricanes-079dda02d171.png",
+      "sport": "basketball",
+      "tournament": "NBA",
       "m3u_matched": false
     },
     {
