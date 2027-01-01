@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 08:01:08 PM IST",
+  "checkedAt_ist": "2027-01-01 08:05:35 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 86,
+  "liveChannelsCount": 84,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -22,7 +22,7 @@
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 6,
+      "liveCount": 4,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 115"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -521,17 +521,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Islam Channel.uk",
-      "title": "Live: Gardens of the Righteous",
-      "status": "live",
-      "start_ist": "2027-01-01 07:45 PM IST",
-      "stop_ist": "2027-01-01 08:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-islam-channel-uk-live-gardens-of-the-r-fa1ba8257d47.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "ITV Meridian South East HD",
       "title": "Live: ITV Racing Live",
       "status": "live",
@@ -912,17 +901,6 @@
       "start_ist": "2027-01-01 07:27 PM IST",
       "stop_ist": "2027-01-01 08:50 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-5-uk-live-cyclo-cross-x2o-b-254be97f67b3.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 6.uk",
-      "title": "Live: Cyclo-Cross X2O Badkamers Trofee",
-      "status": "live",
-      "start_ist": "2027-01-01 07:27 PM IST",
-      "stop_ist": "2027-01-01 08:50 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-6-uk-live-cyclo-cross-x2o-b-4d1b98178ee6.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
