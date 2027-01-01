@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 06:10:45 PM IST",
+  "checkedAt_ist": "2027-01-01 06:16:06 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 76,
+  "liveChannelsCount": 79,
   "m3uMatchedCount": 1,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 74,
+      "liveCount": 75,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 2,
+      "liveCount": 4,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 127"
+      "error": "not well-formed (invalid token): line 9, column 134"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -835,6 +835,39 @@
       "start_ist": "2027-01-01 05:30 PM IST",
       "stop_ist": "2027-01-01 06:20 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tf1-hd-live-le-journal-de-13h-e17f07e95f94.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 1 HD",
+      "title": "Live: Cyclocross",
+      "status": "live",
+      "start_ist": "2027-01-01 06:15 PM IST",
+      "stop_ist": "2027-01-01 07:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-cyclocross-c7fdf3faa0b6.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 5.uk",
+      "title": "Live: Cyclo-Cross X2O Badkamers Trofee",
+      "status": "live",
+      "start_ist": "2027-01-01 06:12 PM IST",
+      "stop_ist": "2027-01-01 07:27 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-5-uk-live-cyclo-cross-x2o-b-254be97f67b3.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 6.uk",
+      "title": "Live: Cyclo-Cross X2O Badkamers Trofee",
+      "status": "live",
+      "start_ist": "2027-01-01 06:12 PM IST",
+      "stop_ist": "2027-01-01 07:27 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-6-uk-live-cyclo-cross-x2o-b-4d1b98178ee6.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
