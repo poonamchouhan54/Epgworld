@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 02:25:35 PM IST",
+  "checkedAt_ist": "2027-01-01 02:31:19 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 24,
+  "liveChannelsCount": 21,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 21,
+      "liveCount": 18,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 131"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,42 +64,31 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 2,
+      "liveCount": 1,
       "error": null
     }
   ],
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Fight Sports: Grand Sumo",
+      "title": "Live: WCK",
       "status": "live",
-      "start_ist": "2027-01-01 02:00 PM IST",
-      "stop_ist": "2027-01-01 02:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-sports-379058bf0d7b.png",
+      "start_ist": "2027-01-01 02:30 PM IST",
+      "stop_ist": "2027-01-01 03:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-wck-d56ecc7d39f7.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Fight Sports: Grand Sumo",
+      "title": "Live: WCK",
       "status": "live",
-      "start_ist": "2027-01-01 02:00 PM IST",
-      "stop_ist": "2027-01-01 02:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-spo-7404c685ad92.png",
+      "start_ist": "2027-01-01 02:30 PM IST",
+      "stop_ist": "2027-01-01 03:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-wck-9749fc4477c4.png",
       "sport": "boxing",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "[VSPOVIS] V Sport Vinter",
-      "title": "Live: Ishockey: NHL",
-      "status": "live",
-      "start_ist": "2027-01-01 06:35 AM IST",
-      "stop_ist": "2027-01-01 02:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-vspovis-v-sport-vinter-live-ishockey-n-72aa54cc4808.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -271,21 +260,10 @@
       "channel": "Tennis Channel HD",
       "title": "Live: 2027 United Cup Tennis",
       "status": "live",
-      "start_ist": "2027-01-01 07:30 AM IST",
-      "stop_ist": "2027-01-01 02:30 PM IST",
+      "start_ist": "2027-01-01 02:30 PM IST",
+      "stop_ist": "2027-01-01 04:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-tennis-tennis-channel-hd-live-2027-united-cup-0900c31868d8.png",
       "sport": "tennis",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TF1 HD",
-      "title": "Live: Bonjour !",
-      "status": "live",
-      "start_ist": "2027-01-01 11:25 AM IST",
-      "stop_ist": "2027-01-01 02:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tf1-hd-live-bonjour-3b8a35889218.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -318,17 +296,6 @@
       "start_ist": "2027-01-01 02:15 PM IST",
       "stop_ist": "2027-01-01 04:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-hd-live-fis-tour-de-ski-5c1433b6c80f.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WTAE-DT",
-      "title": "Live: Dick Clark's New Year's Rockin' Eve With Ryan Seacrest 2027",
-      "status": "live",
-      "start_ist": "2027-01-01 01:00 PM IST",
-      "stop_ist": "2027-01-01 02:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wtae-dt-live-dick-clark-s-new-year-s-r-2adaa35f34e2.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
