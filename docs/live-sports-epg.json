@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 04:45:52 AM IST",
+  "checkedAt_ist": "2027-01-02 04:50:53 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 530,
+  "liveChannelsCount": 533,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 528,
+      "liveCount": 531,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 131"
+      "error": "not well-formed (invalid token): line 9, column 136"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -165,6 +165,17 @@
       "stop_ist": "2027-01-02 06:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-4-hd-live-822f9500253a.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Duke (NZ)",
+      "title": "Live: Super Smash Women's Cricket",
+      "status": "live",
+      "start_ist": "2027-01-02 04:50 AM IST",
+      "stop_ist": "2027-01-02 08:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-duke-nz-live-super-smash-women-s-crick-670152b47dd6.png",
+      "sport": "cricket",
       "tournament": "",
       "m3u_matched": false
     },
@@ -319,6 +330,17 @@
       "stop_ist": "2027-01-02 07:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-tv-live-live-racing-west-coast-431b30245d1a.png",
       "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Fox Sports 505",
+      "title": "LIVE: Women's Super Smash 2026-27 - Wellington Blaze v Sparks",
+      "status": "live",
+      "start_ist": "2027-01-02 04:50 AM IST",
+      "stop_ist": "2027-01-02 08:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fox-sports-505-live-women-s-super-smas-5f4de6f50dee.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -4323,6 +4345,17 @@
       "stop_ist": "2027-01-02 07:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-tva-sports-hd-live-hockey-lnh-80e624041595.png",
       "sport": "hockey",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TVNZ DUKE",
+      "title": "Live: Super Smash Women's Cricket",
+      "status": "live",
+      "start_ist": "2027-01-02 04:50 AM IST",
+      "stop_ist": "2027-01-02 08:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-tvnz-duke-live-super-smash-women-s-cri-f40aabce7ba6.png",
+      "sport": "cricket",
       "tournament": "",
       "m3u_matched": false
     },
