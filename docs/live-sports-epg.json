@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-01 10:35:43 PM IST",
+  "checkedAt_ist": "2027-01-01 10:41:06 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 130"
+      "error": "not well-formed (invalid token): line 9, column 136"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -183,8 +183,8 @@
       "channel": "ESPN",
       "title": "Live: College Football",
       "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 10:40 PM IST",
+      "start_ist": "2027-01-01 10:40 PM IST",
+      "stop_ist": "2027-01-02 02:10 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-live-college-football-958c27505159.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
@@ -192,13 +192,13 @@
     },
     {
       "channel": "ESPN Caribbean",
-      "title": "Live: College Football Playoff Kickoff",
+      "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
       "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-01 10:40 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-caribbean-live-college-football-p-f2b2830265b1.png",
-      "sport": "football",
-      "tournament": "COLLEGE FB",
+      "start_ist": "2027-01-01 10:40 PM IST",
+      "stop_ist": "2027-01-02 02:10 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-caribbean-live-cfp-quarterfinal-a-e386f25b4107.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
