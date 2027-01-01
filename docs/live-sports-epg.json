@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-01 12:25:37 PM IST",
+  "checkedAt_ist": "2027-01-01 12:31:25 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 35,
-  "m3uMatchedCount": 6,
+  "liveChannelsCount": 22,
+  "m3uMatchedCount": 1,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 32,
+      "liveCount": 19,
       "error": null
     },
     {
@@ -35,12 +35,12 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 118"
+      "error": "not well-formed (invalid token): line 9, column 140"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
       "status": "ok",
-      "liveCount": 1,
+      "liveCount": 0,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 5,
+      "liveCount": 3,
       "error": null
     }
   ],
@@ -136,6 +136,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "Odyssey Greek TV",
+      "title": "Live: Psixagogiko Programma",
+      "status": "live",
+      "start_ist": "2027-01-01 12:30 PM IST",
+      "stop_ist": "2027-01-01 02:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-odyssey-greek-tv-live-psixagogiko-prog-bfd00b14e123.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Racing UK",
       "title": "Live: Hong Kong Horse Racing",
       "status": "live",
@@ -150,86 +161,53 @@
       "channel": "Racing.com",
       "title": "LIVE: Racing Live - Friday",
       "status": "live",
-      "start_ist": "2027-01-01 07:00 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
+      "start_ist": "2027-01-01 12:30 PM IST",
+      "stop_ist": "2027-01-01 03:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-racing-com-live-racing-live-friday-ea1efd732f39.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "RDS2",
-      "title": "Live: Sports 30",
-      "status": "live",
-      "start_ist": "2027-01-01 12:00 PM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-live-sports-30-da8a4d03eaa9.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "RDS2 HD",
-      "title": "Live: Sports 30",
-      "status": "live",
-      "start_ist": "2027-01-01 12:00 PM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-hd-live-sports-30-949d2a4d1c6c.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Réseau des Sports Info",
-      "title": "Live: Sports 30",
-      "status": "live",
-      "start_ist": "2027-01-01 12:00 PM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-info-live-sports-30-27a19dcfb531.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Sky Racing 1",
-      "title": "LIVE: Sky Racing 1 Race Day",
+      "title": "LIVE: Race Night Friday",
       "status": "live",
-      "start_ist": "2027-01-01 06:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-sky-racing-1-race-da-76c5e99e8aca.png",
+      "start_ist": "2027-01-01 12:30 PM IST",
+      "stop_ist": "2027-01-01 04:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-race-night-friday-76892b0e25f1.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 1.au",
-      "title": "LIVE: Sky Racing 1 Race Day",
+      "title": "LIVE: Race Night Friday",
       "status": "live",
-      "start_ist": "2027-01-01 06:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-sky-racing-1-race-b96073fce34b.png",
+      "start_ist": "2027-01-01 12:30 PM IST",
+      "stop_ist": "2027-01-01 04:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-race-night-friday-4df3cf23814a.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 2",
-      "title": "LIVE: Sky Racing 2 Race Day",
+      "title": "LIVE: Sky Racing 2 Race Night",
       "status": "live",
-      "start_ist": "2027-01-01 06:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-live-sky-racing-2-race-da-1ebe1dd10a15.png",
+      "start_ist": "2027-01-01 12:30 PM IST",
+      "stop_ist": "2027-01-01 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-live-sky-racing-2-race-ni-adb7a69051d1.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 2.au",
-      "title": "LIVE: Sky Racing 2 Race Day",
+      "title": "LIVE: Sky Racing 2 Race Night",
       "status": "live",
-      "start_ist": "2027-01-01 06:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-race-61d2082befb0.png",
+      "start_ist": "2027-01-01 12:30 PM IST",
+      "stop_ist": "2027-01-01 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-race-092ef2981117.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
@@ -255,17 +233,6 @@
       "sport": "cricket",
       "tournament": "BBL",
       "m3u_matched": false
-    },
-    {
-      "channel": "Sky Sports Racing HD",
-      "title": "Live: Australian Racing",
-      "status": "live",
-      "start_ist": "2027-01-01 07:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-sports-racing-hd-live-australian-r-6565650e9bc0.png",
-      "sport": "motorsport",
-      "tournament": "",
-      "m3u_matched": true
     },
     {
       "channel": "Sky Thoroughbred Central",
@@ -323,105 +290,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "TSN 1",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 11:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-1-live-sportscentre-fe807c2f6a36.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 3",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 11:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-live-sportscentre-20681c67bf1f.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 3 HD",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 11:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-hd-live-sportscentre-4ccc3c197f36.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TSN 4",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 11:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-live-sportscentre-f016f4a560ae.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 4 HD",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 11:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-hd-live-sportscentre-6a7e1e1dfec7.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TSN 5",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 11:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-5-live-sportscentre-cef1bfc043e7.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 5 HD",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 11:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-5-hd-live-sportscentre-d5cba5dfa319.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TSN HD",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-01 11:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-hd-live-sportscentre-d2f811248026.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "VSIN Vegas Sports and Information Network",
-      "title": "Live: Cashing Out",
-      "status": "live",
-      "start_ist": "2027-01-01 11:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-96b40fef798e.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Willow Cricket HD",
       "title": "Live: Big Bash League Cricket",
       "status": "live",
@@ -430,17 +298,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-willow-cricket-hd-live-big-bash-league-aba7aaed79f6.png",
       "sport": "cricket",
       "tournament": "BBL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WSJU-DT",
-      "title": "Live: De extremo a extremo",
-      "status": "live",
-      "start_ist": "2027-01-01 11:30 AM IST",
-      "stop_ist": "2027-01-01 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wsju-dt-live-de-extremo-a-extremo-7de64cce819e.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
