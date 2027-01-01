@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 09:40:45 PM IST",
+  "checkedAt_ist": "2027-01-01 09:46:15 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 65,
+  "liveChannelsCount": 68,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 60,
+      "liveCount": 63,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 118"
+      "error": "not well-formed (invalid token): line 9, column 142"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 18,
+      "liveCount": 20,
       "error": null
     }
   ],
@@ -345,6 +345,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "Fox Sports 503",
+      "title": "LIVE: Saudi Pro League - Al Nassr - Al Hilal",
+      "status": "live",
+      "start_ist": "2027-01-01 09:45 PM IST",
+      "stop_ist": "2027-01-02 12:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fox-sports-503-live-saudi-pro-league-a-ef01783ae943.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Fox Sports More",
       "title": "LIVE: World Darts Championship - Day 18 Day Session",
       "status": "live",
@@ -352,6 +363,28 @@
       "stop_ist": "2027-01-01 10:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fox-sports-more-live-world-darts-champ-cb8aa04c0d65.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FS2 Fox Sports 2 HD",
+      "title": "Live: Saudi League Soccer",
+      "status": "live",
+      "start_ist": "2027-01-01 09:45 PM IST",
+      "stop_ist": "2027-01-02 12:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-soccer-fs2-fox-sports-2-hd-live-saudi-league--6c66f5575b54.png",
+      "sport": "soccer",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "FS2 HD",
+      "title": "Live: Saudi League Soccer",
+      "status": "live",
+      "start_ist": "2027-01-01 09:45 PM IST",
+      "stop_ist": "2027-01-02 12:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-soccer-fs2-hd-live-saudi-league-soccer-17450e379d06.png",
+      "sport": "soccer",
       "tournament": "",
       "m3u_matched": false
     },
