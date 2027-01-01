@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 12:31:30 AM IST",
+  "checkedAt_ist": "2027-01-02 12:35:38 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 122,
+  "liveChannelsCount": 123,
   "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 118,
+      "liveCount": 119,
       "error": null
     },
     {
@@ -110,6 +110,17 @@
       "stop_ist": "2027-01-02 01:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-que-b4c41f12aea0.png",
       "sport": "boxing",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[TVPOL] TVP Polonia",
+      "title": "Live: Sport",
+      "status": "live",
+      "start_ist": "2027-01-02 12:35 AM IST",
+      "stop_ist": "2027-01-02 12:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tvpol-tvp-polonia-live-sport-d31b4a74202b.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -851,17 +862,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "ORF 2 Europa",
-      "title": "Live: Sport Aktuell",
-      "status": "live",
-      "start_ist": "2027-01-02 12:30 AM IST",
-      "stop_ist": "2027-01-02 12:35 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-orf-2-europa-live-sport-aktuell-6b2cfd277497.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "S4C",
       "title": "Live: Sgorio",
       "status": "live",
@@ -1264,6 +1264,17 @@
       "start_ist": "2027-01-01 10:30 PM IST",
       "stop_ist": "2027-01-02 02:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-hd-live-cfp-quarterfinal-at-the-go-81e15e3bd410.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TVP Polonia",
+      "title": "Live: Sport",
+      "status": "live",
+      "start_ist": "2027-01-02 12:35 AM IST",
+      "stop_ist": "2027-01-02 12:45 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tvp-polonia-live-sport-5fa315c76b9f.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
