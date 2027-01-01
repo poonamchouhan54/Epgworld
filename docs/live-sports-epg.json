@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 01:20:47 AM IST",
+  "checkedAt_ist": "2027-01-02 01:25:40 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 128,
+  "liveChannelsCount": 127,
   "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 122,
+      "liveCount": 121,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 140"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -126,13 +126,13 @@
     },
     {
       "channel": "[VIASPOH] V Sport Premium HD",
-      "title": "Live: Fotboll: Engelska Championship",
+      "title": "Live: Fotboll: Engelska Premier League",
       "status": "live",
-      "start_ist": "2027-01-01 10:52 PM IST",
-      "stop_ist": "2027-01-02 01:25 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-viaspoh-v-sport-premium-hd-live-fotbol-6213a8a1b4ce.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 01:25 AM IST",
+      "stop_ist": "2027-01-02 03:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-viaspoh-v-sport-premium-hd-live-fotbol-366a32e36e2a.png",
+      "sport": "soccer",
+      "tournament": "EPL",
       "m3u_matched": false
     },
     {
@@ -1148,17 +1148,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "TF1 HD",
-      "title": "Live: My Million",
-      "status": "live",
-      "start_ist": "2027-01-02 01:20 AM IST",
-      "stop_ist": "2027-01-02 01:25 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tf1-hd-live-my-million-b4914e637cb3.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "TNT HD",
       "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
       "status": "live",
@@ -1336,13 +1325,13 @@
     },
     {
       "channel": "UNIVERSO HD",
-      "title": "Live: Fútbol estelar",
+      "title": "Live: Fútbol Premier League",
       "status": "live",
-      "start_ist": "2027-01-02 01:00 AM IST",
-      "stop_ist": "2027-01-02 01:25 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-universo-hd-live-f-tbol-estelar-7ca8857d5bde.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 01:25 AM IST",
+      "stop_ist": "2027-01-02 03:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-universo-hd-live-f-tbol-premier-league-97b22426d41f.png",
+      "sport": "soccer",
+      "tournament": "EPL",
       "m3u_matched": false
     },
     {
