@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 11:55:37 PM IST",
+  "checkedAt_ist": "2027-01-02 12:01:13 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 63,
+  "liveChannelsCount": 71,
   "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 61,
+      "liveCount": 69,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 24,
+      "liveCount": 31,
       "error": null
     }
   ],
@@ -279,28 +279,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Fox Deportes HD",
-      "title": "Live: Fútbol Saudi Pro League",
-      "status": "live",
-      "start_ist": "2027-01-01 10:00 PM IST",
-      "stop_ist": "2027-01-02 12:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fox-deportes-hd-live-f-tbol-saudi-pro--2458e265b133.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Fox Sports 503",
-      "title": "LIVE: Saudi Pro League - Al Nassr - Al Hilal",
-      "status": "live",
-      "start_ist": "2027-01-01 09:45 PM IST",
-      "stop_ist": "2027-01-02 12:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fox-sports-503-live-saudi-pro-league-a-ef01783ae943.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Fox Sports Racing",
       "title": "Live: Horse Racing",
       "status": "live",
@@ -345,34 +323,100 @@
       "m3u_matched": false
     },
     {
-      "channel": "FS2 Fox Sports 2 HD",
-      "title": "Live: Saudi League Soccer",
+      "channel": "GAME 2",
+      "title": "Live: NHL Pregame",
       "status": "live",
-      "start_ist": "2027-01-01 09:45 PM IST",
-      "stop_ist": "2027-01-02 12:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-soccer-fs2-fox-sports-2-hd-live-saudi-league--6c66f5575b54.png",
-      "sport": "soccer",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "FS2 HD",
-      "title": "Live: Saudi League Soccer",
-      "status": "live",
-      "start_ist": "2027-01-01 09:45 PM IST",
-      "stop_ist": "2027-01-02 12:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-soccer-fs2-hd-live-saudi-league-soccer-17450e379d06.png",
-      "sport": "soccer",
-      "tournament": "",
+      "start_ist": "2027-01-02 12:00 AM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-2-live-nhl-pregame-9e0138fca548.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
       "channel": "Game+ Game Plus HD",
       "title": "Live: VSiN Best Bets",
       "status": "live",
-      "start_ist": "2027-01-01 11:30 PM IST",
-      "stop_ist": "2027-01-02 12:00 AM IST",
+      "start_ist": "2027-01-02 12:00 AM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-game-game-plus-hd-live-vsin-best-bets-7b8cb1abfc64.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K17HB-D",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 12:00 AM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k17hb-d-live-vegas-golden-knights-preg-d5f9c36d9775.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K23DT-D",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 12:00 AM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k23dt-d-live-vegas-golden-knights-preg-d297720c2dfb.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K32GW-LD",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 12:00 AM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k32gw-ld-live-vegas-golden-knights-pre-2ea94693adec.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K40MV-D",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 12:00 AM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k40mv-d-live-vegas-golden-knights-preg-e1547bd8266d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K47HP-D",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 12:00 AM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k47hp-d-live-vegas-golden-knights-preg-f2a9c7083d73.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K49MD-D",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 12:00 AM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k49md-d-live-vegas-golden-knights-preg-b57ceccf78e2.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KNSN-DT",
+      "title": "Live: Vegas Golden Knights Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 12:00 AM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-knsn-dt-live-vegas-golden-knights-preg-9ab19be4810f.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -609,6 +653,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "SPORT1",
+      "title": "Live: Darts Highlights",
+      "status": "live",
+      "start_ist": "2027-01-02 12:00 AM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sport1-live-darts-highlights-c47d390a0c22.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "TBS HD",
       "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
       "status": "live",
@@ -748,6 +803,39 @@
       "stop_ist": "2027-01-02 12:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-f0fc5a9b32fc.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "WHDN-CD",
+      "title": "Live: Florida Panther Hockey Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 12:00 AM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-whdn-cd-live-florida-panther-hockey-pr-2b8402f3321a.png",
+      "sport": "hockey",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "WHDT-DT",
+      "title": "Live: Florida Panther Hockey Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 12:00 AM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-whdt-dt-live-florida-panther-hockey-pr-cef23049f608.png",
+      "sport": "hockey",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "WHDT-LD",
+      "title": "Live: Florida Panther Hockey Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 12:00 AM IST",
+      "stop_ist": "2027-01-02 12:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-whdt-ld-live-florida-panther-hockey-pr-4c0d0016e7e9.png",
+      "sport": "hockey",
       "tournament": "",
       "m3u_matched": false
     },
