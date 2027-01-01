@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 12:46:13 AM IST",
+  "checkedAt_ist": "2027-01-02 12:50:50 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 121,
+  "liveChannelsCount": 119,
   "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 117,
+      "liveCount": 115,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 134"
+      "error": "not well-formed (invalid token): line 9, column 119"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -848,28 +848,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-nhl-centre-ice-hd-1-live-nhl-hockey-e598e79f7312.png",
       "sport": "hockey",
       "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "S4C",
-      "title": "Live: Sgorio",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 12:50 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-s4c-live-sgorio-d6f8f87ed40b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "S4C HD",
-      "title": "Live: Sgorio",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 12:50 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-s4c-hd-live-sgorio-9ac02ecd6258.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
