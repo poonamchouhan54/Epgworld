@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 10:40:49 AM IST",
+  "checkedAt_ist": "2027-01-01 10:45:52 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 51,
+  "liveChannelsCount": 44,
   "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 46,
+      "liveCount": 40,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 4,
+      "liveCount": 3,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 109"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -345,39 +345,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Sky Sports 1",
-      "title": "Live: NFL Ravens @ Bengals",
-      "status": "live",
-      "start_ist": "2027-01-01 05:30 AM IST",
-      "stop_ist": "2027-01-01 10:45 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-sky-sports-1-live-nfl-ravens-bengals-76e54890ce8c.png",
-      "sport": "football",
-      "tournament": "NFL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sky Sports Action",
-      "title": "Live: NFL Football",
-      "status": "live",
-      "start_ist": "2027-01-01 05:30 AM IST",
-      "stop_ist": "2027-01-01 10:45 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-sky-sports-action-live-nfl-football-31b463e7e664.png",
-      "sport": "football",
-      "tournament": "NFL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sky Sports Action HD",
-      "title": "Live: NFL Football",
-      "status": "live",
-      "start_ist": "2027-01-01 05:30 AM IST",
-      "stop_ist": "2027-01-01 10:45 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-sky-sports-action-hd-live-nfl-football-27411d71d6e7.png",
-      "sport": "football",
-      "tournament": "NFL",
-      "m3u_matched": false
-    },
-    {
       "channel": "Sky Sports Cricket",
       "title": "Live: Big Bash",
       "status": "live",
@@ -400,39 +367,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Sky Sports Main Event",
-      "title": "Live: NFL Football",
-      "status": "live",
-      "start_ist": "2027-01-01 05:30 AM IST",
-      "stop_ist": "2027-01-01 10:45 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-sky-sports-main-event-live-nfl-footbal-0d02ab71ab3d.png",
-      "sport": "football",
-      "tournament": "NFL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sky Sports Main Event HD",
-      "title": "Live: NFL Football",
-      "status": "live",
-      "start_ist": "2027-01-01 05:30 AM IST",
-      "stop_ist": "2027-01-01 10:45 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-sky-sports-main-event-hd-live-nfl-foot-d8ced9cfce27.png",
-      "sport": "football",
-      "tournament": "NFL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sky Sports Main Event.uk",
-      "title": "Live: NFL Ravens @ Bengals",
-      "status": "live",
-      "start_ist": "2027-01-01 05:30 AM IST",
-      "stop_ist": "2027-01-01 10:45 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-sky-sports-main-event-uk-live-nfl-rave-101f73c5125d.png",
-      "sport": "football",
-      "tournament": "NFL",
-      "m3u_matched": false
-    },
-    {
       "channel": "Sky Sports Racing HD",
       "title": "Live: Australian Racing",
       "status": "live",
@@ -452,17 +386,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-thoroughbred-central-live-sky-thor-0cbe21705d1f.png",
       "sport": "default",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "SkySpMainEvHD",
-      "title": "Live: NFL Ravens @ Bengals",
-      "status": "live",
-      "start_ist": "2027-01-01 05:30 AM IST",
-      "stop_ist": "2027-01-01 10:45 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-skyspmainevhd-live-nfl-ravens-bengals-f563f3880574.png",
-      "sport": "football",
-      "tournament": "NFL",
       "m3u_matched": false
     },
     {
