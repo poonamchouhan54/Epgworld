@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 04:55:57 PM IST",
+  "checkedAt_ist": "2027-01-01 05:01:05 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 28,
+  "liveChannelsCount": 30,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 25,
+      "liveCount": 27,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 123"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -92,6 +92,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "EQUtv",
+      "title": "Live: EQUTV mattina",
+      "status": "live",
+      "start_ist": "2027-01-01 05:00 PM IST",
+      "stop_ist": "2027-01-01 05:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-equtv-live-equtv-mattina-4a0e357b6e51.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "ESPNU HD",
       "title": "Live: Unsportsmanlike with Evan, Canty and Michelle",
       "status": "live",
@@ -137,11 +148,11 @@
     },
     {
       "channel": "Fox Cricket",
-      "title": "LIVE: BBL - Heat v Hurricanes",
+      "title": "LIVE: BBL - Post-Game Heat v Hurricanes",
       "status": "live",
-      "start_ist": "2027-01-01 01:45 PM IST",
-      "stop_ist": "2027-01-01 05:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-fox-cricket-live-bbl-heat-v-hurricanes-079dda02d171.png",
+      "start_ist": "2027-01-01 05:00 PM IST",
+      "stop_ist": "2027-01-01 05:20 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-fox-cricket-live-bbl-post-game-heat-v--d87fbe32ea6d.png",
       "sport": "basketball",
       "tournament": "NBA",
       "m3u_matched": false
@@ -221,6 +232,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-live-ea14a774e0e1.png",
       "sport": "football",
       "tournament": "NFL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Racing UK",
+      "title": "Live: Racing",
+      "status": "live",
+      "start_ist": "2027-01-01 05:00 PM IST",
+      "stop_ist": "2027-01-01 10:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-racing-uk-live-racing-7c541218244c.png",
+      "sport": "motorsport",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -313,11 +335,11 @@
     },
     {
       "channel": "Sky Sports Racing HD",
-      "title": "Live: International Raceday",
+      "title": "Live: Raceday",
       "status": "live",
-      "start_ist": "2027-01-01 04:00 PM IST",
-      "stop_ist": "2027-01-01 05:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-sports-racing-hd-live-internationa-2f6b520264c9.png",
+      "start_ist": "2027-01-01 05:00 PM IST",
+      "stop_ist": "2027-01-01 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-sports-racing-hd-live-raceday-aed7047b4bd9.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": true
