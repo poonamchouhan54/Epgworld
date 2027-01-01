@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 11:10:46 AM IST",
+  "checkedAt_ist": "2027-01-01 11:15:47 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 36,
+  "liveChannelsCount": 33,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 32,
+      "liveCount": 29,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 137"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -268,39 +268,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "RDS2",
-      "title": "Live: Sports 30",
-      "status": "live",
-      "start_ist": "2027-01-01 11:00 AM IST",
-      "stop_ist": "2027-01-01 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-live-sports-30-da8a4d03eaa9.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "RDS2 HD",
-      "title": "Live: Sports 30",
-      "status": "live",
-      "start_ist": "2027-01-01 11:00 AM IST",
-      "stop_ist": "2027-01-01 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-hd-live-sports-30-949d2a4d1c6c.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Réseau des Sports Info",
-      "title": "Live: Sports 30",
-      "status": "live",
-      "start_ist": "2027-01-01 11:00 AM IST",
-      "stop_ist": "2027-01-01 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-info-live-sports-30-27a19dcfb531.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Sky Racing 1",
       "title": "LIVE: Sky Racing 1 Race Day",
       "status": "live",
@@ -382,7 +349,7 @@
       "title": "LIVE: Sky Thoroughbred Central Race Day",
       "status": "live",
       "start_ist": "2027-01-01 08:00 AM IST",
-      "stop_ist": "2027-01-01 01:30 PM IST",
+      "stop_ist": "2027-01-01 01:05 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-thoroughbred-central-live-sky-thor-0cbe21705d1f.png",
       "sport": "default",
       "tournament": "",
