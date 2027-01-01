@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-01 01:25:36 PM IST",
+  "checkedAt_ist": "2027-01-01 01:31:37 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 23,
-  "m3uMatchedCount": 1,
+  "liveChannelsCount": 24,
+  "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 20,
+      "liveCount": 21,
       "error": null
     },
     {
@@ -71,22 +71,22 @@
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Xtreme Martial Arts",
+      "title": "Live: KNOCKOUTS!",
       "status": "live",
-      "start_ist": "2027-01-01 01:00 PM IST",
-      "stop_ist": "2027-01-01 01:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-xtreme-marti-e55f39dce651.png",
+      "start_ist": "2027-01-01 01:30 PM IST",
+      "stop_ist": "2027-01-01 02:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-knockouts-7abfc933e97c.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Xtreme Martial Arts",
+      "title": "Live: KNOCKOUTS!",
       "status": "live",
-      "start_ist": "2027-01-01 01:00 PM IST",
-      "stop_ist": "2027-01-01 01:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-xtreme-ma-cbae635a69ed.png",
+      "start_ist": "2027-01-01 01:30 PM IST",
+      "stop_ist": "2027-01-01 02:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-knockouts-3d757f081f33.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -100,6 +100,28 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-vspovis-v-sport-vinter-live-ishockey-n-72aa54cc4808.png",
       "sport": "hockey",
       "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ESPN",
+      "title": "LIVE: NBL Pregame - Friday 1 January 2027",
+      "status": "live",
+      "start_ist": "2027-01-01 01:30 PM IST",
+      "stop_ist": "2027-01-01 02:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-nbl-pregame-friday-1-january-62ef46b0d386.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
+      "channel": "Fairchild 2 SD",
+      "title": "Live: Horse Racing",
+      "status": "live",
+      "start_ist": "2027-01-01 01:30 PM IST",
+      "stop_ist": "2027-01-01 03:40 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fairchild-2-sd-live-horse-racing-28c2aa85d028.png",
+      "sport": "motorsport",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -122,17 +144,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-fox-cricket-live-bbl-renegades-v-sixer-520a6d84355f.png",
       "sport": "cricket",
       "tournament": "BBL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NFL Network",
-      "title": "Live: Αμερικάνικο Ποδόσφαιρο: Σινσινάτι Μπένγκαλς - Μπάλτιμορ Ρέιβενς",
-      "status": "live",
-      "start_ist": "2027-01-01 11:00 AM IST",
-      "stop_ist": "2027-01-01 01:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-live-ea14a774e0e1.png",
-      "sport": "football",
-      "tournament": "NFL",
       "m3u_matched": false
     },
     {
@@ -268,23 +279,23 @@
       "m3u_matched": false
     },
     {
-      "channel": "TNT Sports 2 HD",
-      "title": "Live: A-League Women",
+      "channel": "TNT Sports 1 HD",
+      "title": "Live: A-League Men",
       "status": "live",
-      "start_ist": "2027-01-01 11:30 AM IST",
-      "stop_ist": "2027-01-01 01:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-hd-live-a-league-women-1f6a91f47788.png",
+      "start_ist": "2027-01-01 01:30 PM IST",
+      "stop_ist": "2027-01-01 03:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-a-league-men-419f9fe6544d.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "TNT Sports 2.uk",
-      "title": "Live: Newcastle W v Wellington W",
+      "channel": "TNT Sports 1.uk",
+      "title": "Live: Western Sydney v Macarthur",
       "status": "live",
-      "start_ist": "2027-01-01 11:30 AM IST",
-      "stop_ist": "2027-01-01 01:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-uk-live-newcastle-w-v-wel-e6bd80665493.png",
+      "start_ist": "2027-01-01 01:30 PM IST",
+      "stop_ist": "2027-01-01 03:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-uk-live-western-sydney-v--5bb1b2c39d0e.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
