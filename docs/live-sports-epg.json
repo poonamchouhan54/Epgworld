@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 05:40:56 AM IST",
+  "checkedAt_ist": "2027-01-01 05:45:50 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 136,
+  "liveChannelsCount": 133,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 133,
+      "liveCount": 130,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 142"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -566,22 +566,22 @@
     },
     {
       "channel": "ESPN",
-      "title": "Live: College Football",
+      "title": "Live: College Football Scoreboard",
       "status": "live",
-      "start_ist": "2027-01-01 02:15 AM IST",
-      "stop_ist": "2027-01-01 05:45 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-live-college-football-958c27505159.png",
+      "start_ist": "2027-01-01 05:45 AM IST",
+      "stop_ist": "2027-01-01 06:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-live-college-football-scoreboard-95e0c06e1bd2.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
       "m3u_matched": true
     },
     {
       "channel": "ESPN Caribbean",
-      "title": "Live: College Football",
+      "title": "Live: College Football Scoreboard",
       "status": "live",
-      "start_ist": "2027-01-01 02:15 AM IST",
-      "stop_ist": "2027-01-01 05:45 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-caribbean-live-college-football-af53a4c5b793.png",
+      "start_ist": "2027-01-01 05:45 AM IST",
+      "stop_ist": "2027-01-01 06:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-caribbean-live-college-football-s-8887c2ae4014.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
       "m3u_matched": false
@@ -599,11 +599,11 @@
     },
     {
       "channel": "ESPN HD",
-      "title": "Live: College Football",
+      "title": "Live: College Football Scoreboard",
       "status": "live",
-      "start_ist": "2027-01-01 02:15 AM IST",
-      "stop_ist": "2027-01-01 05:45 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-hd-live-college-football-f427fe99771f.png",
+      "start_ist": "2027-01-01 05:45 AM IST",
+      "stop_ist": "2027-01-01 06:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-hd-live-college-football-scoreboa-97912eec58d1.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
       "m3u_matched": false
@@ -649,39 +649,6 @@
       "stop_ist": "2027-01-01 06:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-basketball-espnu-hd-live-college-basketball-4eaead381194.png",
       "sport": "basketball",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "FanDuel Sports Network South",
-      "title": "Live: Braves Live! Pregame",
-      "status": "live",
-      "start_ist": "2027-01-01 05:00 AM IST",
-      "stop_ist": "2027-01-01 05:45 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-south-live-brav-3dbbe10cf79c.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "FanDuel Sports Network South- Carolinas",
-      "title": "Live: Braves Live! Pregame",
-      "status": "live",
-      "start_ist": "2027-01-01 05:00 AM IST",
-      "stop_ist": "2027-01-01 05:45 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-south-carolinas-2ae176093bef.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "FanDuel Sports Network South- Tennessee (USA)",
-      "title": "Live: Braves Live! Pregame",
-      "status": "live",
-      "start_ist": "2027-01-01 05:00 AM IST",
-      "stop_ist": "2027-01-01 05:45 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-network-south-tennessee-fdce1dc01e14.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
