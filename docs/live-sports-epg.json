@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 07:31:22 AM IST",
+  "checkedAt_ist": "2027-01-01 07:35:41 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 320,
+  "liveChannelsCount": 321,
   "m3uMatchedCount": 8,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 317,
+      "liveCount": 318,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 109"
+      "error": "not well-formed (invalid token): line 9, column 137"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -111,6 +111,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-svt1hd-svt1-hd-live-ishockey-junior-vm-152aa99c8025.png",
       "sport": "default",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[VIASPOH] V Sport Premium HD",
+      "title": "Live: Ishockey: NHL",
+      "status": "live",
+      "start_ist": "2027-01-01 07:35 AM IST",
+      "stop_ist": "2027-01-01 10:35 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-viaspoh-v-sport-premium-hd-live-ishock-174220bd7983.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
