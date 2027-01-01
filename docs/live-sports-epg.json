@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 05:05:36 PM IST",
+  "checkedAt_ist": "2027-01-01 05:10:46 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 30,
+  "liveChannelsCount": 31,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 27,
+      "liveCount": 28,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 139"
+      "error": "not well-formed (invalid token): line 9, column 134"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -155,6 +155,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-fox-cricket-live-bbl-post-game-heat-v--d87fbe32ea6d.png",
       "sport": "basketball",
       "tournament": "NBA",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Motorvision.TV France",
+      "title": "Live: European Le Mans Series Motor Racing: 4 Hours of Silverstone, Silverstone Circuit, UK",
+      "status": "live",
+      "start_ist": "2027-01-01 05:10 PM IST",
+      "stop_ist": "2027-01-01 06:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-motorvision-tv-france-live-european-le-65dd6a0db827.png",
+      "sport": "motorsport",
+      "tournament": "",
       "m3u_matched": false
     },
     {
