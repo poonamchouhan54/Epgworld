@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 01:55:47 AM IST",
+  "checkedAt_ist": "2027-01-02 02:01:15 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 513,
-  "m3uMatchedCount": 6,
+  "liveChannelsCount": 516,
+  "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 507,
+      "liveCount": 510,
       "error": null
     },
     {
@@ -35,12 +35,12 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 136"
+      "error": "not well-formed (invalid token): line 9, column 140"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
       "status": "ok",
-      "liveCount": 1,
+      "liveCount": 0,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 446,
+      "liveCount": 449,
       "error": null
     }
   ],
@@ -82,22 +82,22 @@
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2027-01-02 01:30 AM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-knockouts-7abfc933e97c.png",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-sports-379058bf0d7b.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2027-01-02 01:30 AM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-knockouts-3d757f081f33.png",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-spo-7404c685ad92.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -111,6 +111,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-tntlc-tnt-live-f-tbol-premier-league-5c2fe99fb68c.png",
       "sport": "soccer",
       "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[TV2NRHD] TV 2 Direkte HD",
+      "title": "Live: Sporten",
+      "status": "live",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tv2nrhd-tv-2-direkte-hd-live-sporten-3a5d02458cd6.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -279,17 +290,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "ESPN MX",
-      "title": "Live: Cuartos de final CFP: Cotton Bowl Classic",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-mx-live-cuartos-de-final-cfp-cott-e7fdd39f0416.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "ESPN2 Caribbean",
       "title": "Live: SportsCenter",
       "status": "live",
@@ -308,6 +308,39 @@
       "stop_ist": "2027-01-02 04:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-racing-live-live-racing-coast--89bd49e7ef4b.png",
       "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Fanduel Sports Sun",
+      "title": "Live: Golic / Golic",
+      "status": "live",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 04:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-live-golic-golic-85839e8ad5f2.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Fanduel Sports Sun Alt 3",
+      "title": "Live: Golic / Golic",
+      "status": "live",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 04:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-alt-3-live-golic-go-a86a877f12c3.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Fanduel Sports Sun HD",
+      "title": "Live: Golic / Golic",
+      "status": "live",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 04:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fanduel-sports-sun-hd-live-golic-golic-20b809525c4b.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -411,11 +444,44 @@
       "m3u_matched": false
     },
     {
+      "channel": "GAME 6",
+      "title": "Live: NHL Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-6-live-nhl-pregame-0d5dce3d8125.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "GAME 7",
+      "title": "Live: NHL Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-7-live-nhl-pregame-b8b8035616cb.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "GAME 8",
+      "title": "Live: NHL Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-game-8-live-nhl-pregame-47980788215d.png",
+      "sport": "hockey",
+      "tournament": "NHL",
+      "m3u_matched": false
+    },
+    {
       "channel": "Game+ Game Plus HD",
       "title": "Live: VSiN Best Bets",
       "status": "live",
-      "start_ist": "2027-01-02 01:30 AM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-game-game-plus-hd-live-vsin-best-bets-7b8cb1abfc64.png",
       "sport": "default",
       "tournament": "",
@@ -3623,6 +3689,50 @@
       "m3u_matched": false
     },
     {
+      "channel": "MSG Plus",
+      "title": "Live: NJ Devils Pre Game",
+      "status": "live",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-plus-live-nj-devils-pre-game-830028b2db82.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG Plus (Zone 2)",
+      "title": "Live: NJ Devils Pre Game",
+      "status": "live",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-plus-zone-2-live-nj-devils-pre-gam-1927ef918fcb.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG Plus - Syracuse",
+      "title": "Live: NJ Devils Pre Game",
+      "status": "live",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-plus-syracuse-live-nj-devils-pre-g-1adea65cc7e9.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MSG Sportsnet Zone 1 HD",
+      "title": "Live: NJ Devils Pre Game",
+      "status": "live",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-msg-sportsnet-zone-1-hd-live-nj-devils-6a210241e6b8.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "MSG Zone 1",
       "title": "Live: NBA G League Basketball",
       "status": "live",
@@ -3656,6 +3766,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "NBC Sports California HD",
+      "title": "Live: Sharks Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-california-hd-live-sharks-p-f6fe6ab432d0.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NBC Sports California Outer Market",
+      "title": "Live: Sharks Pregame",
+      "status": "live",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nbc-sports-california-outer-market-liv-dd3dee5c6a50.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "New England Sports Network HD",
       "title": "Live: NHL Hockey",
       "status": "live",
@@ -3664,17 +3796,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-new-england-sports-network-hd-live-nhl-16c3d3647a05.png",
       "sport": "hockey",
       "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Next Level Sports HD",
-      "title": "Live: Street Cricket",
-      "status": "live",
-      "start_ist": "2027-01-01 10:15 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-next-level-sports-hd-live-street-crick-88d124ae12e0.png",
-      "sport": "cricket",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -4064,46 +4185,24 @@
     },
     {
       "channel": "TBS HD",
-      "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
+      "title": "Live: College Football Playoff Studio",
       "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tbs-hd-live-cfp-quarterfinal-at-the-go-dd04fafd090b.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-tbs-hd-live-college-football-playoff-s-a18072e1e62b.png",
+      "sport": "football",
+      "tournament": "COLLEGE FB",
       "m3u_matched": false
     },
     {
       "channel": "TBS HD (Pacific)",
-      "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
+      "title": "Live: College Football Playoff Studio",
       "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tbs-hd-pacific-live-cfp-quarterfinal-a-ffcb195dd0c9.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT HD",
-      "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-hd-live-cfp-quarterfinal-at-the-go-7f1d8d020001.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT HD (Pacific)",
-      "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-hd-pacific-live-cfp-quarterfinal-a-e558b53889d0.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-tbs-hd-pacific-live-college-football-p-02e6627d357e.png",
+      "sport": "football",
+      "tournament": "COLLEGE FB",
       "m3u_matched": false
     },
     {
@@ -4163,90 +4262,24 @@
     },
     {
       "channel": "truTV HD",
-      "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
+      "title": "Live: College Football Playoff Studio",
       "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-trutv-hd-live-cfp-quarterfinal-at-the--a70b9361992a.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-trutv-hd-live-college-football-playoff-bc21706db250.png",
+      "sport": "football",
+      "tournament": "COLLEGE FB",
       "m3u_matched": false
     },
     {
       "channel": "truTV HD (Pacific)",
-      "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
+      "title": "Live: College Football Playoff Studio",
       "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-trutv-hd-pacific-live-cfp-quarterfinal-bb5df351326b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TSN 1",
-      "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-1-live-cfp-quarterfinal-at-the-goo-72480ff3a910.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 3",
-      "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-live-cfp-quarterfinal-at-the-goo-374414b8f107.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 3 HD",
-      "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-hd-live-cfp-quarterfinal-at-the--4cfec932514c.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TSN 4",
-      "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-live-cfp-quarterfinal-at-the-goo-34d5117af40e.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 4 HD",
-      "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-hd-live-cfp-quarterfinal-at-the--354db5f8d1df.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TSN HD",
-      "title": "Live: CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
-      "status": "live",
-      "start_ist": "2027-01-01 10:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-hd-live-cfp-quarterfinal-at-the-go-81e15e3bd410.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 02:00 AM IST",
+      "stop_ist": "2027-01-02 02:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-trutv-hd-pacific-live-college-football-791bc3e20b9c.png",
+      "sport": "football",
+      "tournament": "COLLEGE FB",
       "m3u_matched": false
     },
     {
