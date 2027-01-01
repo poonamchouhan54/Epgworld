@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-01 06:40:46 PM IST",
+  "checkedAt_ist": "2027-01-01 06:46:10 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 86,
+  "liveChannelsCount": 89,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 81,
+      "liveCount": 84,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 118"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -565,6 +565,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "ITV1 +1",
+      "title": "Live: ITV Racing Live",
+      "status": "live",
+      "start_ist": "2027-01-01 06:45 PM IST",
+      "stop_ist": "2027-01-01 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv1-1-live-itv-racing-live-6880388687c7.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Magenta Sport 1",
       "title": "Live: Ποδόσφαιρο: Μίλγουολ - Γουλβς",
       "status": "live",
@@ -961,6 +972,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "Virgin Media One +1",
+      "title": "Live: Horse Racing",
+      "status": "live",
+      "start_ist": "2027-01-01 06:45 PM IST",
+      "stop_ist": "2027-01-01 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-virgin-media-one-1-live-horse-racing-3ac5785baad3.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Virgin Media One HD",
       "title": "Live: Horse Racing",
       "status": "live",
@@ -978,6 +1000,17 @@
       "start_ist": "2027-01-01 03:30 PM IST",
       "stop_ist": "2027-01-01 07:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-virgin-radio-live-gemma-cairney-8dce8c55e83f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "VRT 1",
+      "title": "Live: Sporza: Veldrijden",
+      "status": "live",
+      "start_ist": "2027-01-01 06:45 PM IST",
+      "stop_ist": "2027-01-01 08:55 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vrt-1-live-sporza-veldrijden-2b9b9d7d2e6d.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
