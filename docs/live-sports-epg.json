@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-01 05:10:46 PM IST",
+  "checkedAt_ist": "2027-01-01 05:15:49 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 31,
-  "m3uMatchedCount": 3,
+  "liveChannelsCount": 23,
+  "m3uMatchedCount": 1,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 28,
+      "liveCount": 21,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 3,
+      "liveCount": 2,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 134"
+      "error": "not well-formed (invalid token): line 9, column 139"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -109,28 +109,6 @@
       "start_ist": "2027-01-01 04:30 PM IST",
       "stop_ist": "2027-01-01 07:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espnu-hd-live-unsportsmanlike-with-eva-eaeb08ad0d25.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Eurosport 1",
-      "title": "Live: FIS Skilanglauf Weltcup",
-      "status": "live",
-      "start_ist": "2027-01-01 04:10 PM IST",
-      "stop_ist": "2027-01-01 05:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-live-fis-skilanglauf-weltc-ca169ec348dd.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "Eurosport 1 E",
-      "title": "Live: FIS World Cup Cross-Country Skiing: Les Rousses: Mixed's Classic Sprint Qualification",
-      "status": "live",
-      "start_ist": "2027-01-01 04:10 PM IST",
-      "stop_ist": "2027-01-01 05:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-e-live-fis-world-cup-cross-49195063fb5d.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -301,50 +279,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Sky Sports Cricket",
-      "title": "Live: Big Bash",
-      "status": "live",
-      "start_ist": "2027-01-01 02:00 PM IST",
-      "stop_ist": "2027-01-01 05:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-sky-sports-cricket-live-big-bash-877c1a8f8209.png",
-      "sport": "cricket",
-      "tournament": "BBL",
-      "m3u_matched": true
-    },
-    {
-      "channel": "Sky Sports Cricket HD",
-      "title": "Live: Big Bash",
-      "status": "live",
-      "start_ist": "2027-01-01 02:00 PM IST",
-      "stop_ist": "2027-01-01 05:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-sky-sports-cricket-hd-live-big-bash-09353914a1b2.png",
-      "sport": "cricket",
-      "tournament": "BBL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sky Sports Plus",
-      "title": "Live: Big Bash",
-      "status": "live",
-      "start_ist": "2027-01-01 01:40 PM IST",
-      "stop_ist": "2027-01-01 05:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-sky-sports-plus-live-big-bash-2162d57d65c1.png",
-      "sport": "cricket",
-      "tournament": "BBL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sky Sports Plus HD",
-      "title": "Live: Big Bash",
-      "status": "live",
-      "start_ist": "2027-01-01 01:40 PM IST",
-      "stop_ist": "2027-01-01 05:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-sky-sports-plus-hd-live-big-bash-f289cd50157d.png",
-      "sport": "cricket",
-      "tournament": "BBL",
-      "m3u_matched": false
-    },
-    {
       "channel": "Sky Sports Racing HD",
       "title": "Live: Raceday",
       "status": "live",
@@ -363,28 +297,6 @@
       "stop_ist": "2027-01-01 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-tennis-tennis-channel-hd-live-2027-united-cup-0900c31868d8.png",
       "sport": "tennis",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 3 HD",
-      "title": "Live: Cross Country Skiing World Cup",
-      "status": "live",
-      "start_ist": "2027-01-01 04:15 PM IST",
-      "stop_ist": "2027-01-01 05:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-hd-live-cross-country-ski-1219cec2955a.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 3.uk",
-      "title": "Live: Cross Country Skiing WC",
-      "status": "live",
-      "start_ist": "2027-01-01 04:15 PM IST",
-      "stop_ist": "2027-01-01 05:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-uk-live-cross-country-ski-2ebeb64cd866.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
