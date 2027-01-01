@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-01 07:54:31 AM IST",
+  "checkedAt_ist": "2027-01-01 08:01:28 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 127"
+      "error": "not well-formed (invalid token): line 9, column 123"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -82,22 +82,22 @@
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2027-01-01 07:30 AM IST",
-      "stop_ist": "2027-01-01 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-knockouts-7abfc933e97c.png",
+      "start_ist": "2027-01-01 08:00 AM IST",
+      "stop_ist": "2027-01-01 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-sports-379058bf0d7b.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2027-01-01 07:30 AM IST",
-      "stop_ist": "2027-01-01 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-knockouts-3d757f081f33.png",
+      "start_ist": "2027-01-01 08:00 AM IST",
+      "stop_ist": "2027-01-01 08:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-spo-7404c685ad92.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -2326,11 +2326,11 @@
     },
     {
       "channel": "Sky Thoroughbred Central",
-      "title": "LIVE: Thoroughbred Preview Live",
+      "title": "LIVE: Sky Thoroughbred Central Race Day",
       "status": "live",
-      "start_ist": "2027-01-01 06:30 AM IST",
-      "stop_ist": "2027-01-01 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-thoroughbred-central-live-thorough-3a88f11fa47f.png",
+      "start_ist": "2027-01-01 08:00 AM IST",
+      "stop_ist": "2027-01-01 01:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-thoroughbred-central-live-sky-thor-0cbe21705d1f.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -2557,13 +2557,13 @@
     },
     {
       "channel": "TSN 1",
-      "title": "Live: SportsCentre",
+      "title": "Live: NFL Football",
       "status": "live",
-      "start_ist": "2027-01-01 07:00 AM IST",
-      "stop_ist": "2027-01-01 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-1-live-sportscentre-fe807c2f6a36.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-01 08:00 AM IST",
+      "stop_ist": "2027-01-01 10:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-tsn-1-live-nfl-football-6505348d3138.png",
+      "sport": "football",
+      "tournament": "NFL",
       "m3u_matched": true
     },
     {
@@ -2612,24 +2612,24 @@
     },
     {
       "channel": "TSN 4",
-      "title": "Live: SportsCentre",
+      "title": "Live: NFL Football",
       "status": "live",
-      "start_ist": "2027-01-01 07:00 AM IST",
-      "stop_ist": "2027-01-01 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-live-sportscentre-f016f4a560ae.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-01 08:00 AM IST",
+      "stop_ist": "2027-01-01 10:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-tsn-4-live-nfl-football-967a83c6e83d.png",
+      "sport": "football",
+      "tournament": "NFL",
       "m3u_matched": true
     },
     {
       "channel": "TSN 4 HD",
-      "title": "Live: SportsCentre",
+      "title": "Live: NFL Football",
       "status": "live",
-      "start_ist": "2027-01-01 07:00 AM IST",
-      "stop_ist": "2027-01-01 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-hd-live-sportscentre-6a7e1e1dfec7.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-01 08:00 AM IST",
+      "stop_ist": "2027-01-01 10:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-tsn-4-hd-live-nfl-football-2ca21298595c.png",
+      "sport": "football",
+      "tournament": "NFL",
       "m3u_matched": false
     },
     {
@@ -2656,13 +2656,13 @@
     },
     {
       "channel": "TSN HD",
-      "title": "Live: SportsCentre",
+      "title": "Live: NFL Football",
       "status": "live",
-      "start_ist": "2027-01-01 07:00 AM IST",
-      "stop_ist": "2027-01-01 08:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-hd-live-sportscentre-d2f811248026.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-01 08:00 AM IST",
+      "stop_ist": "2027-01-01 10:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-tsn-hd-live-nfl-football-3501d7bb3891.png",
+      "sport": "football",
+      "tournament": "NFL",
       "m3u_matched": false
     },
     {
