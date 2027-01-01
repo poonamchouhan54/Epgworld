@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-01 06:31:41 AM IST",
+  "checkedAt_ist": "2027-01-01 06:40:50 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 324,
-  "m3uMatchedCount": 4,
+  "liveChannelsCount": 327,
+  "m3uMatchedCount": 5,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 321,
+      "liveCount": 324,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 127"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -100,6 +100,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-mega-figh-ee98429ddd0f.png",
       "sport": "boxing",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[VSPOVIS] V Sport Vinter",
+      "title": "Live: Ishockey: NHL",
+      "status": "live",
+      "start_ist": "2027-01-01 06:35 AM IST",
+      "stop_ist": "2027-01-01 02:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-vspovis-v-sport-vinter-live-ishockey-n-72aa54cc4808.png",
+      "sport": "hockey",
+      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -596,6 +607,17 @@
       "sport": "basketball",
       "tournament": "",
       "m3u_matched": false
+    },
+    {
+      "channel": "DAZN 1",
+      "title": "Live: NFL",
+      "status": "live",
+      "start_ist": "2027-01-01 06:40 AM IST",
+      "stop_ist": "2027-01-01 10:15 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-dazn-1-live-nfl-3c2b8a264b18.png",
+      "sport": "football",
+      "tournament": "NFL",
+      "m3u_matched": true
     },
     {
       "channel": "ESPN Caribbean",
@@ -2232,6 +2254,17 @@
       "start_ist": "2027-01-01 06:30 AM IST",
       "stop_ist": "2027-01-01 06:45 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-rds2-hd-live-blitz-avant-match-nfl-73802c30c2b7.png",
+      "sport": "football",
+      "tournament": "NFL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "RTL",
+      "title": "Live: NFL",
+      "status": "live",
+      "start_ist": "2027-01-01 06:40 AM IST",
+      "stop_ist": "2027-01-01 09:50 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-rtl-live-nfl-24373b7c5bf0.png",
       "sport": "football",
       "tournament": "NFL",
       "m3u_matched": false
