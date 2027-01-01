@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-01 04:05:34 PM IST",
+  "checkedAt_ist": "2027-01-01 04:10:50 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 19,
-  "m3uMatchedCount": 2,
+  "liveChannelsCount": 21,
+  "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 17,
+      "liveCount": 19,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 131"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -88,6 +88,28 @@
       "stop_ist": "2027-01-01 04:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-spo-1c8b73362d63.png",
       "sport": "boxing",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Eurosport 1",
+      "title": "Live: FIS Skilanglauf Weltcup",
+      "status": "live",
+      "start_ist": "2027-01-01 04:10 PM IST",
+      "stop_ist": "2027-01-01 05:15 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-live-fis-skilanglauf-weltc-ca169ec348dd.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
+      "channel": "Eurosport 1 E",
+      "title": "Live: FIS World Cup Cross-Country Skiing: Les Rousses: Mixed's Classic Sprint Qualification",
+      "status": "live",
+      "start_ist": "2027-01-01 04:10 PM IST",
+      "stop_ist": "2027-01-01 05:15 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-e-live-fis-world-cup-cross-49195063fb5d.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
