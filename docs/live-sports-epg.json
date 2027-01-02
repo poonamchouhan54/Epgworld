@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 04:50:49 PM IST",
+  "checkedAt_ist": "2027-01-02 04:55:41 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 30,
+  "liveChannelsCount": 31,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 27,
+      "liveCount": 28,
       "error": null
     },
     {
@@ -131,6 +131,17 @@
       "start_ist": "2027-01-02 04:50 PM IST",
       "stop_ist": "2027-01-02 07:20 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-tv4fosv-tv4-fotboll-live-fotboll-itali-97cb166ae1aa.png",
+      "sport": "soccer",
+      "tournament": "SERIE A",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ESPN2 Caribbean",
+      "title": "Live: Italian Serie A Soccer",
+      "status": "live",
+      "start_ist": "2027-01-02 04:55 PM IST",
+      "stop_ist": "2027-01-02 07:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-espn2-caribbean-live-italian-serie-a-s-a26d25cb2843.png",
       "sport": "soccer",
       "tournament": "SERIE A",
       "m3u_matched": false
@@ -379,13 +390,13 @@
     },
     {
       "channel": "UNIVERSO HD",
-      "title": "Live: Fútbol estelar",
+      "title": "Live: Fútbol Serie A",
       "status": "live",
-      "start_ist": "2027-01-02 04:30 PM IST",
-      "stop_ist": "2027-01-02 04:55 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-universo-hd-live-f-tbol-estelar-7ca8857d5bde.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 04:55 PM IST",
+      "stop_ist": "2027-01-02 07:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-universo-hd-live-f-tbol-serie-a-e165ca0a6da0.png",
+      "sport": "soccer",
+      "tournament": "SERIE A",
       "m3u_matched": false
     },
     {
