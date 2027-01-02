@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 04:11:09 PM IST",
+  "checkedAt_ist": "2027-01-02 04:16:07 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 24,
+  "liveChannelsCount": 21,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 19,
+      "liveCount": 18,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 5,
+      "liveCount": 3,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 136"
+      "error": "not well-formed (invalid token): line 9, column 109"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -268,28 +268,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "TNT Sports 1 HD",
-      "title": "Live: A-League Men",
-      "status": "live",
-      "start_ist": "2027-01-02 02:15 PM IST",
-      "stop_ist": "2027-01-02 04:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-a-league-men-419f9fe6544d.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 1.uk",
-      "title": "Live: Sydney FC v Brisbane Roar",
-      "status": "live",
-      "start_ist": "2027-01-02 02:15 PM IST",
-      "stop_ist": "2027-01-02 04:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-uk-live-sydney-fc-v-brisb-6da80042b465.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "TNT Sports 4 HD",
       "title": "Live: Biathlon World Cup",
       "status": "live",
@@ -307,17 +285,6 @@
       "start_ist": "2027-01-02 03:45 PM IST",
       "stop_ist": "2027-01-02 05:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-4-uk-live-biathlon-world-cu-e918cb7d4286.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 7.uk",
-      "title": "Live: A-League: Sydney FC v Brisbane Roar",
-      "status": "live",
-      "start_ist": "2027-01-02 02:10 PM IST",
-      "stop_ist": "2027-01-02 04:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-7-uk-live-a-league-sydney-f-cdd269817a79.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
