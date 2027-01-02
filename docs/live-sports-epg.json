@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 09:55:38 AM IST",
+  "checkedAt_ist": "2027-01-02 10:01:13 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 98,
+  "liveChannelsCount": 95,
   "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 95,
+      "liveCount": 92,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 140"
+      "error": "not well-formed (invalid token): line 9, column 118"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 60,
+      "liveCount": 57,
       "error": null
     }
   ],
@@ -192,11 +192,11 @@
     },
     {
       "channel": "ESPN Deportes HD",
-      "title": "Live: Cuartos de final CFP: Rose Bowl",
+      "title": "Live: SportsCenter",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-deportes-hd-live-cuartos-de-final-ba4889590b45.png",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-deportes-hd-live-sportscenter-577301860a80.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -214,11 +214,11 @@
     },
     {
       "channel": "ESPN MX",
-      "title": "Live: Cuartos de final CFP: Rose Bowl",
+      "title": "Live: SportsCenter",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-mx-live-cuartos-de-final-cfp-rose-f2710785a161.png",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-mx-live-sportscenter-9ea4c395a762.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -466,17 +466,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "K25JO-D",
-      "title": "Live: Mavericks Post Game",
-      "status": "live",
-      "start_ist": "2027-01-02 09:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k25jo-d-live-mavericks-post-game-4f772345dd89.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "K29II-D",
       "title": "Live: NBA Basketball",
       "status": "live",
@@ -675,28 +664,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "KFAA-DT",
-      "title": "Live: Dallas Mavericks Postgame Show",
-      "status": "live",
-      "start_ist": "2027-01-02 09:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kfaa-dt-live-dallas-mavericks-postgame-b340ec2893a7.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KJBO-LD",
-      "title": "Live: Mavericks Post Game",
-      "status": "live",
-      "start_ist": "2027-01-02 09:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kjbo-ld-live-mavericks-post-game-54960ae23dca.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "KJZZ-DT",
       "title": "Live: NBA Basketball",
       "status": "live",
@@ -796,17 +763,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Peru Magico",
-      "title": "Live: Al ángulo",
-      "status": "live",
-      "start_ist": "2027-01-02 08:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-peru-magico-live-al-ngulo-0d8a627b7c5c.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Racing.com",
       "title": "LIVE: Racing Live - Saturday",
       "status": "live",
@@ -821,8 +777,8 @@
       "channel": "RDS2",
       "title": "Live: Sports 30",
       "status": "live",
-      "start_ist": "2027-01-02 09:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 10:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-live-sports-30-da8a4d03eaa9.png",
       "sport": "default",
       "tournament": "",
@@ -832,21 +788,10 @@
       "channel": "RDS2 HD",
       "title": "Live: Sports 30",
       "status": "live",
-      "start_ist": "2027-01-02 09:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 10:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-hd-live-sports-30-949d2a4d1c6c.png",
       "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Rush Sports 3",
-      "title": "Live: 2027 United Cup Tennis",
-      "status": "live",
-      "start_ist": "2027-01-02 09:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-tennis-rush-sports-3-live-2027-united-cup-ten-a253fe800110.png",
-      "sport": "tennis",
       "tournament": "",
       "m3u_matched": false
     },
@@ -854,8 +799,8 @@
       "channel": "Réseau des Sports Info",
       "title": "Live: Sports 30",
       "status": "live",
-      "start_ist": "2027-01-02 09:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 10:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-info-live-sports-30-27a19dcfb531.png",
       "sport": "default",
       "tournament": "",
@@ -939,17 +884,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Space City Home Network HD",
-      "title": "Live: Rockets Postgame",
-      "status": "live",
-      "start_ist": "2027-01-02 09:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-space-city-home-network-hd-live-rocket-fc7914cf5287.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Tennis Channel HD",
       "title": "Live: 2026 United Cup Tennis",
       "status": "live",
@@ -984,88 +918,88 @@
     },
     {
       "channel": "TSN 1",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: SportsCentre",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-1-live-cfp-quarterfinal-at-the-ros-1ed0296ed1cb.png",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 11:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-1-live-sportscentre-fe807c2f6a36.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
     },
     {
       "channel": "TSN 3",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: SportsCentre",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-live-cfp-quarterfinal-at-the-ros-709b3722933f.png",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 11:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-live-sportscentre-20681c67bf1f.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
     },
     {
       "channel": "TSN 3 HD",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: SportsCentre",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-hd-live-cfp-quarterfinal-at-the--2006cda16efc.png",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 11:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-hd-live-sportscentre-4ccc3c197f36.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "TSN 4",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: SportsCentre",
       "status": "live",
-      "start_ist": "2027-01-02 09:00 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-live-cfp-quarterfinal-at-the-ros-5cae44de0a2b.png",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 11:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-live-sportscentre-f016f4a560ae.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
     },
     {
       "channel": "TSN 4 HD",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: SportsCentre",
       "status": "live",
-      "start_ist": "2027-01-02 09:00 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-hd-live-cfp-quarterfinal-at-the--5ff7883efe7c.png",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 11:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-hd-live-sportscentre-6a7e1e1dfec7.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "TSN 5",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: SportsCentre",
       "status": "live",
-      "start_ist": "2027-01-02 09:00 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-5-live-cfp-quarterfinal-at-the-ros-035dc4418ab2.png",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 11:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-5-live-sportscentre-cef1bfc043e7.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
     },
     {
       "channel": "TSN 5 HD",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: SportsCentre",
       "status": "live",
-      "start_ist": "2027-01-02 09:00 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-5-hd-live-cfp-quarterfinal-at-the--94ca4743ac27.png",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 11:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-5-hd-live-sportscentre-d5cba5dfa319.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "TSN HD",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: SportsCentre",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-hd-live-cfp-quarterfinal-at-the-ro-52f0cb9b7d1b.png",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 11:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-hd-live-sportscentre-d2f811248026.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1115,6 +1049,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "WCIX-DT",
+      "title": "Live: GN Sports",
+      "status": "live",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wcix-dt-live-gn-sports-b4ec3075ac79.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "WEAC-CD",
       "title": "Live: AHSAA Scoreboard Show",
       "status": "live",
@@ -1126,12 +1071,23 @@
       "m3u_matched": false
     },
     {
-      "channel": "WHOI-DT",
-      "title": "Live: SportsWrap With Jason Page",
+      "channel": "WGN (Chicago)",
+      "title": "Live: GN Sports",
       "status": "live",
-      "start_ist": "2027-01-02 09:00 AM IST",
-      "stop_ist": "2027-01-02 10:00 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-whoi-dt-live-sportswrap-with-jason-pag-2205846b14dd.png",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wgn-chicago-live-gn-sports-a0d614699c27.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "WGN-DT",
+      "title": "Live: GN Sports",
+      "status": "live",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wgn-dt-live-gn-sports-2acff73c8e78.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1143,6 +1099,17 @@
       "start_ist": "2027-01-02 09:30 AM IST",
       "stop_ist": "2027-01-02 11:30 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wotm-ld-live-ahsaa-scoreboard-show-17345424cf98.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "WYZZ-DT",
+      "title": "Live: GN Sports",
+      "status": "live",
+      "start_ist": "2027-01-02 10:00 AM IST",
+      "stop_ist": "2027-01-02 10:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wyzz-dt-live-gn-sports-f2d70dd7e441.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
