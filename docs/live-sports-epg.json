@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 07:41:07 PM IST",
+  "checkedAt_ist": "2027-01-02 07:50:51 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 191,
+  "liveChannelsCount": 189,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 185,
+      "liveCount": 184,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 6,
+      "liveCount": 5,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 109"
+      "error": "not well-formed (invalid token): line 9, column 118"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -115,11 +115,11 @@
     },
     {
       "channel": "[EURSP2H] Eurosport 2 HD",
-      "title": "Live: Cyclo-cross Superprestige",
+      "title": "Live: Cykelcross Superprestige",
       "status": "live",
-      "start_ist": "2027-01-02 06:10 PM IST",
-      "stop_ist": "2027-01-02 07:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eursp2h-eurosport-2-hd-live-cyclo-cros-c29f4625e00d.png",
+      "start_ist": "2027-01-02 07:45 PM IST",
+      "stop_ist": "2027-01-02 08:40 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eursp2h-eurosport-2-hd-live-cykelcross-d9c3ca6c00e9.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1600,22 +1600,22 @@
     },
     {
       "channel": "TNT Sports 2 HD",
-      "title": "Live: Cross Country Skiing World Cup",
+      "title": "Live: Ski Jumping World Cup",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 07:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-hd-live-cross-country-ski-9dedaeb682cd.png",
+      "start_ist": "2027-01-02 07:45 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-hd-live-ski-jumping-world-f6289e14dff6.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "TNT Sports 2.uk",
-      "title": "Live: Cross Country Skiing WC",
+      "title": "Live: Ski Jumping World Cup",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 07:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-uk-live-cross-country-ski-1bc1c4e577a1.png",
+      "start_ist": "2027-01-02 07:45 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-uk-live-ski-jumping-world-f97144e481ed.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1649,28 +1649,6 @@
       "start_ist": "2027-01-02 06:30 PM IST",
       "stop_ist": "2027-01-02 08:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-4-uk-live-biathlon-world-cu-e918cb7d4286.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 6 HD",
-      "title": "Live: Cross Country Skiing World Cup",
-      "status": "live",
-      "start_ist": "2027-01-02 06:35 PM IST",
-      "stop_ist": "2027-01-02 07:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-6-hd-live-cross-country-ski-72ce1dc608ce.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 6.uk",
-      "title": "Live: Cross-Country Skiing: Les Rousses | Men's 20km Mass Start Classic",
-      "status": "live",
-      "start_ist": "2027-01-02 06:35 PM IST",
-      "stop_ist": "2027-01-02 07:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-6-uk-live-cross-country-ski-ee98e2a0bdc3.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
