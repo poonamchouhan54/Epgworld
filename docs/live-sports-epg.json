@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 02:05:36 PM IST",
+  "checkedAt_ist": "2027-01-02 02:10:48 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 19,
+  "liveChannelsCount": 20,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -22,7 +22,7 @@
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 3,
+      "liveCount": 4,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 137"
+      "error": "not well-formed (invalid token): line 9, column 118"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -252,6 +252,17 @@
       "start_ist": "2027-01-02 12:30 PM IST",
       "stop_ist": "2027-01-02 02:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-uk-live-wsw-women-v-adela-2e7a7ff41c13.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 7.uk",
+      "title": "Live: A-League: Sydney FC v Brisbane Roar",
+      "status": "live",
+      "start_ist": "2027-01-02 02:10 PM IST",
+      "stop_ist": "2027-01-02 04:15 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-7-uk-live-a-league-sydney-f-cdd269817a79.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
