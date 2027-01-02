@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 05:55:37 PM IST",
+  "checkedAt_ist": "2027-01-02 06:01:08 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 154,
+  "liveChannelsCount": 163,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 150,
+      "liveCount": 159,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 137"
+      "error": "not well-formed (invalid token): line 9, column 119"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 114,
+      "liveCount": 115,
       "error": null
     }
   ],
@@ -125,6 +125,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "[SPOARHD] DSports Argentina HD",
+      "title": "Live: Fútbol: Previa",
+      "status": "live",
+      "start_ist": "2027-01-02 06:00 PM IST",
+      "stop_ist": "2027-01-02 06:25 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-spoarhd-dsports-argentina-hd-live-f-tb-f33e74914d09.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "[TV4FOSV] TV4 Fotboll",
       "title": "Live: Fotboll: Italienska Serie A",
       "status": "live",
@@ -137,11 +148,11 @@
     },
     {
       "channel": "[USA] USA Network",
-      "title": "Live: Premier League Mornings",
+      "title": "Live: Premier League Soccer",
       "status": "live",
-      "start_ist": "2027-01-02 05:30 PM IST",
-      "stop_ist": "2027-01-02 06:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-usa-network-live-premier-league-mo-bb29de251482.png",
+      "start_ist": "2027-01-02 06:00 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-usa-network-live-premier-league-so-d2dbd86dc1ae.png",
       "sport": "soccer",
       "tournament": "EPL",
       "m3u_matched": false
@@ -169,12 +180,45 @@
       "m3u_matched": false
     },
     {
+      "channel": "CBS Sports Network HD",
+      "title": "Live: Scottish Premier League Soccer",
+      "status": "live",
+      "start_ist": "2027-01-02 06:00 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-cbs-sports-network-hd-live-scottish-pr-35ae5e719589.png",
+      "sport": "soccer",
+      "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
       "channel": "COSMOTE Sport 1 HD",
       "title": "Live: Ποδόσφαιρο: Κάλιαρι - Τζένοα",
       "status": "live",
       "start_ist": "2027-01-02 05:00 PM IST",
       "stop_ist": "2027-01-02 07:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-1-hd-live-5e800cfa1f54.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "COSMOTE Sport 3 HD",
+      "title": "Live: Ποδόσφαιρο: Νταντί - Νταντί Γιουνάιτεντ",
+      "status": "live",
+      "start_ist": "2027-01-02 06:00 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-3-hd-live-6140dd7332f5.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "COSMOTE Sport 4 HD",
+      "title": "Live: Μπάσκετ: Φενέρμπαχτσε - Γαλατασαράι",
+      "status": "live",
+      "start_ist": "2027-01-02 06:00 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-4-hd-live-1fd65159c30d.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1060,6 +1104,39 @@
       "m3u_matched": false
     },
     {
+      "channel": "Magenta Sport 3",
+      "title": "Live: Ποδόσφαιρο: Νταντί - Νταντί Γιουνάιτεντ",
+      "status": "live",
+      "start_ist": "2027-01-02 06:00 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-3-live-2f2d0a3536da.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Magenta Sport 4",
+      "title": "Live: Μπάσκετ: Φενέρμπαχτσε - Γαλατασαράι",
+      "status": "live",
+      "start_ist": "2027-01-02 06:00 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-4-live-743a19bf2bbf.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MUTV",
+      "title": "Live: Radio Commentary",
+      "status": "live",
+      "start_ist": "2027-01-02 06:00 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-mutv-live-radio-commentary-c64e16d7b83e.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Next Level Sports HD",
       "title": "Live: Street Cricket",
       "status": "live",
@@ -1083,11 +1160,11 @@
     },
     {
       "channel": "Novasports Premier League HD",
-      "title": "Live: Premier League Kick-off",
+      "title": "Live: Ποδόσφαιρο: Μπράιτον - Μάντσεστερ Γιουνάιτεντ",
       "status": "live",
-      "start_ist": "2027-01-02 05:00 PM IST",
-      "stop_ist": "2027-01-02 06:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-novasports-premier-league-hd-live-prem-1c9558eb245f.png",
+      "start_ist": "2027-01-02 06:00 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-novasports-premier-league-hd-live-cdc3b6d3325e.png",
       "sport": "soccer",
       "tournament": "EPL",
       "m3u_matched": false
@@ -1313,6 +1390,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "TNT Sports 3 HD",
+      "title": "Live: Cyclocross",
+      "status": "live",
+      "start_ist": "2027-01-02 06:00 PM IST",
+      "stop_ist": "2027-01-02 07:15 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-hd-live-cyclocross-ea50964c27fe.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "TNT Sports 5 HD",
       "title": "Live: Ski Jumping World Cup",
       "status": "live",
@@ -1358,24 +1446,35 @@
     },
     {
       "channel": "USA Network HD",
-      "title": "Live: Premier League Mornings",
+      "title": "Live: Premier League Soccer",
       "status": "live",
-      "start_ist": "2027-01-02 05:30 PM IST",
-      "stop_ist": "2027-01-02 06:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-network-hd-live-premier-league-mor-cfb2a51dff48.png",
+      "start_ist": "2027-01-02 06:00 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-network-hd-live-premier-league-soc-71900b8b5bd5.png",
       "sport": "soccer",
       "tournament": "EPL",
       "m3u_matched": false
     },
     {
       "channel": "USA Network HD (Pacific)",
-      "title": "Live: Premier League Mornings",
+      "title": "Live: Premier League Soccer",
       "status": "live",
-      "start_ist": "2027-01-02 05:30 PM IST",
-      "stop_ist": "2027-01-02 06:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-network-hd-pacific-live-premier-le-b7d7ac9d4b7e.png",
+      "start_ist": "2027-01-02 06:00 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-network-hd-pacific-live-premier-le-6af715046a0f.png",
       "sport": "soccer",
       "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "VRT 1",
+      "title": "Live: Sporza: Beker van België Basketbal",
+      "status": "live",
+      "start_ist": "2027-01-02 06:00 PM IST",
+      "stop_ist": "2027-01-02 08:10 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vrt-1-live-sporza-beker-van-belgi-bask-b97b7e1fec1d.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
