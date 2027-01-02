@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 01:10:45 PM IST",
+  "checkedAt_ist": "2027-01-02 01:15:49 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 20,
+  "liveChannelsCount": 19,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -22,7 +22,7 @@
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 5,
+      "liveCount": 4,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 118"
+      "error": "not well-formed (invalid token): line 9, column 139"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -122,6 +122,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-tv-live-live-racing-internatio-05a10bf431f1.png",
       "sport": "motorsport",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Fox Cricket",
+      "title": "LIVE: BBL - B4 the Bash",
+      "status": "live",
+      "start_ist": "2027-01-02 01:15 PM IST",
+      "stop_ist": "2027-01-02 01:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-fox-cricket-live-bbl-b4-the-bash-0bad3ac592ee.png",
+      "sport": "cricket",
+      "tournament": "BBL",
       "m3u_matched": false
     },
     {
@@ -230,28 +241,6 @@
       "start_ist": "2027-01-02 11:25 AM IST",
       "stop_ist": "2027-01-02 01:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-uk-live-canberra-w-v-melb-e7bc32240c2a.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 2 HD",
-      "title": "Live: A-League Women",
-      "status": "live",
-      "start_ist": "2027-01-02 11:15 AM IST",
-      "stop_ist": "2027-01-02 01:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-hd-live-a-league-women-1f6a91f47788.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 2.uk",
-      "title": "Live: Sydney FC W v Brisbane W",
-      "status": "live",
-      "start_ist": "2027-01-02 11:15 AM IST",
-      "stop_ist": "2027-01-02 01:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-uk-live-sydney-fc-w-v-bri-8ba156659db4.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
