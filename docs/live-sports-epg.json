@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 08:31:21 PM IST",
+  "checkedAt_ist": "2027-01-02 08:35:41 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 196,
-  "m3uMatchedCount": 7,
+  "liveChannelsCount": 195,
+  "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 189,
+      "liveCount": 188,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 137"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -354,17 +354,6 @@
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
-    },
-    {
-      "channel": "DAZN 1",
-      "title": "Live: LaLiga",
-      "status": "live",
-      "start_ist": "2027-01-02 06:15 PM IST",
-      "stop_ist": "2027-01-02 08:35 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-laliga-dazn-1-live-laliga-5ab11cd05e88.png",
-      "sport": "soccer",
-      "tournament": "LALIGA",
-      "m3u_matched": true
     },
     {
       "channel": "EQUtv",
