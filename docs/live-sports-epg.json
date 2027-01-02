@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 04:25:38 PM IST",
+  "checkedAt_ist": "2027-01-02 04:31:22 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 21,
-  "m3uMatchedCount": 2,
+  "liveChannelsCount": 28,
+  "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 18,
+      "liveCount": 25,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 134"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,29 +64,29 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 2,
+      "liveCount": 5,
       "error": null
     }
   ],
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: World Class Championship Boxing",
+      "title": "Live: Mega Fights",
       "status": "live",
-      "start_ist": "2027-01-02 03:30 PM IST",
-      "stop_ist": "2027-01-02 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-world-class--ef83c62f37af.png",
+      "start_ist": "2027-01-02 04:30 PM IST",
+      "stop_ist": "2027-01-02 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-mega-fights-4036dcacebac.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: FS MMA",
+      "title": "Live: World Class Championship Boxing",
       "status": "live",
-      "start_ist": "2027-01-02 03:30 PM IST",
-      "stop_ist": "2027-01-02 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fs-mma-9080dcad602d.png",
+      "start_ist": "2027-01-02 04:30 PM IST",
+      "stop_ist": "2027-01-02 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-world-cla-f085bb59ad66.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -109,17 +109,6 @@
       "start_ist": "2027-01-02 04:00 PM IST",
       "stop_ist": "2027-01-02 05:20 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-svt1hd-svt1-hd-live-ibu-skidskytte-v-r-a82a40994ee4.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "[VSPOVIS] V Sport Vinter",
-      "title": "Live: FIS Alpint: Världscupen",
-      "status": "live",
-      "start_ist": "2027-01-02 02:20 PM IST",
-      "stop_ist": "2027-01-02 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vspovis-v-sport-vinter-live-fis-alpint-b954e2f01223.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -169,6 +158,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "Fox Business HD",
+      "title": "Live: Weather Command Weekend",
+      "status": "live",
+      "start_ist": "2027-01-02 04:30 PM IST",
+      "stop_ist": "2027-01-02 07:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fox-business-hd-live-weather-command-w-b5db33994d2f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Fox Cricket",
       "title": "LIVE: BBL - Thunder v Scorchers",
       "status": "live",
@@ -177,6 +177,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-fox-cricket-live-bbl-thunder-v-scorche-caa02f2c675a.png",
       "sport": "cricket",
       "tournament": "BBL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Fox Sports 506",
+      "title": "LIVE: Championship League of Snooker - Day 3 Day Session",
+      "status": "live",
+      "start_ist": "2027-01-02 04:30 PM IST",
+      "stop_ist": "2027-01-02 09:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fox-sports-506-live-championship-leagu-63bf26309ad8.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -191,23 +202,45 @@
       "m3u_matched": false
     },
     {
-      "channel": "Sky Racing 1",
-      "title": "LIVE: Sky Racing 1 Race Night",
+      "channel": "Next Level Sports HD",
+      "title": "Live: Street Cricket",
       "status": "live",
-      "start_ist": "2027-01-02 12:30 PM IST",
-      "stop_ist": "2027-01-02 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-sky-racing-1-race-ni-41f5242804f6.png",
+      "start_ist": "2027-01-02 04:30 PM IST",
+      "stop_ist": "2027-01-02 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-next-level-sports-hd-live-street-crick-88d124ae12e0.png",
+      "sport": "cricket",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NFL Network",
+      "title": "Live: Αμερικάνικο Ποδόσφαιρο: Μπάλτιμορ Ρέιβενς - Σινσινάτι Μπένγκαλς",
+      "status": "live",
+      "start_ist": "2027-01-02 04:30 PM IST",
+      "stop_ist": "2027-01-02 07:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-live-25e95ab210df.png",
+      "sport": "football",
+      "tournament": "NFL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Racing 1",
+      "title": "LIVE: Sky Racing 1 Late Night",
+      "status": "live",
+      "start_ist": "2027-01-02 04:30 PM IST",
+      "stop_ist": "2027-01-02 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-sky-racing-1-late-ni-a6496a2c86b6.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 1.au",
-      "title": "LIVE: Sky Racing 1 Race Night",
+      "title": "LIVE: Sky Racing 1 Late Night",
       "status": "live",
-      "start_ist": "2027-01-02 12:30 PM IST",
-      "stop_ist": "2027-01-02 04:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-sky-racing-1-race-532cd8c800da.png",
+      "start_ist": "2027-01-02 04:30 PM IST",
+      "stop_ist": "2027-01-02 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-sky-racing-1-late-9d925e2b0bc5.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
@@ -257,14 +290,36 @@
       "m3u_matched": false
     },
     {
+      "channel": "Sky Sports Racing HD",
+      "title": "Live: Raceday",
+      "status": "live",
+      "start_ist": "2027-01-02 04:30 PM IST",
+      "stop_ist": "2027-01-03 02:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-sports-racing-hd-live-raceday-aed7047b4bd9.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
       "channel": "Tennis Channel HD",
       "title": "Live: 2027 United Cup Tennis",
       "status": "live",
-      "start_ist": "2027-01-02 12:00 PM IST",
-      "stop_ist": "2027-01-02 04:30 PM IST",
+      "start_ist": "2027-01-02 04:30 PM IST",
+      "stop_ist": "2027-01-02 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-tennis-tennis-channel-hd-live-2027-united-cup-0900c31868d8.png",
       "sport": "tennis",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 1 HD",
+      "title": "Live: Premier League",
+      "status": "live",
+      "start_ist": "2027-01-02 04:30 PM IST",
+      "stop_ist": "2027-01-02 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-tnt-sports-1-hd-live-premier-league-22c44d5016c8.png",
+      "sport": "soccer",
+      "tournament": "EPL",
       "m3u_matched": false
     },
     {
@@ -285,6 +340,28 @@
       "start_ist": "2027-01-02 03:45 PM IST",
       "stop_ist": "2027-01-02 05:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-4-uk-live-biathlon-world-cu-e918cb7d4286.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "UK: Eurovision Sport",
+      "title": "LIVE: Pokljuka Women 4x6KM Relay",
+      "status": "live",
+      "start_ist": "2027-01-02 04:30 PM IST",
+      "stop_ist": "2027-01-02 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-uk-eurovision-sport-live-pokljuka-wome-5a6c3c2ecda0.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "UNIVERSO HD",
+      "title": "Live: Fútbol estelar",
+      "status": "live",
+      "start_ist": "2027-01-02 04:30 PM IST",
+      "stop_ist": "2027-01-02 04:55 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-universo-hd-live-f-tbol-estelar-7ca8857d5bde.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
