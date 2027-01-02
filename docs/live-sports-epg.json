@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-02 06:50:48 PM IST",
+  "checkedAt_ist": "2027-01-02 06:55:38 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 131"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -93,13 +93,13 @@
     },
     {
       "channel": "[ESP2LS] ESPN 2",
-      "title": "Live: Fútbol Serie A",
+      "title": "Live: SportsCenter+",
       "status": "live",
-      "start_ist": "2027-01-02 04:50 PM IST",
-      "stop_ist": "2027-01-02 06:55 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-esp2ls-espn-2-live-f-tbol-serie-a-5f186612b7a2.png",
-      "sport": "soccer",
-      "tournament": "SERIE A",
+      "start_ist": "2027-01-02 06:55 PM IST",
+      "stop_ist": "2027-01-02 07:20 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-esp2ls-espn-2-live-sportscenter-a1ac59cc1bf0.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
