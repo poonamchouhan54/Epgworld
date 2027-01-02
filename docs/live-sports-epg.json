@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 07:25:52 PM IST",
+  "checkedAt_ist": "2027-01-02 07:31:21 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 179,
+  "liveChannelsCount": 191,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 173,
+      "liveCount": 185,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 136"
+      "error": "not well-formed (invalid token): line 9, column 139"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 117,
+      "liveCount": 121,
       "error": null
     }
   ],
@@ -126,22 +126,22 @@
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Fight Quest",
+      "title": "Live: KNOCKOUTS!",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-quest-8b45343eb14b.png",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-knockouts-7abfc933e97c.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Fight Quest",
+      "title": "Live: KNOCKOUTS!",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-que-b4c41f12aea0.png",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-knockouts-3d757f081f33.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -224,6 +224,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "[TV4SPL1] TV4 Sport Live 1",
+      "title": "Live: Ishockey: SHL",
+      "status": "live",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tv4spl1-tv4-sport-live-1-live-ishockey-0f5798003066.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[TV4SPL2] TV4 Sport Live 2",
+      "title": "Live: Ishockey: SHL",
+      "status": "live",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 10:15 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tv4spl2-tv4-sport-live-2-live-ishockey-85a0757c1cb7.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "[TV6HD] TV6 HD",
       "title": "Live: V75 Direkt",
       "status": "live",
@@ -246,6 +268,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "CBS Sports Golazo Network",
+      "title": "Live: Italian Serie A Soccer",
+      "status": "live",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-cbs-sports-golazo-network-live-italian-370d8fd91216.png",
+      "sport": "soccer",
+      "tournament": "SERIE A",
+      "m3u_matched": false
+    },
+    {
       "channel": "CBS Sports Network HD",
       "title": "Live: Scottish Premier League Soccer",
       "status": "live",
@@ -254,6 +287,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-cbs-sports-network-hd-live-scottish-pr-35ae5e719589.png",
       "sport": "soccer",
       "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "COSMOTE Sport 1 HD",
+      "title": "Live: Ποδόσφαιρο: Φιορεντίνα - Λάτσιο",
+      "status": "live",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-1-hd-live-e578df6fc563.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -274,6 +318,17 @@
       "start_ist": "2027-01-02 06:00 PM IST",
       "stop_ist": "2027-01-02 08:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-4-hd-live-1fd65159c30d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "COSMOTE Sport 5 HD",
+      "title": "Live: Ποδόσφαιρο: Τορίνο - Βενέτσια",
+      "status": "live",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-5-hd-live-341bdbb6b2dd.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -326,8 +381,8 @@
       "channel": "ESPN HD",
       "title": "Live: SportsCenter",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 07:30 PM IST",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-sportscenter-9050107cb102.png",
       "sport": "default",
       "tournament": "",
@@ -392,21 +447,10 @@
       "channel": "FanDuel TV",
       "title": "Live: Live Racing! International",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 07:30 PM IST",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 09:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-tv-live-live-racing-internatio-05a10bf431f1.png",
       "sport": "motorsport",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Fox Business HD",
-      "title": "Live: Weather Command Weekend",
-      "status": "live",
-      "start_ist": "2027-01-02 04:30 PM IST",
-      "stop_ist": "2027-01-02 07:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fox-business-hd-live-weather-command-w-b5db33994d2f.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -1225,6 +1269,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "Magenta Sport 1",
+      "title": "Live: Ποδόσφαιρο: Φιορεντίνα - Λάτσιο",
+      "status": "live",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-1-live-7430a50f006c.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Magenta Sport 3",
       "title": "Live: Ποδόσφαιρο: Νταντί - Νταντί Γιουνάιτεντ",
       "status": "live",
@@ -1258,6 +1313,39 @@
       "m3u_matched": false
     },
     {
+      "channel": "Magenta Sport 5",
+      "title": "Live: Ποδόσφαιρο: Τορίνο - Βενέτσια",
+      "status": "live",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-5-live-c9763560a416.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Magenta Sport Start HD",
+      "title": "Live: Ποδόσφαιρο: Φιορεντίνα - Λάτσιο",
+      "status": "live",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-start-hd-live-6466ba5ec861.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "MASN - Mid Atlantic Sports Network",
+      "title": "Live: The VSiN Weekend Morning Line",
+      "status": "live",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-masn-mid-atlantic-sports-network-live--74e8708110dc.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "MUTV",
       "title": "Live: Radio Commentary",
       "status": "live",
@@ -1266,6 +1354,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-mutv-live-radio-commentary-c64e16d7b83e.png",
       "sport": "default",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NESN+ New England Sports Network Plus",
+      "title": "Live: VSiN College Football Tailgate Show",
+      "status": "live",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-nesn-new-england-sports-network-plus-l-92aa037e9a0a.png",
+      "sport": "football",
+      "tournament": "COLLEGE FB",
       "m3u_matched": false
     },
     {
@@ -1445,6 +1544,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "SportsNet Pittsburgh Plus",
+      "title": "Live: VSiN Football Tailgate Show",
+      "status": "live",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-pittsburgh-plus-live-vsin-fo-3683fdac98e5.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Telemundo Satellite Feed",
       "title": "Live: Fútbol Premier League",
       "status": "live",
@@ -1506,6 +1616,17 @@
       "start_ist": "2027-01-02 06:30 PM IST",
       "stop_ist": "2027-01-02 07:45 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-uk-live-cross-country-ski-1bc1c4e577a1.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 3 HD",
+      "title": "Live: Cyclocross",
+      "status": "live",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 09:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-hd-live-cyclocross-ea50964c27fe.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1627,6 +1748,17 @@
       "start_ist": "2027-01-02 06:00 PM IST",
       "stop_ist": "2027-01-02 08:10 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vrt-1-live-sporza-beker-van-belgi-bask-b97b7e1fec1d.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "VSIN Vegas Sports and Information Network",
+      "title": "Live: The VSiN Weekend Morning Line",
+      "status": "live",
+      "start_ist": "2027-01-02 07:30 PM IST",
+      "stop_ist": "2027-01-02 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-cd6b66b1b60e.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
