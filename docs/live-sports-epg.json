@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 05:45:54 AM IST",
+  "checkedAt_ist": "2027-01-02 05:51:07 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 528,
+  "liveChannelsCount": 530,
   "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 525,
+      "liveCount": 527,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 134"
+      "error": "not well-formed (invalid token): line 9, column 142"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -4256,6 +4256,28 @@
       "start_ist": "2027-01-02 04:50 AM IST",
       "stop_ist": "2027-01-02 08:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-tvnz-duke-live-super-smash-women-s-cri-f40aabce7ba6.png",
+      "sport": "cricket",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TVNZ DUKE +1",
+      "title": "Live: Super Smash Women's Cricket",
+      "status": "live",
+      "start_ist": "2027-01-02 05:50 AM IST",
+      "stop_ist": "2027-01-02 09:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-tvnz-duke-1-live-super-smash-women-s-c-82e76ec20f64.png",
+      "sport": "cricket",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TVNZ DUKE+1 (NZ)",
+      "title": "Live: Super Smash Women's Cricket",
+      "status": "live",
+      "start_ist": "2027-01-02 05:50 AM IST",
+      "stop_ist": "2027-01-02 09:00 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-tvnz-duke-1-nz-live-super-smash-women--9b91da2ed545.png",
       "sport": "cricket",
       "tournament": "",
       "m3u_matched": false
