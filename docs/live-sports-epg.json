@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 05:15:48 PM IST",
+  "checkedAt_ist": "2027-01-02 05:20:45 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 41,
+  "liveChannelsCount": 38,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 37,
+      "liveCount": 34,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 118"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 6,
+      "liveCount": 5,
       "error": null
     }
   ],
@@ -103,28 +103,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "[NRK1HD] NRK1 HD",
-      "title": "Live: IBU Skiskyting Verdenscup",
-      "status": "live",
-      "start_ist": "2027-01-02 03:45 PM IST",
-      "stop_ist": "2027-01-02 05:20 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nrk1hd-nrk1-hd-live-ibu-skiskyting-ver-1b52f125ba7c.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "[SVT1HD] SVT1 HD",
-      "title": "Live: IBU Skidskytte: Världscupen",
-      "status": "live",
-      "start_ist": "2027-01-02 04:00 PM IST",
-      "stop_ist": "2027-01-02 05:20 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-svt1hd-svt1-hd-live-ibu-skidskytte-v-r-a82a40994ee4.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "[TV4FOSV] TV4 Fotboll",
       "title": "Live: Fotboll: Italienska Serie A",
       "status": "live",
@@ -133,6 +111,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-tv4fosv-tv4-fotboll-live-fotboll-itali-97cb166ae1aa.png",
       "sport": "soccer",
       "tournament": "SERIE A",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[VSPOVIS] V Sport Vinter",
+      "title": "Live: FIS Alpint: Världscupen",
+      "status": "live",
+      "start_ist": "2027-01-02 05:20 PM IST",
+      "stop_ist": "2027-01-02 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vspovis-v-sport-vinter-live-fis-alpint-b954e2f01223.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -232,17 +221,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fox-business-hd-live-weather-command-w-b5db33994d2f.png",
       "sport": "default",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Fox Cricket",
-      "title": "LIVE: BBL - Big Bash League 2026-27",
-      "status": "live",
-      "start_ist": "2027-01-02 05:00 PM IST",
-      "stop_ist": "2027-01-02 05:20 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-fox-cricket-live-bbl-big-bash-league-2-e3fe19a511f0.png",
-      "sport": "cricket",
-      "tournament": "BBL",
       "m3u_matched": false
     },
     {
@@ -507,17 +485,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-universo-hd-live-f-tbol-serie-a-e165ca0a6da0.png",
       "sport": "soccer",
       "tournament": "SERIE A",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Willow Cricket HD",
-      "title": "Live: Cricket Review",
-      "status": "live",
-      "start_ist": "2027-01-02 04:50 PM IST",
-      "stop_ist": "2027-01-02 05:20 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-willow-cricket-hd-live-cricket-review-68716506bf4a.png",
-      "sport": "cricket",
-      "tournament": "",
       "m3u_matched": false
     }
   ]
