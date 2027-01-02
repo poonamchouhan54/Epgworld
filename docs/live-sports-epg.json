@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 02:25:35 PM IST",
+  "checkedAt_ist": "2027-01-02 02:31:18 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 28,
+  "liveChannelsCount": 26,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 21,
+      "liveCount": 20,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 7,
+      "liveCount": 6,
       "error": null
     },
     {
@@ -71,22 +71,22 @@
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Fight Sports: Grand Sumo",
+      "title": "Live: Breaking Weapons Freestyle",
       "status": "live",
-      "start_ist": "2027-01-02 02:00 PM IST",
-      "stop_ist": "2027-01-02 02:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-sports-379058bf0d7b.png",
+      "start_ist": "2027-01-02 02:30 PM IST",
+      "stop_ist": "2027-01-02 03:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-breaking-wea-9c5870e9edac.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Fight Sports: Grand Sumo",
+      "title": "Live: Breaking Weapons Freestyle",
       "status": "live",
-      "start_ist": "2027-01-02 02:00 PM IST",
-      "stop_ist": "2027-01-02 02:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-spo-7404c685ad92.png",
+      "start_ist": "2027-01-02 02:30 PM IST",
+      "stop_ist": "2027-01-02 03:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-breaking--bc114605d9fc.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -307,28 +307,6 @@
       "start_ist": "2027-01-02 02:15 PM IST",
       "stop_ist": "2027-01-02 04:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-uk-live-alpine-skiing-wor-5b25b0b9fbe8.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 3 HD",
-      "title": "Live: A-League Women",
-      "status": "live",
-      "start_ist": "2027-01-02 12:30 PM IST",
-      "stop_ist": "2027-01-02 02:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-hd-live-a-league-women-575fd1557a02.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 3.uk",
-      "title": "Live: WSW Women v Adelaide U Women",
-      "status": "live",
-      "start_ist": "2027-01-02 12:30 PM IST",
-      "stop_ist": "2027-01-02 02:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-uk-live-wsw-women-v-adela-2e7a7ff41c13.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
