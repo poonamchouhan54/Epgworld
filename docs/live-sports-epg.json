@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 09:15:50 AM IST",
+  "checkedAt_ist": "2027-01-02 09:20:50 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 121,
+  "liveChannelsCount": 122,
   "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 119,
+      "liveCount": 120,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 137"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 70,
+      "liveCount": 71,
       "error": null
     }
   ],
@@ -749,6 +749,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nba-k51gg-d-live-nba-basketball-eceb58f9d9de.png",
       "sport": "basketball",
       "tournament": "NBA",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KABB-DT",
+      "title": "Live: Maximum Sports",
+      "status": "live",
+      "start_ist": "2027-01-02 09:20 AM IST",
+      "stop_ist": "2027-01-02 09:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kabb-dt-live-maximum-sports-13f2ce84b59c.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
