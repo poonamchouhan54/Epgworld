@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 11:55:39 AM IST",
+  "checkedAt_ist": "2027-01-02 12:01:04 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 59,
-  "m3uMatchedCount": 5,
+  "liveChannelsCount": 34,
+  "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 55,
+      "liveCount": 30,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 130"
+      "error": "not well-formed (invalid token): line 9, column 118"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 21,
+      "liveCount": 3,
       "error": null
     }
   ],
@@ -125,6 +125,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "ESPN",
+      "title": "LIVE: NBL - Cairns Taipans vs. Hawks",
+      "status": "live",
+      "start_ist": "2027-01-02 12:00 PM IST",
+      "stop_ist": "2027-01-02 02:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-nbl-cairns-taipans-vs-hawks-b7959b02b28c.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": true
+    },
+    {
       "channel": "Fanduel Racing",
       "title": "Live: Live Racing! Night Cap",
       "status": "live",
@@ -158,116 +169,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "K09TH-D",
-      "title": "Live: Colorado Sports Night",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k09th-d-live-colorado-sports-night-91f59f4b80ac.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K22CU-D",
-      "title": "Live: Colorado Sports Night",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k22cu-d-live-colorado-sports-night-f4847e36172f.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K24KR-D",
-      "title": "Live: Colorado Sports Night",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k24kr-d-live-colorado-sports-night-1fdb4298c41e.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K27LK-D",
-      "title": "Live: Colorado Sports Night",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k27lk-d-live-colorado-sports-night-55c3b7577ef1.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K28MK-D",
-      "title": "Live: Colorado Sports Night",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k28mk-d-live-colorado-sports-night-c47f001d76b8.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K46LY-D",
-      "title": "Live: Colorado Sports Night",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k46ly-d-live-colorado-sports-night-d5d3bb5b7e63.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K48LW-D",
-      "title": "Live: Colorado Sports Night",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k48lw-d-live-colorado-sports-night-fa36348051eb.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "K49MB-D",
-      "title": "Live: Colorado Sports Night",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k49mb-d-live-colorado-sports-night-4090fdb33836.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KHMT-DT",
-      "title": "Live: Colorado Sports Night",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-khmt-dt-live-colorado-sports-night-5c839bd29d01.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KWGN-DT",
-      "title": "Live: Colorado Sports Night",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kwgn-dt-live-colorado-sports-night-b85aff005ac2.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Racing.com",
       "title": "LIVE: Racing Live - Saturday",
       "status": "live",
@@ -282,8 +183,8 @@
       "channel": "RDS2",
       "title": "Live: Sports 30",
       "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
+      "start_ist": "2027-01-02 12:00 PM IST",
+      "stop_ist": "2027-01-02 12:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-live-sports-30-da8a4d03eaa9.png",
       "sport": "default",
       "tournament": "",
@@ -293,8 +194,8 @@
       "channel": "RDS2 HD",
       "title": "Live: Sports 30",
       "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
+      "start_ist": "2027-01-02 12:00 PM IST",
+      "stop_ist": "2027-01-02 12:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-hd-live-sports-30-949d2a4d1c6c.png",
       "sport": "default",
       "tournament": "",
@@ -304,8 +205,8 @@
       "channel": "Réseau des Sports Info",
       "title": "Live: Sports 30",
       "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
+      "start_ist": "2027-01-02 12:00 PM IST",
+      "stop_ist": "2027-01-02 12:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-info-live-sports-30-27a19dcfb531.png",
       "sport": "default",
       "tournament": "",
@@ -378,100 +279,12 @@
       "m3u_matched": false
     },
     {
-      "channel": "Sportsnet (Pacific)",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-pacific-live-sportsnet-centr-6ad9e2af3d21.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet (Pacific) HD",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-pacific-hd-live-sportsnet-ce-f7763da0cfcc.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet 4K",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-4k-live-sportsnet-central-f5874033b84b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet East",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-east-live-sportsnet-central-dc0c9ae1f036.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet East HD",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-east-hd-live-sportsnet-centr-da06dda1e6a8.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet MST",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-mst-live-sportsnet-central-2e7128f7ff11.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet Ontario HD",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-ontario-hd-live-sportsnet-ce-c62ae916761d.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sportsnet West HD",
-      "title": "Live: Sportsnet Central",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-west-hd-live-sportsnet-centr-270e03a17b59.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Tennis Channel HD",
-      "title": "Live: 2026 United Cup Tennis",
+      "title": "Live: 2027 United Cup Tennis",
       "status": "live",
-      "start_ist": "2027-01-02 05:00 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-tennis-tennis-channel-hd-live-2026-united-cup-6b20c9d2e43c.png",
+      "start_ist": "2027-01-02 12:00 PM IST",
+      "stop_ist": "2027-01-02 04:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-tennis-tennis-channel-hd-live-2027-united-cup-0900c31868d8.png",
       "sport": "tennis",
       "tournament": "",
       "m3u_matched": false
@@ -626,94 +439,6 @@
       "start_ist": "2027-01-02 11:30 AM IST",
       "stop_ist": "2027-01-02 12:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wsju-dt-live-de-extremo-a-extremo-7de64cce819e.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "XHAQ-TDT",
-      "title": "Live: Los Protagonistas",
-      "status": "live",
-      "start_ist": "2027-01-02 11:00 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhaq-tdt-live-los-protagonistas-f9a58b6d5976.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "XHCJE-TDT",
-      "title": "Live: Los Protagonistas",
-      "status": "live",
-      "start_ist": "2027-01-02 11:00 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhcje-tdt-live-los-protagonistas-d221e31bf18e.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "XHFA-TDT",
-      "title": "Live: Los Protagonistas",
-      "status": "live",
-      "start_ist": "2027-01-02 11:00 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhfa-tdt-live-los-protagonistas-13ba2e7d7349.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "XHHE-TDT",
-      "title": "Live: Los Protagonistas",
-      "status": "live",
-      "start_ist": "2027-01-02 11:00 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhhe-tdt-live-los-protagonistas-a5a2a0b4e81d.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "XHLNA-TDT",
-      "title": "Live: Los Protagonistas",
-      "status": "live",
-      "start_ist": "2027-01-02 11:00 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhlna-tdt-live-los-protagonistas-ae5be04fa689.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "XHMTA-TDT",
-      "title": "Live: Los Protagonistas",
-      "status": "live",
-      "start_ist": "2027-01-02 11:00 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhmta-tdt-live-los-protagonistas-4b22804035c0.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "XHPNG-TDT",
-      "title": "Live: Los Protagonistas",
-      "status": "live",
-      "start_ist": "2027-01-02 11:00 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhpng-tdt-live-los-protagonistas-4b2cba77d8a5.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "XHREY-TDT",
-      "title": "Live: Los Protagonistas",
-      "status": "live",
-      "start_ist": "2027-01-02 11:00 AM IST",
-      "stop_ist": "2027-01-02 12:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhrey-tdt-live-los-protagonistas-e3a5b8993d68.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
