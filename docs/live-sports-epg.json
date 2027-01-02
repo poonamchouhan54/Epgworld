@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 06:10:46 PM IST",
+  "checkedAt_ist": "2027-01-02 06:15:47 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 163,
-  "m3uMatchedCount": 3,
+  "liveChannelsCount": 168,
+  "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 159,
+      "liveCount": 164,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 142"
+      "error": "not well-formed (invalid token): line 9, column 134"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -235,6 +235,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "DAZN 1",
+      "title": "Live: LaLiga",
+      "status": "live",
+      "start_ist": "2027-01-02 06:15 PM IST",
+      "stop_ist": "2027-01-02 08:35 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-laliga-dazn-1-live-laliga-5ab11cd05e88.png",
+      "sport": "soccer",
+      "tournament": "LALIGA",
+      "m3u_matched": true
+    },
+    {
       "channel": "EQUtv",
       "title": "Live: Diretta corse",
       "status": "live",
@@ -341,6 +352,39 @@
       "stop_ist": "2027-01-02 09:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fox-sports-506-live-championship-leagu-63bf26309ad8.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ITV Meridian South East HD",
+      "title": "Live: ITV Racing Live",
+      "status": "live",
+      "start_ist": "2027-01-02 06:15 PM IST",
+      "stop_ist": "2027-01-02 09:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv-meridian-south-east-hd-live-itv-ra-f7da972b8b80.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ITV1",
+      "title": "Live: ITV Racing Live",
+      "status": "live",
+      "start_ist": "2027-01-02 06:15 PM IST",
+      "stop_ist": "2027-01-02 09:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv1-live-itv-racing-live-5dabf0de7c28.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ITV1 (London)",
+      "title": "Live: ITV Racing Live",
+      "status": "live",
+      "start_ist": "2027-01-02 06:15 PM IST",
+      "stop_ist": "2027-01-02 09:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv1-london-live-itv-racing-live-fc8c8a39afb6.png",
+      "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
@@ -1430,6 +1474,17 @@
       "stop_ist": "2027-01-02 06:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-uk-eurovision-sport-live-pokljuka-wome-5a6c3c2ecda0.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Ulster TV",
+      "title": "Live: ITV Racing Live",
+      "status": "live",
+      "start_ist": "2027-01-02 06:15 PM IST",
+      "stop_ist": "2027-01-02 09:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-ulster-tv-live-itv-racing-live-7bbccb56cd96.png",
+      "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
