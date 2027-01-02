@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 07:20:57 PM IST",
+  "checkedAt_ist": "2027-01-02 07:25:52 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 177,
+  "liveChannelsCount": 179,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 171,
+      "liveCount": 173,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 115"
+      "error": "not well-formed (invalid token): line 9, column 136"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -166,6 +166,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-laliga-spoarhd-dsports-argentina-hd-live-f-tb-8067b96ff4ce.png",
       "sport": "soccer",
       "tournament": "LALIGA",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[SPORTK] TV4 Sportkanalen",
+      "title": "Live: Fotboll: Italienska Serie A",
+      "status": "live",
+      "start_ist": "2027-01-02 07:25 PM IST",
+      "stop_ist": "2027-01-02 09:35 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-sportk-tv4-sportkanalen-live-fotboll-i-4e98c7aa15c1.png",
+      "sport": "soccer",
+      "tournament": "SERIE A",
       "m3u_matched": false
     },
     {
@@ -329,6 +340,17 @@
       "start_ist": "2027-01-02 07:20 PM IST",
       "stop_ist": "2027-01-02 09:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-espn-mx-live-f-tbol-serie-a-d0279b0a41d1.png",
+      "sport": "soccer",
+      "tournament": "SERIE A",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ESPN2 Caribbean",
+      "title": "Live: Italian Serie A Soccer",
+      "status": "live",
+      "start_ist": "2027-01-02 07:25 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-espn2-caribbean-live-italian-serie-a-s-a26d25cb2843.png",
       "sport": "soccer",
       "tournament": "SERIE A",
       "m3u_matched": false
@@ -1567,13 +1589,13 @@
     },
     {
       "channel": "UNIVERSO HD",
-      "title": "Live: Fútbol estelar",
+      "title": "Live: Fútbol Serie A",
       "status": "live",
-      "start_ist": "2027-01-02 07:00 PM IST",
-      "stop_ist": "2027-01-02 07:25 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-universo-hd-live-f-tbol-estelar-7ca8857d5bde.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 07:25 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-universo-hd-live-f-tbol-serie-a-e165ca0a6da0.png",
+      "sport": "soccer",
+      "tournament": "SERIE A",
       "m3u_matched": false
     },
     {
