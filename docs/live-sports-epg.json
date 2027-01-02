@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 01:55:53 PM IST",
+  "checkedAt_ist": "2027-01-02 02:01:31 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 20,
+  "liveChannelsCount": 19,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 17,
+      "liveCount": 16,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 118"
+      "error": "not well-formed (invalid token): line 9, column 134"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,40 +64,40 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 3,
+      "liveCount": 2,
       "error": null
     }
   ],
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2027-01-02 01:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-knockouts-7abfc933e97c.png",
+      "start_ist": "2027-01-02 02:00 PM IST",
+      "stop_ist": "2027-01-02 02:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-sports-379058bf0d7b.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: KNOCKOUTS!",
+      "title": "Live: Fight Sports: Grand Sumo",
       "status": "live",
-      "start_ist": "2027-01-02 01:30 PM IST",
-      "stop_ist": "2027-01-02 02:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-knockouts-3d757f081f33.png",
+      "start_ist": "2027-01-02 02:00 PM IST",
+      "stop_ist": "2027-01-02 02:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-spo-7404c685ad92.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "ESPN",
-      "title": "LIVE: NBL - Cairns Taipans vs. Hawks",
+      "title": "LIVE: NBL - South East Melbourne Phoenix vs. 36ers",
       "status": "live",
-      "start_ist": "2027-01-02 12:00 PM IST",
-      "stop_ist": "2027-01-02 02:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-nbl-cairns-taipans-vs-hawks-b7959b02b28c.png",
+      "start_ist": "2027-01-02 02:00 PM IST",
+      "stop_ist": "2027-01-02 04:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-nbl-south-east-melbourne-pho-cfc7b3336324.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
@@ -275,17 +275,6 @@
       "stop_ist": "2027-01-02 04:50 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-willow-cricket-hd-live-cricket-preview-98c5be134311.png",
       "sport": "cricket",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "XHJK-TDT",
-      "title": "Live: Los Protagonistas",
-      "status": "live",
-      "start_ist": "2027-01-02 01:00 PM IST",
-      "stop_ist": "2027-01-02 02:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-xhjk-tdt-live-los-protagonistas-c0db0b18f6d6.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     }
