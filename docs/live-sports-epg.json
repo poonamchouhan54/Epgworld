@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 03:55:36 PM IST",
+  "checkedAt_ist": "2027-01-02 04:01:08 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 29,
-  "m3uMatchedCount": 3,
+  "liveChannelsCount": 24,
+  "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 21,
+      "liveCount": 19,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 8,
+      "liveCount": 5,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 115"
+      "error": "not well-formed (invalid token): line 9, column 140"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -103,6 +103,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "[SVT1HD] SVT1 HD",
+      "title": "Live: IBU Skidskytte: Världscupen",
+      "status": "live",
+      "start_ist": "2027-01-02 04:00 PM IST",
+      "stop_ist": "2027-01-02 05:20 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-svt1hd-svt1-hd-live-ibu-skidskytte-v-r-a82a40994ee4.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "[VSPOVIS] V Sport Vinter",
       "title": "Live: FIS Alpint: Världscupen",
       "status": "live",
@@ -112,17 +123,6 @@
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
-    },
-    {
-      "channel": "ESPN",
-      "title": "LIVE: NBL - South East Melbourne Phoenix vs. 36ers",
-      "status": "live",
-      "start_ist": "2027-01-02 02:00 PM IST",
-      "stop_ist": "2027-01-02 04:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-nbl-south-east-melbourne-pho-cfc7b3336324.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
     },
     {
       "channel": "Eurosport 1",
@@ -180,12 +180,12 @@
       "m3u_matched": false
     },
     {
-      "channel": "ITV4",
+      "channel": "ITV4 +1",
       "title": "Live: ITV Racing",
       "status": "live",
-      "start_ist": "2027-01-02 03:00 PM IST",
-      "stop_ist": "2027-01-02 04:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv4-live-itv-racing-b976858bc0c6.png",
+      "start_ist": "2027-01-02 04:00 PM IST",
+      "stop_ist": "2027-01-02 05:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv4-1-live-itv-racing-245b603d13a1.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
@@ -290,50 +290,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "TNT Sports 2 HD",
-      "title": "Live: Men's Alpine Skiing World Cup",
-      "status": "live",
-      "start_ist": "2027-01-02 02:15 PM IST",
-      "stop_ist": "2027-01-02 04:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-hd-live-men-s-alpine-skii-0b2dbf610985.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 2.uk",
-      "title": "Live: Alpine Skiing World Cup",
-      "status": "live",
-      "start_ist": "2027-01-02 02:15 PM IST",
-      "stop_ist": "2027-01-02 04:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-uk-live-alpine-skiing-wor-5b25b0b9fbe8.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 3 HD",
-      "title": "Live: Cross Country Skiing World Cup",
-      "status": "live",
-      "start_ist": "2027-01-02 02:45 PM IST",
-      "stop_ist": "2027-01-02 04:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-hd-live-cross-country-ski-1219cec2955a.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 3.uk",
-      "title": "Live: Cross Country Skiing WC",
-      "status": "live",
-      "start_ist": "2027-01-02 02:45 PM IST",
-      "stop_ist": "2027-01-02 04:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-uk-live-cross-country-ski-2ebeb64cd866.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "TNT Sports 4 HD",
       "title": "Live: Biathlon World Cup",
       "status": "live",
@@ -351,17 +307,6 @@
       "start_ist": "2027-01-02 03:45 PM IST",
       "stop_ist": "2027-01-02 05:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-4-uk-live-biathlon-world-cu-e918cb7d4286.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 5.uk",
-      "title": "Live: Alpine Skiing World Cup: Kranjska Gora - Men's Giant Slalom",
-      "status": "live",
-      "start_ist": "2027-01-02 02:15 PM IST",
-      "stop_ist": "2027-01-02 04:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-5-uk-live-alpine-skiing-wor-635e7c9cae82.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
