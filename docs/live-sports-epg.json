@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 08:25:37 PM IST",
+  "checkedAt_ist": "2027-01-02 08:31:21 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 194,
-  "m3uMatchedCount": 8,
+  "liveChannelsCount": 196,
+  "m3uMatchedCount": 7,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -22,7 +22,7 @@
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 5,
+      "liveCount": 7,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 118"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 120,
+      "liveCount": 114,
       "error": null
     }
   ],
@@ -126,35 +126,35 @@
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Fight Sports: Grand Sumo",
+      "title": "Live: Breaking Weapons Freestyle",
       "status": "live",
-      "start_ist": "2027-01-02 08:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-sports-379058bf0d7b.png",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 09:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-breaking-wea-9c5870e9edac.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Fight Sports: Grand Sumo",
+      "title": "Live: Breaking Weapons Freestyle",
       "status": "live",
-      "start_ist": "2027-01-02 08:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-spo-7404c685ad92.png",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 09:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-breaking--bc114605d9fc.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[SPOARHD] DSports Argentina HD",
-      "title": "Live: Fútbol LaLiga",
+      "title": "Live: Fútbol: Previa",
       "status": "live",
-      "start_ist": "2027-01-02 06:25 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-laliga-spoarhd-dsports-argentina-hd-live-f-tb-8067b96ff4ce.png",
-      "sport": "soccer",
-      "tournament": "LALIGA",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 08:40 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-spoarhd-dsports-argentina-hd-live-f-tb-f33e74914d09.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -170,11 +170,11 @@
     },
     {
       "channel": "[TNTLC] TNT",
-      "title": "Live: Premier League 2026-27: Previa",
+      "title": "Live: Fútbol Premier League",
       "status": "live",
-      "start_ist": "2027-01-02 08:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-tntlc-tnt-live-premier-league-2026-27--0f926e409ba9.png",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-tntlc-tnt-live-f-tbol-premier-league-5c2fe99fb68c.png",
       "sport": "soccer",
       "tournament": "EPL",
       "m3u_matched": false
@@ -258,11 +258,11 @@
     },
     {
       "channel": "[USA] USA Network",
-      "title": "Live: Premier League Mornings",
+      "title": "Live: Premier League Soccer",
       "status": "live",
-      "start_ist": "2027-01-02 08:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-usa-network-live-premier-league-mo-bb29de251482.png",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-usa-network-live-premier-league-so-d2dbd86dc1ae.png",
       "sport": "soccer",
       "tournament": "EPL",
       "m3u_matched": false
@@ -334,6 +334,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "COSMOTE Sport 2 HD",
+      "title": "Live: Ποδόσφαιρο: ΑΠΟΕΛ - Ανόρθωση",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-2-hd-live-2744cff0575e.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "COSMOTE Sport 5 HD",
       "title": "Live: Ποδόσφαιρο: Τορίνο - Βενέτσια",
       "status": "live",
@@ -367,17 +378,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "ESPN 2",
-      "title": "Live: Fútbol Premier League",
-      "status": "live",
-      "start_ist": "2027-01-02 08:20 PM IST",
-      "stop_ist": "2027-01-02 10:25 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-espn-2-live-f-tbol-premier-league-55bcc7ac723e.png",
-      "sport": "soccer",
-      "tournament": "EPL",
-      "m3u_matched": true
-    },
-    {
       "channel": "ESPN Caribbean",
       "title": "Live: Premier League Soccer",
       "status": "live",
@@ -392,8 +392,8 @@
       "channel": "ESPN Deportes HD",
       "title": "Live: Fútbol LaLiga",
       "status": "live",
-      "start_ist": "2027-01-02 06:25 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:45 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-laliga-espn-deportes-hd-live-f-tbol-laliga-19d638ab5858.png",
       "sport": "soccer",
       "tournament": "LALIGA",
@@ -403,8 +403,8 @@
       "channel": "ESPN HD",
       "title": "Live: SportsCenter",
       "status": "live",
-      "start_ist": "2027-01-02 07:30 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-sportscenter-9050107cb102.png",
       "sport": "default",
       "tournament": "",
@@ -419,6 +419,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-espn-mx-live-f-tbol-serie-a-d0279b0a41d1.png",
       "sport": "soccer",
       "tournament": "SERIE A",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ESPN2",
+      "title": "Live: SportsCenter",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-live-sportscenter-2290ec2c1140.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -458,8 +469,8 @@
       "channel": "Fanduel Racing",
       "title": "Live: Live Racing! International",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-racing-live-live-racing-intern-0142c7277817.png",
       "sport": "motorsport",
       "tournament": "",
@@ -895,28 +906,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "KJWY-LD",
-      "title": "Live: Fútbol estelar",
-      "status": "live",
-      "start_ist": "2027-01-02 08:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kjwy-ld-live-f-tbol-estelar-0fce94e17c1b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KJYY-LD",
-      "title": "Live: Fútbol estelar",
-      "status": "live",
-      "start_ist": "2027-01-02 08:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kjyy-ld-live-f-tbol-estelar-958eed0e56b7.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "KKEY-LD",
       "title": "Live: Fútbol Premier League",
       "status": "live",
@@ -1170,17 +1159,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "KUAN-LD",
-      "title": "Live: Fútbol estelar",
-      "status": "live",
-      "start_ist": "2027-01-02 08:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kuan-ld-live-f-tbol-estelar-c64c1abbfabe.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "KULX-CD",
       "title": "Live: Fútbol Premier League",
       "status": "live",
@@ -1302,12 +1280,12 @@
       "m3u_matched": false
     },
     {
-      "channel": "Magenta Sport 3 L",
-      "title": "Live: Ποδόσφαιρο: Ράγιο Βαγιεκάνο - Ατλέτικο Μαδρίτης",
+      "channel": "Magenta Sport 2",
+      "title": "Live: Ποδόσφαιρο: ΑΠΟΕΛ - Ανόρθωση",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-3-l-live-1a339a2af317.png",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-2-live-1a40297d216c.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1346,39 +1324,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "MUTV",
-      "title": "Live: Matchday Review",
-      "status": "live",
-      "start_ist": "2027-01-02 08:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-mutv-live-matchday-review-3e6066df5ddd.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "MUTV HD",
-      "title": "Live: Matchday Review",
-      "status": "live",
-      "start_ist": "2027-01-02 08:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-mutv-hd-live-matchday-review-d63ca3aff2a4.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "MUTV.uk",
-      "title": "Live: Matchday Review",
-      "status": "live",
-      "start_ist": "2027-01-02 08:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-mutv-uk-live-matchday-review-81e369c241e6.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "NESN+ New England Sports Network Plus",
       "title": "Live: VSiN College Football Tailgate Show",
       "status": "live",
@@ -1401,14 +1346,80 @@
       "m3u_matched": false
     },
     {
+      "channel": "Novasports Premier League HD",
+      "title": "Live: Ποδόσφαιρο: Άρσεναλ - Ίπσουιτς",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-novasports-premier-league-hd-live-472c92535f9b.png",
+      "sport": "soccer",
+      "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Novasports Prime HD",
+      "title": "Live: Ποδόσφαιρο: Λίβερπουλ - Κόβεντρι",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-novasports-prime-hd-live-9ea2efa9ae9c.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Novasports Start HD",
+      "title": "Live: Ποδόσφαιρο: Νότιγχαμ Φόρεστ - Φούλαμ",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-novasports-start-hd-live-0060c52481e3.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Novasports2HD",
+      "title": "Live: Ποδόσφαιρο: Μπρέντφορντ - Κρίσταλ Πάλας",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-novasports2hd-live-8b4365817015.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Novasports4HD",
+      "title": "Live: Ποδόσφαιρο: Σάντερλαντ AFC - Χαλ",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-novasports4hd-live-afc-6c312f056e32.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "NPO 3 HD",
       "title": "Live: NOS Sport: Schaatsen",
       "status": "live",
-      "start_ist": "2027-01-02 07:05 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-npo-3-hd-live-nos-sport-schaatsen-4b36a0ae5363.png",
       "sport": "default",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Premier Sports 1 HD",
+      "title": "Live: Premier League",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:35 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-premier-sports-1-hd-live-premier-leagu-36a7e1fa4942.png",
+      "sport": "soccer",
+      "tournament": "EPL",
       "m3u_matched": false
     },
     {
@@ -1442,6 +1453,28 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-laliga-rush-sports-2-live-la-liga-47569e4ec10d.png",
       "sport": "soccer",
       "tournament": "LALIGA",
+      "m3u_matched": false
+    },
+    {
+      "channel": "S4C",
+      "title": "Live: Clwb Rygbi",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-s4c-live-clwb-rygbi-bc30c46b6020.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "S4C HD",
+      "title": "Live: Clwb Rygbi",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-s4c-hd-live-clwb-rygbi-e1d2063b8f48.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -1544,50 +1577,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Sky Sports Football",
-      "title": "Live: Scottish Premiership Football",
-      "status": "live",
-      "start_ist": "2027-01-02 05:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-football-live-scottish-prem-c897756dabe6.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sky Sports Football HD",
-      "title": "Live: Scottish Premiership Football",
-      "status": "live",
-      "start_ist": "2027-01-02 05:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-football-hd-live-scottish-p-df9573ae487b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sky Sports Main Event",
-      "title": "Live: Scottish Premiership Football",
-      "status": "live",
-      "start_ist": "2027-01-02 05:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-live-scottish-pr-94d1ccd7f24a.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Sky Sports Main Event HD",
-      "title": "Live: Scottish Premiership Football",
-      "status": "live",
-      "start_ist": "2027-01-02 05:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-hd-live-scottish-171f696e8f0b.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Sky Sports Plus",
       "title": "Live: EFL League One",
       "status": "live",
@@ -1621,14 +1610,14 @@
       "m3u_matched": true
     },
     {
-      "channel": "Sky Sports Ultra HD 1",
-      "title": "Live: Scottish Premiership Football",
+      "channel": "SPORT1",
+      "title": "Live: Volleyball Bundesliga Frauen",
       "status": "live",
-      "start_ist": "2027-01-02 05:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-ultra-hd-1-live-scottish-pr-4926086feef5.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 11:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bundesliga-sport1-live-volleyball-bundesliga-frau-e68117ce2ccd.png",
+      "sport": "soccer",
+      "tournament": "BUNDES",
       "m3u_matched": false
     },
     {
@@ -1639,6 +1628,28 @@
       "stop_ist": "2027-01-02 10:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-pittsburgh-plus-live-vsin-fo-3683fdac98e5.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sportsnet World",
+      "title": "Live: Premiership Rugby",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-football-sportsnet-world-live-premiership-rugby-372669c524be.png",
+      "sport": "football",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sportsnet World HD",
+      "title": "Live: Premiership Rugby",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-football-sportsnet-world-hd-live-premiership-ru-538acc621ede.png",
+      "sport": "football",
       "tournament": "",
       "m3u_matched": false
     },
@@ -1665,17 +1676,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Tennis Channel HD",
-      "title": "Live: 2027 United Cup Tennis",
-      "status": "live",
-      "start_ist": "2027-01-02 04:30 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-tennis-tennis-channel-hd-live-2027-united-cup-0900c31868d8.png",
-      "sport": "tennis",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "TG4 HD",
       "title": "Live: United Rugby Championship",
       "status": "live",
@@ -1688,13 +1688,24 @@
     },
     {
       "channel": "TNT Sports 1 HD",
-      "title": "Live: Premier League",
+      "title": "Live: The Gallagher PREM",
       "status": "live",
-      "start_ist": "2027-01-02 04:30 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-tnt-sports-1-hd-live-premier-league-22c44d5016c8.png",
-      "sport": "soccer",
-      "tournament": "EPL",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-the-gallagher-pre-db1279e1715a.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 1.uk",
+      "title": "Live: Saracens v Bath Rugby",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-football-tnt-sports-1-uk-live-saracens-v-bath-r-b4a2d4ae4bf3.png",
+      "sport": "football",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -1742,6 +1753,39 @@
       "m3u_matched": false
     },
     {
+      "channel": "TNT Sports Ultimate HD",
+      "title": "Live: The Gallagher PREM",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-ultimate-hd-live-the-gallag-50bd0fd4f2b1.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports Ultimate.uk",
+      "title": "Live: Saracens v Bath Rugby",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-football-tnt-sports-ultimate-uk-live-saracens-v-088134139415.png",
+      "sport": "football",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TRUESPORT 4.th",
+      "title": "LIVE: GALLAGHER PREMIERSHIP: SARACENS V",
+      "status": "live",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:35 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-truesport-4-th-live-gallagher-premiers-9991d9d08b50.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Ulster TV",
       "title": "Live: ITV Racing Live",
       "status": "live",
@@ -1765,22 +1809,22 @@
     },
     {
       "channel": "USA Network HD",
-      "title": "Live: Premier League Mornings",
+      "title": "Live: Premier League Soccer",
       "status": "live",
-      "start_ist": "2027-01-02 08:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-network-hd-live-premier-league-mor-cfb2a51dff48.png",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-network-hd-live-premier-league-soc-71900b8b5bd5.png",
       "sport": "soccer",
       "tournament": "EPL",
       "m3u_matched": false
     },
     {
       "channel": "USA Network HD (Pacific)",
-      "title": "Live: Premier League Mornings",
+      "title": "Live: Premier League Soccer",
       "status": "live",
-      "start_ist": "2027-01-02 08:00 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-network-hd-pacific-live-premier-le-b7d7ac9d4b7e.png",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-network-hd-pacific-live-premier-le-6af715046a0f.png",
       "sport": "soccer",
       "tournament": "EPL",
       "m3u_matched": false
@@ -1789,8 +1833,8 @@
       "channel": "VSIN Vegas Sports and Information Network",
       "title": "Live: The VSiN Weekend Morning Line",
       "status": "live",
-      "start_ist": "2027-01-02 07:30 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
+      "start_ist": "2027-01-02 08:30 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vsin-vegas-sports-and-information-netw-cd6b66b1b60e.png",
       "sport": "default",
       "tournament": "",
@@ -1871,17 +1915,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-wdnn-cd-live-f-tbol-premier-league-48523062a0f9.png",
       "sport": "soccer",
       "tournament": "EPL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WEAC-CD",
-      "title": "Live: Saturday Sports Countdown (WAXC)",
-      "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-weac-cd-live-saturday-sports-countdown-0eb7cd8ce1b0.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -1970,17 +2003,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-wohz-cd-live-f-tbol-premier-league-2ed15b5589df.png",
       "sport": "soccer",
       "tournament": "EPL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WOTM-LD",
-      "title": "Live: Saturday Sports Countdown (WAXC)",
-      "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 08:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wotm-ld-live-saturday-sports-countdown-52cab73790e2.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
