@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-02 08:40:50 PM IST",
+  "checkedAt_ist": "2027-01-02 08:46:07 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 187,
+      "liveCount": 188,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 7,
+      "liveCount": 6,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 122"
+      "error": "not well-formed (invalid token): line 9, column 139"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -1269,6 +1269,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "Magenta Sport 4 L",
+      "title": "Live: Ποδόσφαιρο: Λεβάντε - Βαλένθια",
+      "status": "live",
+      "start_ist": "2027-01-02 08:45 PM IST",
+      "stop_ist": "2027-01-02 10:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-4-l-live-aa9216bf3945.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Magenta Sport 5",
       "title": "Live: Ποδόσφαιρο: Τορίνο - Βενέτσια",
       "status": "live",
@@ -1424,13 +1435,13 @@
     },
     {
       "channel": "Rush Sports 2",
-      "title": "Live: La Liga",
+      "title": "Live: Spanish Primera Division Soccer",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 08:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-laliga-rush-sports-2-live-la-liga-47569e4ec10d.png",
+      "start_ist": "2027-01-02 08:45 PM IST",
+      "stop_ist": "2027-01-02 11:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-soccer-rush-sports-2-live-spanish-primera-div-3e235e09718e.png",
       "sport": "soccer",
-      "tournament": "LALIGA",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -1715,17 +1726,6 @@
       "start_ist": "2027-01-02 07:30 PM IST",
       "stop_ist": "2027-01-02 09:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-hd-live-cyclocross-ea50964c27fe.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 4.uk",
-      "title": "Live: Xtra Time",
-      "status": "live",
-      "start_ist": "2027-01-02 08:15 PM IST",
-      "stop_ist": "2027-01-02 08:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-4-uk-live-xtra-time-ce8df01edb89.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
