@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 07:50:51 PM IST",
+  "checkedAt_ist": "2027-01-02 07:55:37 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 189,
+  "liveChannelsCount": 186,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 184,
+      "liveCount": 182,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 5,
+      "liveCount": 4,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 118"
+      "error": "not well-formed (invalid token): line 9, column 134"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -82,13 +82,13 @@
     },
     {
       "channel": "[EPN2HAA] ESPN2 Argentina",
-      "title": "Live: Fútbol Premier League",
+      "title": "Live: SportsCenter+",
       "status": "live",
-      "start_ist": "2027-01-02 05:50 PM IST",
-      "stop_ist": "2027-01-02 07:55 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-epn2haa-espn2-argentina-live-f-tbol-pr-1be8700f83cc.png",
-      "sport": "soccer",
-      "tournament": "EPL",
+      "start_ist": "2027-01-02 07:55 PM IST",
+      "stop_ist": "2027-01-02 08:20 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-epn2haa-espn2-argentina-live-sportscen-f4e5379c721e.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -177,17 +177,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-sportk-tv4-sportkanalen-live-fotboll-i-4e98c7aa15c1.png",
       "sport": "soccer",
       "tournament": "SERIE A",
-      "m3u_matched": false
-    },
-    {
-      "channel": "[SVT1HD] SVT1 HD",
-      "title": "Live: IBU Skidskytte: Världscupen",
-      "status": "live",
-      "start_ist": "2027-01-02 06:40 PM IST",
-      "stop_ist": "2027-01-02 07:55 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-svt1hd-svt1-hd-live-ibu-skidskytte-v-r-a82a40994ee4.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -357,13 +346,13 @@
     },
     {
       "channel": "ESPN 2",
-      "title": "Live: Fútbol Premier League",
+      "title": "Live: SportsCenter+",
       "status": "live",
-      "start_ist": "2027-01-02 05:50 PM IST",
-      "stop_ist": "2027-01-02 07:55 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-espn-2-live-f-tbol-premier-league-55bcc7ac723e.png",
-      "sport": "soccer",
-      "tournament": "EPL",
+      "start_ist": "2027-01-02 07:55 PM IST",
+      "stop_ist": "2027-01-02 08:20 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-2-live-sportscenter-7bad1bb8b039.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": true
     },
     {
@@ -412,22 +401,22 @@
     },
     {
       "channel": "Eurosport 1",
-      "title": "Live: IBU Biathlon Weltcup",
+      "title": "Live: FIS Skispringen Weltcup",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 07:55 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-live-ibu-biathlon-weltcup-9e8efbfcc532.png",
+      "start_ist": "2027-01-02 07:55 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-live-fis-skispringen-weltc-44ec7893477b.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
     },
     {
       "channel": "Eurosport 1 E",
-      "title": "Live: IBU World Cup Biathlon: Pokljuka: Women's Sprint",
+      "title": "Live: FIS World Cup Ski Jumping: Innsbruck: Women's HS 128",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 07:55 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-e-live-ibu-world-cup-biath-b3d119c1313f.png",
+      "start_ist": "2027-01-02 07:55 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-e-live-fis-world-cup-ski-j-446634fd7261.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1649,28 +1638,6 @@
       "start_ist": "2027-01-02 06:30 PM IST",
       "stop_ist": "2027-01-02 08:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-4-uk-live-biathlon-world-cu-e918cb7d4286.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 8 HD",
-      "title": "Live: Biathlon World Cup",
-      "status": "live",
-      "start_ist": "2027-01-02 06:25 PM IST",
-      "stop_ist": "2027-01-02 07:55 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-8-hd-live-biathlon-world-cu-3dd8c50c9585.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 8.uk",
-      "title": "Live: Biathlon World Cup",
-      "status": "live",
-      "start_ist": "2027-01-02 06:30 PM IST",
-      "stop_ist": "2027-01-02 07:55 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-8-uk-live-biathlon-world-cu-b10621d2dec0.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
