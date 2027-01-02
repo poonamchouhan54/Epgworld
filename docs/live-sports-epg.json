@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 08:10:49 PM IST",
+  "checkedAt_ist": "2027-01-02 08:15:54 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 180,
+  "liveChannelsCount": 182,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 176,
+      "liveCount": 177,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 4,
+      "liveCount": 5,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 139"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -252,6 +252,17 @@
       "start_ist": "2027-01-02 08:00 PM IST",
       "stop_ist": "2027-01-02 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-usa-network-live-premier-league-mo-bb29de251482.png",
+      "sport": "soccer",
+      "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[VIASPOH] V Sport Premium HD",
+      "title": "Live: Premier League-studion",
+      "status": "live",
+      "start_ist": "2027-01-02 08:15 PM IST",
+      "stop_ist": "2027-01-02 08:25 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-viaspoh-v-sport-premium-hd-live-premie-05ffc16cebb3.png",
       "sport": "soccer",
       "tournament": "EPL",
       "m3u_matched": false
@@ -1583,6 +1594,17 @@
       "start_ist": "2027-01-02 07:30 PM IST",
       "stop_ist": "2027-01-02 09:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-hd-live-cyclocross-ea50964c27fe.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 4.uk",
+      "title": "Live: Xtra Time",
+      "status": "live",
+      "start_ist": "2027-01-02 08:15 PM IST",
+      "stop_ist": "2027-01-02 08:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-4-uk-live-xtra-time-ce8df01edb89.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
