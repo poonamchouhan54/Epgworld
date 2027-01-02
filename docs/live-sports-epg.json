@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-02 11:20:46 AM IST",
+  "checkedAt_ist": "2027-01-02 11:25:38 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 134"
+      "error": "not well-formed (invalid token): line 9, column 142"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -357,22 +357,22 @@
     },
     {
       "channel": "TNT Sports 1 HD",
-      "title": "Live: A-League Men",
+      "title": "Live: A-League Women",
       "status": "live",
-      "start_ist": "2027-01-02 09:30 AM IST",
-      "stop_ist": "2027-01-02 11:25 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-a-league-men-419f9fe6544d.png",
+      "start_ist": "2027-01-02 11:25 AM IST",
+      "stop_ist": "2027-01-02 01:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-a-league-women-611e373cf318.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "TNT Sports 1.uk",
-      "title": "Live: Wellington v Newcastle Jets",
+      "title": "Live: Canberra W v Melbourne V W",
       "status": "live",
-      "start_ist": "2027-01-02 09:30 AM IST",
-      "stop_ist": "2027-01-02 11:25 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-uk-live-wellington-v-newc-2500488e7dcf.png",
+      "start_ist": "2027-01-02 11:25 AM IST",
+      "stop_ist": "2027-01-02 01:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-uk-live-canberra-w-v-melb-e7bc32240c2a.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
