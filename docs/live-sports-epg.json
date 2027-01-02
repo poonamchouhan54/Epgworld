@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 11:05:37 AM IST",
+  "checkedAt_ist": "2027-01-02 11:10:46 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 44,
+  "liveChannelsCount": 39,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 41,
+      "liveCount": 36,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 134"
+      "error": "not well-formed (invalid token): line 9, column 137"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 17,
+      "liveCount": 18,
       "error": null
     }
   ],
@@ -89,17 +89,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-world-cla-f085bb59ad66.png",
       "sport": "boxing",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "[VSPOVIS] V Sport Vinter",
-      "title": "Live: Ishockey: NHL",
-      "status": "live",
-      "start_ist": "2027-01-02 04:35 AM IST",
-      "stop_ist": "2027-01-02 12:20 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-vspovis-v-sport-vinter-live-ishockey-n-72aa54cc4808.png",
-      "sport": "hockey",
-      "tournament": "NHL",
       "m3u_matched": false
     },
     {
@@ -137,11 +126,11 @@
     },
     {
       "channel": "ESPN",
-      "title": "Live: SportsCenter with Scott Van",
+      "title": "LIVE: SportsCenter with Scott Van Pelt - Saturday 2 January 2027",
       "status": "live",
       "start_ist": "2027-01-02 10:20 AM IST",
       "stop_ist": "2027-01-02 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-sportscenter-with-scott-van-2b8f745cf419.png",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-live-sportscenter-with-scott-van--0b4399f6b448.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
@@ -192,11 +181,11 @@
     },
     {
       "channel": "ESPN2",
-      "title": "Live: WNBL",
+      "title": "LIVE: WNBL - Perth Lynx vs. Tasmania Jewels",
       "status": "live",
       "start_ist": "2027-01-02 09:30 AM IST",
       "stop_ist": "2027-01-02 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-live-wnbl-5d2dd51bc441.png",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-live-wnbl-perth-lynx-vs-tasmania-3a569153f2e8.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -235,6 +224,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "K51HQ-D",
+      "title": "Live: 2 News Talkin' Sports",
+      "status": "live",
+      "start_ist": "2027-01-02 11:07 AM IST",
+      "stop_ist": "2027-01-02 11:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k51hq-d-live-2-news-talkin-sports-147256815147.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KMYU-DT",
+      "title": "Live: 2 News Talkin' Sports",
+      "status": "live",
+      "start_ist": "2027-01-02 11:07 AM IST",
+      "stop_ist": "2027-01-02 11:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kmyu-dt-live-2-news-talkin-sports-49e2e800957f.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "NBC Sports Boston HD",
       "title": "Live: Celtics Postgame Plus",
       "status": "live",
@@ -264,50 +275,6 @@
       "stop_ist": "2027-01-02 12:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-racing-com-live-racing-live-saturday-512124d228bb.png",
       "sport": "motorsport",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "RDS2",
-      "title": "Live: Sports 30",
-      "status": "live",
-      "start_ist": "2027-01-02 11:00 AM IST",
-      "stop_ist": "2027-01-02 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-live-sports-30-da8a4d03eaa9.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "RDS2 HD",
-      "title": "Live: Sports 30",
-      "status": "live",
-      "start_ist": "2027-01-02 11:00 AM IST",
-      "stop_ist": "2027-01-02 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-hd-live-sports-30-949d2a4d1c6c.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Réseau des Sports Info",
-      "title": "Live: Sports 30",
-      "status": "live",
-      "start_ist": "2027-01-02 11:00 AM IST",
-      "stop_ist": "2027-01-02 11:30 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-info-live-sports-30-27a19dcfb531.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "SEC Network HD",
-      "title": "Live: SEC Football Final",
-      "status": "live",
-      "start_ist": "2027-01-02 10:10 AM IST",
-      "stop_ist": "2027-01-02 11:10 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sec-network-hd-live-sec-football-final-781a5ad5732a.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -407,28 +374,6 @@
       "stop_ist": "2027-01-02 11:25 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-uk-live-wellington-v-newc-2500488e7dcf.png",
       "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TVNZ DUKE",
-      "title": "Live: Super Smash Men's Cricket",
-      "status": "live",
-      "start_ist": "2027-01-02 08:35 AM IST",
-      "stop_ist": "2027-01-02 12:10 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-tvnz-duke-live-super-smash-men-s-crick-e9051e87518b.png",
-      "sport": "cricket",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TVNZ DUKE +1",
-      "title": "Live: Super Smash Men's Cricket",
-      "status": "live",
-      "start_ist": "2027-01-02 09:35 AM IST",
-      "stop_ist": "2027-01-02 01:10 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-tvnz-duke-1-live-super-smash-men-s-cri-fdc9b58e2536.png",
-      "sport": "cricket",
       "tournament": "",
       "m3u_matched": false
     },
