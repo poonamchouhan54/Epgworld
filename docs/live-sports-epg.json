@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 01:25:37 PM IST",
+  "checkedAt_ist": "2027-01-02 01:31:20 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 19,
-  "m3uMatchedCount": 2,
+  "liveChannelsCount": 17,
+  "m3uMatchedCount": 1,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 15,
+      "liveCount": 14,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 4,
+      "liveCount": 3,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 115"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,29 +64,29 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 2,
+      "liveCount": 3,
       "error": null
     }
   ],
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Fight Quest",
+      "title": "Live: KNOCKOUTS!",
       "status": "live",
-      "start_ist": "2027-01-02 12:30 PM IST",
-      "stop_ist": "2027-01-02 01:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-quest-8b45343eb14b.png",
+      "start_ist": "2027-01-02 01:30 PM IST",
+      "stop_ist": "2027-01-02 02:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-knockouts-7abfc933e97c.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Fight Quest",
+      "title": "Live: KNOCKOUTS!",
       "status": "live",
-      "start_ist": "2027-01-02 12:30 PM IST",
-      "stop_ist": "2027-01-02 01:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-que-b4c41f12aea0.png",
+      "start_ist": "2027-01-02 01:30 PM IST",
+      "stop_ist": "2027-01-02 02:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-knockouts-3d757f081f33.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -101,6 +101,17 @@
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
+    },
+    {
+      "channel": "ESPN2",
+      "title": "LIVE: WNBL - Bendigo Spirit vs. Geelong Venom",
+      "status": "live",
+      "start_ist": "2027-01-02 01:30 PM IST",
+      "stop_ist": "2027-01-02 03:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-live-wnbl-bendigo-spirit-vs-geel-bf1849e49052.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
     },
     {
       "channel": "Fanduel Racing",
@@ -191,28 +202,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Sky Sports Racing HD",
-      "title": "Live: Australian Racing",
-      "status": "live",
-      "start_ist": "2027-01-02 07:30 AM IST",
-      "stop_ist": "2027-01-02 01:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-sports-racing-hd-live-australian-r-6565650e9bc0.png",
-      "sport": "motorsport",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "Sky Thoroughbred Central",
-      "title": "LIVE: Formline Extra Live",
-      "status": "live",
-      "start_ist": "2027-01-02 12:50 PM IST",
-      "stop_ist": "2027-01-02 01:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-thoroughbred-central-live-formline-32b3615eb246.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Tennis Channel HD",
       "title": "Live: 2027 United Cup Tennis",
       "status": "live",
@@ -220,28 +209,6 @@
       "stop_ist": "2027-01-02 04:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-tennis-tennis-channel-hd-live-2027-united-cup-0900c31868d8.png",
       "sport": "tennis",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 1 HD",
-      "title": "Live: A-League Women",
-      "status": "live",
-      "start_ist": "2027-01-02 11:25 AM IST",
-      "stop_ist": "2027-01-02 01:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-hd-live-a-league-women-611e373cf318.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 1.uk",
-      "title": "Live: Canberra W v Melbourne V W",
-      "status": "live",
-      "start_ist": "2027-01-02 11:25 AM IST",
-      "stop_ist": "2027-01-02 01:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-1-uk-live-canberra-w-v-melb-e7bc32240c2a.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -264,6 +231,17 @@
       "stop_ist": "2027-01-02 02:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-uk-live-wsw-women-v-adela-2e7a7ff41c13.png",
       "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Willow Cricket HD",
+      "title": "Live: Cricket Preview",
+      "status": "live",
+      "start_ist": "2027-01-02 01:30 PM IST",
+      "stop_ist": "2027-01-02 04:50 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-willow-cricket-hd-live-cricket-preview-98c5be134311.png",
+      "sport": "cricket",
       "tournament": "",
       "m3u_matched": false
     },
