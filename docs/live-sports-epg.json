@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 07:15:50 PM IST",
+  "checkedAt_ist": "2027-01-02 07:20:57 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 176,
+  "liveChannelsCount": 177,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 170,
+      "liveCount": 171,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 119"
+      "error": "not well-formed (invalid token): line 9, column 115"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -93,13 +93,13 @@
     },
     {
       "channel": "[ESP2LS] ESPN 2",
-      "title": "Live: SportsCenter+",
+      "title": "Live: Fútbol Serie A",
       "status": "live",
-      "start_ist": "2027-01-02 06:55 PM IST",
-      "stop_ist": "2027-01-02 07:20 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-esp2ls-espn-2-live-sportscenter-a1ac59cc1bf0.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 07:20 PM IST",
+      "stop_ist": "2027-01-02 09:25 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-esp2ls-espn-2-live-f-tbol-serie-a-5f186612b7a2.png",
+      "sport": "soccer",
+      "tournament": "SERIE A",
       "m3u_matched": false
     },
     {
@@ -183,8 +183,8 @@
       "channel": "[TV4FOSV] TV4 Fotboll",
       "title": "Live: Fotboll: Italienska Serie A",
       "status": "live",
-      "start_ist": "2027-01-02 04:50 PM IST",
-      "stop_ist": "2027-01-02 07:20 PM IST",
+      "start_ist": "2027-01-02 07:20 PM IST",
+      "stop_ist": "2027-01-02 10:25 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-tv4fosv-tv4-fotboll-live-fotboll-itali-97cb166ae1aa.png",
       "sport": "soccer",
       "tournament": "SERIE A",
@@ -320,6 +320,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-sportscenter-9050107cb102.png",
       "sport": "default",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ESPN MX",
+      "title": "Live: Fútbol Serie A",
+      "status": "live",
+      "start_ist": "2027-01-02 07:20 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-espn-mx-live-f-tbol-serie-a-d0279b0a41d1.png",
+      "sport": "soccer",
+      "tournament": "SERIE A",
       "m3u_matched": false
     },
     {
