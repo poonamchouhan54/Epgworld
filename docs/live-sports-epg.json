@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-02 05:40:53 PM IST",
+  "checkedAt_ist": "2027-01-02 05:46:02 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 136"
+      "error": "not well-formed (invalid token): line 9, column 123"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -170,11 +170,11 @@
     },
     {
       "channel": "EQUtv",
-      "title": "Live: EQUTV mattina",
+      "title": "Live: Diretta corse",
       "status": "live",
-      "start_ist": "2027-01-02 05:00 PM IST",
-      "stop_ist": "2027-01-02 05:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-equtv-live-equtv-mattina-4a0e357b6e51.png",
+      "start_ist": "2027-01-02 05:45 PM IST",
+      "stop_ist": "2027-01-02 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-equtv-live-diretta-corse-1c88d0746b26.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1074,8 +1074,8 @@
       "channel": "NPO 3 HD",
       "title": "Live: NOS Sport: NK Shorttrack",
       "status": "live",
-      "start_ist": "2027-01-02 05:00 PM IST",
-      "stop_ist": "2027-01-02 05:45 PM IST",
+      "start_ist": "2027-01-02 05:45 PM IST",
+      "stop_ist": "2027-01-02 06:35 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-npo-3-hd-live-nos-sport-nk-shorttrack-b210126fe214.png",
       "sport": "default",
       "tournament": "",
