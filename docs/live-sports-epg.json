@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 02:55:35 PM IST",
+  "checkedAt_ist": "2027-01-02 03:01:07 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 30,
+  "liveChannelsCount": 31,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 22,
+      "liveCount": 23,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 134"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -71,22 +71,22 @@
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Breaking Weapons Freestyle",
+      "title": "Live: Judo for the World",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 PM IST",
-      "stop_ist": "2027-01-02 03:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-breaking-wea-9c5870e9edac.png",
+      "start_ist": "2027-01-02 03:00 PM IST",
+      "stop_ist": "2027-01-02 03:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-judo-for-the-ea3fd2afa2b7.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Breaking Weapons Freestyle",
+      "title": "Live: Judo for the World",
       "status": "live",
-      "start_ist": "2027-01-02 02:30 PM IST",
-      "stop_ist": "2027-01-02 03:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-breaking--bc114605d9fc.png",
+      "start_ist": "2027-01-02 03:00 PM IST",
+      "stop_ist": "2027-01-02 03:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-judo-for--f67832945710.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -177,6 +177,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-fox-cricket-live-bbl-thunder-v-scorche-caa02f2c675a.png",
       "sport": "cricket",
       "tournament": "BBL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ITV4",
+      "title": "Live: ITV Racing",
+      "status": "live",
+      "start_ist": "2027-01-02 03:00 PM IST",
+      "stop_ist": "2027-01-02 04:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv4-live-itv-racing-b976858bc0c6.png",
+      "sport": "motorsport",
+      "tournament": "",
       "m3u_matched": false
     },
     {
