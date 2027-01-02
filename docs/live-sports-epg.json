@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 06:25:39 PM IST",
+  "checkedAt_ist": "2027-01-02 06:31:20 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 170,
+  "liveChannelsCount": 175,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 166,
+      "liveCount": 170,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 4,
+      "liveCount": 5,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 139"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 116,
+      "liveCount": 118,
       "error": null
     }
   ],
@@ -115,23 +115,34 @@
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Mega Fights",
+      "title": "Live: Fight Quest",
       "status": "live",
-      "start_ist": "2027-01-02 04:30 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-mega-fights-4036dcacebac.png",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 07:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-quest-8b45343eb14b.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: World Class Championship Boxing",
+      "title": "Live: Fight Quest",
       "status": "live",
-      "start_ist": "2027-01-02 04:30 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-world-cla-f085bb59ad66.png",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 07:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-que-b4c41f12aea0.png",
       "sport": "boxing",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[NRK1HD] NRK1 HD",
+      "title": "Live: IBU Skiskyting Verdenscup",
+      "status": "live",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nrk1hd-nrk1-hd-live-ibu-skiskyting-ver-1b52f125ba7c.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -166,17 +177,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-usa-usa-network-live-premier-league-so-d2dbd86dc1ae.png",
       "sport": "soccer",
       "tournament": "EPL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "[VSPOVIS] V Sport Vinter",
-      "title": "Live: FIS Alpint: Världscupen",
-      "status": "live",
-      "start_ist": "2027-01-02 05:20 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-vspovis-v-sport-vinter-live-fis-alpint-b954e2f01223.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -282,8 +282,8 @@
       "channel": "ESPN HD",
       "title": "Live: SportsCenter",
       "status": "live",
-      "start_ist": "2027-01-02 05:30 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 07:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-sportscenter-9050107cb102.png",
       "sport": "default",
       "tournament": "",
@@ -302,22 +302,22 @@
     },
     {
       "channel": "Eurosport 1",
-      "title": "Live: FIS Ski Alpin Weltcup",
+      "title": "Live: IBU Biathlon Weltcup",
       "status": "live",
-      "start_ist": "2027-01-02 05:15 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-live-fis-ski-alpin-weltcup-c0aabacf879a.png",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 07:55 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-live-ibu-biathlon-weltcup-9e8efbfcc532.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
     },
     {
       "channel": "Eurosport 1 E",
-      "title": "Live: FIS World Cup Alpine Skiing: Kranjska Gora: Men's Giant Slalom, Run 2",
+      "title": "Live: IBU World Cup Biathlon: Pokljuka: Women's Sprint",
       "status": "live",
-      "start_ist": "2027-01-02 05:15 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-e-live-fis-world-cup-alpin-d3ce1a2875f7.png",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 07:55 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-e-live-ibu-world-cup-biath-b3d119c1313f.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -326,8 +326,8 @@
       "channel": "Fanduel Racing",
       "title": "Live: Live Racing! International",
       "status": "live",
-      "start_ist": "2027-01-02 12:30 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-racing-live-live-racing-intern-0142c7277817.png",
       "sport": "motorsport",
       "tournament": "",
@@ -337,8 +337,8 @@
       "channel": "FanDuel TV",
       "title": "Live: Live Racing! International",
       "status": "live",
-      "start_ist": "2027-01-02 12:30 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 07:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-tv-live-live-racing-internatio-05a10bf431f1.png",
       "sport": "motorsport",
       "tournament": "",
@@ -1181,6 +1181,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "Magenta Sport 3 L",
+      "title": "Live: Ποδόσφαιρο: Ράγιο Βαγιεκάνο - Ατλέτικο Μαδρίτης",
+      "status": "live",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-3-l-live-1a339a2af317.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Magenta Sport 4",
       "title": "Live: Μπάσκετ: Φενέρμπαχτσε - Γαλατασαράι",
       "status": "live",
@@ -1206,8 +1217,8 @@
       "channel": "Next Level Sports HD",
       "title": "Live: Street Cricket",
       "status": "live",
-      "start_ist": "2027-01-02 04:30 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 10:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-next-level-sports-hd-live-street-crick-88d124ae12e0.png",
       "sport": "cricket",
       "tournament": "",
@@ -1258,11 +1269,22 @@
       "m3u_matched": false
     },
     {
+      "channel": "Rush Sports 2",
+      "title": "Live: La Liga",
+      "status": "live",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 08:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-laliga-rush-sports-2-live-la-liga-47569e4ec10d.png",
+      "sport": "soccer",
+      "tournament": "LALIGA",
+      "m3u_matched": false
+    },
+    {
       "channel": "Sky Racing 1",
       "title": "LIVE: Sky Racing 1 Late Night",
       "status": "live",
-      "start_ist": "2027-01-02 04:30 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 11:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-sky-racing-1-late-ni-a6496a2c86b6.png",
       "sport": "motorsport",
       "tournament": "",
@@ -1272,8 +1294,8 @@
       "channel": "Sky Racing 1.au",
       "title": "LIVE: Sky Racing 1 Late Night",
       "status": "live",
-      "start_ist": "2027-01-02 04:30 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 11:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-sky-racing-1-late-9d925e2b0bc5.png",
       "sport": "motorsport",
       "tournament": "",
@@ -1281,22 +1303,22 @@
     },
     {
       "channel": "Sky Racing 2",
-      "title": "LIVE: Sky Racing 2 Race Night",
+      "title": "LIVE: Sky Racing 2 Late Night",
       "status": "live",
-      "start_ist": "2027-01-02 12:30 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-live-sky-racing-2-race-ni-adb7a69051d1.png",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-live-sky-racing-2-late-ni-d20e335a8f0c.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 2.au",
-      "title": "LIVE: Sky Racing 2 Race Night",
+      "title": "LIVE: Sky Racing 2 Late Night",
       "status": "live",
-      "start_ist": "2027-01-02 12:30 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-race-092ef2981117.png",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 11:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-late-347fb4ee0df5.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
@@ -1424,22 +1446,22 @@
     },
     {
       "channel": "TNT Sports 2 HD",
-      "title": "Live: Men's Alpine Skiing World Cup",
+      "title": "Live: Cross Country Skiing World Cup",
       "status": "live",
-      "start_ist": "2027-01-02 05:15 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-hd-live-men-s-alpine-skii-0b2dbf610985.png",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 07:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-hd-live-cross-country-ski-9dedaeb682cd.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "TNT Sports 2.uk",
-      "title": "Live: Alpine Skiing World Cup",
+      "title": "Live: Cross Country Skiing WC",
       "status": "live",
-      "start_ist": "2027-01-02 05:15 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-uk-live-alpine-skiing-wor-5b25b0b9fbe8.png",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 07:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-uk-live-cross-country-ski-1bc1c4e577a1.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1456,23 +1478,34 @@
       "m3u_matched": false
     },
     {
+      "channel": "TNT Sports 4 HD",
+      "title": "Live: Biathlon World Cup",
+      "status": "live",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-4-hd-live-biathlon-world-cu-de7c2fd84646.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 4.uk",
+      "title": "Live: Biathlon World Cup",
+      "status": "live",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 08:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-4-uk-live-biathlon-world-cu-e918cb7d4286.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "TNT Sports 5 HD",
       "title": "Live: Ski Jumping World Cup",
       "status": "live",
       "start_ist": "2027-01-02 05:55 PM IST",
       "stop_ist": "2027-01-02 07:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-5-hd-live-ski-jumping-world-4de7b17b4e07.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 5.uk",
-      "title": "Live: Alpine Skiing World Cup: Kranjska Gora - Men's Giant Slalom",
-      "status": "live",
-      "start_ist": "2027-01-02 05:15 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-5-uk-live-alpine-skiing-wor-635e7c9cae82.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1489,12 +1522,12 @@
       "m3u_matched": false
     },
     {
-      "channel": "UK: Eurovision Sport",
-      "title": "LIVE: Pokljuka Women 4x6KM Relay",
+      "channel": "TNT Sports 8.uk",
+      "title": "Live: Biathlon World Cup",
       "status": "live",
-      "start_ist": "2027-01-02 04:30 PM IST",
-      "stop_ist": "2027-01-02 06:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-uk-eurovision-sport-live-pokljuka-wome-5a6c3c2ecda0.png",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 07:55 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-8-uk-live-biathlon-world-cu-b10621d2dec0.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -1632,6 +1665,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "WEAC-CD",
+      "title": "Live: Saturday Sports Countdown (WAXC)",
+      "status": "live",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-weac-cd-live-saturday-sports-countdown-0eb7cd8ce1b0.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "WJMY-CD",
       "title": "Live: Fútbol Premier League",
       "status": "live",
@@ -1717,6 +1761,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-wohz-cd-live-f-tbol-premier-league-2ed15b5589df.png",
       "sport": "soccer",
       "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "WOTM-LD",
+      "title": "Live: Saturday Sports Countdown (WAXC)",
+      "status": "live",
+      "start_ist": "2027-01-02 06:30 PM IST",
+      "stop_ist": "2027-01-02 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wotm-ld-live-saturday-sports-countdown-52cab73790e2.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
