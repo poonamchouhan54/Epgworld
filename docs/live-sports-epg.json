@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 08:55:59 PM IST",
+  "checkedAt_ist": "2027-01-02 09:01:07 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 194,
+  "liveChannelsCount": 189,
   "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 188,
+      "liveCount": 183,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 115"
+      "error": "not well-formed (invalid token): line 9, column 121"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 114,
+      "liveCount": 115,
       "error": null
     }
   ],
@@ -106,8 +106,8 @@
       "channel": "[ESPN3] ESPN3",
       "title": "Live: Rugby Top 14 de Francia",
       "status": "live",
-      "start_ist": "2027-01-02 06:50 PM IST",
-      "stop_ist": "2027-01-02 09:00 PM IST",
+      "start_ist": "2027-01-02 09:00 PM IST",
+      "stop_ist": "2027-01-02 10:55 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-football-espn3-espn3-live-rugby-top-14-de-franc-5bd8e356c9da.png",
       "sport": "football",
       "tournament": "",
@@ -115,22 +115,22 @@
     },
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Breaking Weapons Freestyle",
+      "title": "Live: Judo for the World",
       "status": "live",
-      "start_ist": "2027-01-02 08:30 PM IST",
-      "stop_ist": "2027-01-02 09:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-breaking-wea-9c5870e9edac.png",
+      "start_ist": "2027-01-02 09:00 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-judo-for-the-ea3fd2afa2b7.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: Breaking Weapons Freestyle",
+      "title": "Live: Judo for the World",
       "status": "live",
-      "start_ist": "2027-01-02 08:30 PM IST",
-      "stop_ist": "2027-01-02 09:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-breaking--bc114605d9fc.png",
+      "start_ist": "2027-01-02 09:00 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-judo-for--f67832945710.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -456,55 +456,11 @@
     },
     {
       "channel": "FanDuel TV",
-      "title": "Live: Live Racing! International",
+      "title": "Live: Live Racing! East Coast",
       "status": "live",
-      "start_ist": "2027-01-02 07:30 PM IST",
-      "stop_ist": "2027-01-02 09:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-tv-live-live-racing-internatio-05a10bf431f1.png",
-      "sport": "motorsport",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Fox Sports 506",
-      "title": "LIVE: Championship League of Snooker - Day 3 Day Session",
-      "status": "live",
-      "start_ist": "2027-01-02 04:30 PM IST",
-      "stop_ist": "2027-01-02 09:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-fox-sports-506-live-championship-leagu-63bf26309ad8.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "ITV Meridian South East HD",
-      "title": "Live: ITV Racing Live",
-      "status": "live",
-      "start_ist": "2027-01-02 06:15 PM IST",
-      "stop_ist": "2027-01-02 09:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv-meridian-south-east-hd-live-itv-ra-f7da972b8b80.png",
-      "sport": "motorsport",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "ITV1",
-      "title": "Live: ITV Racing Live",
-      "status": "live",
-      "start_ist": "2027-01-02 06:15 PM IST",
-      "stop_ist": "2027-01-02 09:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv1-live-itv-racing-live-5dabf0de7c28.png",
-      "sport": "motorsport",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "ITV1 (London)",
-      "title": "Live: ITV Racing Live",
-      "status": "live",
-      "start_ist": "2027-01-02 06:15 PM IST",
-      "stop_ist": "2027-01-02 09:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv1-london-live-itv-racing-live-fc8c8a39afb6.png",
+      "start_ist": "2027-01-02 09:00 PM IST",
+      "stop_ist": "2027-01-03 01:30 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-tv-live-live-racing-east-coast-8dc44eae1630.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
@@ -1610,6 +1566,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "SportsNet Pittsburgh HD",
+      "title": "Live: Mountaineer GameDay",
+      "status": "live",
+      "start_ist": "2027-01-02 09:00 PM IST",
+      "stop_ist": "2027-01-02 09:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sportsnet-pittsburgh-hd-live-mountaine-fa359f053136.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "SportsNet Pittsburgh Plus",
       "title": "Live: VSiN Football Tailgate Show",
       "status": "live",
@@ -1720,17 +1687,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "TNT Sports 3 HD",
-      "title": "Live: Cyclocross",
-      "status": "live",
-      "start_ist": "2027-01-02 07:30 PM IST",
-      "stop_ist": "2027-01-02 09:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-hd-live-cyclocross-ea50964c27fe.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "TNT Sports Ultimate HD",
       "title": "Live: The Gallagher PREM",
       "status": "live",
@@ -1760,17 +1716,6 @@
       "stop_ist": "2027-01-02 10:35 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-truesport-4-th-live-gallagher-premiers-9991d9d08b50.png",
       "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Ulster TV",
-      "title": "Live: ITV Racing Live",
-      "status": "live",
-      "start_ist": "2027-01-02 06:15 PM IST",
-      "stop_ist": "2027-01-02 09:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-ulster-tv-live-itv-racing-live-7bbccb56cd96.png",
-      "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
