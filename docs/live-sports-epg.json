@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 04:45:56 PM IST",
+  "checkedAt_ist": "2027-01-02 04:50:49 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 28,
+  "liveChannelsCount": 30,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 25,
+      "liveCount": 27,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 115"
+      "error": "not well-formed (invalid token): line 9, column 109"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -69,6 +69,17 @@
     }
   ],
   "channels": [
+    {
+      "channel": "[ESP2LS] ESPN 2",
+      "title": "Live: Fútbol Serie A",
+      "status": "live",
+      "start_ist": "2027-01-02 04:50 PM IST",
+      "stop_ist": "2027-01-02 06:55 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-esp2ls-espn-2-live-f-tbol-serie-a-5f186612b7a2.png",
+      "sport": "soccer",
+      "tournament": "SERIE A",
+      "m3u_matched": false
+    },
     {
       "channel": "[FIGHTNO] Fight Sports",
       "title": "Live: Mega Fights",
@@ -111,6 +122,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-svt1hd-svt1-hd-live-ibu-skidskytte-v-r-a82a40994ee4.png",
       "sport": "default",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[TV4FOSV] TV4 Fotboll",
+      "title": "Live: Fotboll: Italienska Serie A",
+      "status": "live",
+      "start_ist": "2027-01-02 04:50 PM IST",
+      "stop_ist": "2027-01-02 07:20 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-tv4fosv-tv4-fotboll-live-fotboll-itali-97cb166ae1aa.png",
+      "sport": "soccer",
+      "tournament": "SERIE A",
       "m3u_matched": false
     },
     {
@@ -368,11 +390,11 @@
     },
     {
       "channel": "Willow Cricket HD",
-      "title": "Live: Cricket Preview",
+      "title": "Live: Cricket Review",
       "status": "live",
-      "start_ist": "2027-01-02 01:30 PM IST",
-      "stop_ist": "2027-01-02 04:50 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-willow-cricket-hd-live-cricket-preview-98c5be134311.png",
+      "start_ist": "2027-01-02 04:50 PM IST",
+      "stop_ist": "2027-01-02 05:20 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-willow-cricket-hd-live-cricket-review-68716506bf4a.png",
       "sport": "cricket",
       "tournament": "",
       "m3u_matched": false
