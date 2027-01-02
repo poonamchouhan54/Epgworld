@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 06:55:38 PM IST",
+  "checkedAt_ist": "2027-01-02 07:01:09 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 180,
+  "liveChannelsCount": 176,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 173,
+      "liveCount": 170,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 7,
+      "liveCount": 6,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 122"
+      "error": "not well-formed (invalid token): line 9, column 130"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 118,
+      "liveCount": 117,
       "error": null
     }
   ],
@@ -191,6 +191,39 @@
       "m3u_matched": false
     },
     {
+      "channel": "[TV4HD] TV4 HD",
+      "title": "Live: Hockeylördag",
+      "status": "live",
+      "start_ist": "2027-01-02 07:00 PM IST",
+      "stop_ist": "2027-01-02 10:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tv4hd-tv4-hd-live-hockeyl-rdag-7f387cc68513.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[TV4HOSV] TV4 Hockey",
+      "title": "Live: Hockeylördag: Studio",
+      "status": "live",
+      "start_ist": "2027-01-02 07:00 PM IST",
+      "stop_ist": "2027-01-02 07:35 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-hockey-tv4hosv-tv4-hockey-live-hockeyl-rdag-s-492f4ea914a3.png",
+      "sport": "hockey",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[TV6HD] TV6 HD",
+      "title": "Live: V75 Direkt",
+      "status": "live",
+      "start_ist": "2027-01-02 07:00 PM IST",
+      "stop_ist": "2027-01-02 10:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tv6hd-tv6-hd-live-v75-direkt-da2da877c0a9.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "[USA] USA Network",
       "title": "Live: Premier League Soccer",
       "status": "live",
@@ -202,17 +235,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "CBS Sports Golazo Network",
-      "title": "Live: Italian Serie A Soccer",
-      "status": "live",
-      "start_ist": "2027-01-02 05:00 PM IST",
-      "stop_ist": "2027-01-02 07:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-cbs-sports-golazo-network-live-italian-370d8fd91216.png",
-      "sport": "soccer",
-      "tournament": "SERIE A",
-      "m3u_matched": false
-    },
-    {
       "channel": "CBS Sports Network HD",
       "title": "Live: Scottish Premier League Soccer",
       "status": "live",
@@ -221,17 +243,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-cbs-sports-network-hd-live-scottish-pr-35ae5e719589.png",
       "sport": "soccer",
       "tournament": "EPL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "COSMOTE Sport 1 HD",
-      "title": "Live: Ποδόσφαιρο: Κάλιαρι - Τζένοα",
-      "status": "live",
-      "start_ist": "2027-01-02 05:00 PM IST",
-      "stop_ist": "2027-01-02 07:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-1-hd-live-5e800cfa1f54.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -309,17 +320,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-sportscenter-9050107cb102.png",
       "sport": "default",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "ESPN2 Caribbean",
-      "title": "Live: Italian Serie A Soccer",
-      "status": "live",
-      "start_ist": "2027-01-02 04:55 PM IST",
-      "stop_ist": "2027-01-02 07:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-espn2-caribbean-live-italian-serie-a-s-a26d25cb2843.png",
-      "sport": "soccer",
-      "tournament": "SERIE A",
       "m3u_matched": false
     },
     {
@@ -1181,17 +1181,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "Magenta Sport 1",
-      "title": "Live: Ποδόσφαιρο: Κάλιαρι - Τζένοα",
-      "status": "live",
-      "start_ist": "2027-01-02 05:00 PM IST",
-      "stop_ist": "2027-01-02 07:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-1-live-0c5f80f0a468.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Magenta Sport 3",
       "title": "Live: Ποδόσφαιρο: Νταντί - Νταντί Γιουνάιτεντ",
       "status": "live",
@@ -1244,17 +1233,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-next-level-sports-hd-live-street-crick-88d124ae12e0.png",
       "sport": "cricket",
       "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "NFL Network",
-      "title": "Live: Αμερικάνικο Ποδόσφαιρο: Μπάλτιμορ Ρέιβενς - Σινσινάτι Μπένγκαλς",
-      "status": "live",
-      "start_ist": "2027-01-02 04:30 PM IST",
-      "stop_ist": "2027-01-02 07:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-live-25e95ab210df.png",
-      "sport": "football",
-      "tournament": "NFL",
       "m3u_matched": false
     },
     {
@@ -1522,28 +1500,6 @@
       "m3u_matched": false
     },
     {
-      "channel": "TNT Sports 5 HD",
-      "title": "Live: Ski Jumping World Cup",
-      "status": "live",
-      "start_ist": "2027-01-02 05:55 PM IST",
-      "stop_ist": "2027-01-02 07:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-5-hd-live-ski-jumping-world-4de7b17b4e07.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 5.uk",
-      "title": "Live: Ski Jumping Four Hills: Innsbruck - Women's HS 128",
-      "status": "live",
-      "start_ist": "2027-01-02 05:55 PM IST",
-      "stop_ist": "2027-01-02 07:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-5-uk-live-ski-jumping-four--deba4e6f03d7.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "TNT Sports 6 HD",
       "title": "Live: Cross Country Skiing World Cup",
       "status": "live",
@@ -1600,13 +1556,13 @@
     },
     {
       "channel": "UNIVERSO HD",
-      "title": "Live: Fútbol Serie A",
+      "title": "Live: Fútbol estelar",
       "status": "live",
-      "start_ist": "2027-01-02 04:55 PM IST",
-      "stop_ist": "2027-01-02 07:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-universo-hd-live-f-tbol-serie-a-e165ca0a6da0.png",
-      "sport": "soccer",
-      "tournament": "SERIE A",
+      "start_ist": "2027-01-02 07:00 PM IST",
+      "stop_ist": "2027-01-02 07:25 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-universo-hd-live-f-tbol-estelar-7ca8857d5bde.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
