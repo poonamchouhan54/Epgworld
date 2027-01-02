@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 10:31:17 AM IST",
+  "checkedAt_ist": "2027-01-02 10:35:40 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 76,
+  "liveChannelsCount": 75,
   "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 73,
+      "liveCount": 72,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 41,
+      "liveCount": 40,
       "error": null
     }
   ],
@@ -593,17 +593,6 @@
       "start_ist": "2027-01-02 10:30 AM IST",
       "stop_ist": "2027-01-02 11:00 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kjzz-dt-live-utah-jazz-postgame-6eb1680f276c.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "KMID-DT",
-      "title": "Live: Basin Gridiron",
-      "status": "live",
-      "start_ist": "2027-01-02 10:05 AM IST",
-      "stop_ist": "2027-01-02 10:35 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kmid-dt-live-basin-gridiron-b378e5cd7d26.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
