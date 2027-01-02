@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 06:46:08 PM IST",
+  "checkedAt_ist": "2027-01-02 06:50:48 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 179,
+  "liveChannelsCount": 180,
   "m3uMatchedCount": 4,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 172,
+      "liveCount": 173,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 139"
+      "error": "not well-formed (invalid token): line 9, column 131"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -100,6 +100,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-esp2ls-espn-2-live-f-tbol-serie-a-5f186612b7a2.png",
       "sport": "soccer",
       "tournament": "SERIE A",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[ESPN3] ESPN3",
+      "title": "Live: Rugby Top 14 de Francia",
+      "status": "live",
+      "start_ist": "2027-01-02 06:50 PM IST",
+      "stop_ist": "2027-01-02 09:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-football-espn3-espn3-live-rugby-top-14-de-franc-5bd8e356c9da.png",
+      "sport": "football",
+      "tournament": "",
       "m3u_matched": false
     },
     {
