@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 05:46:02 PM IST",
+  "checkedAt_ist": "2027-01-02 05:50:50 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 150,
-  "m3uMatchedCount": 2,
+  "liveChannelsCount": 153,
+  "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 146,
+      "liveCount": 149,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 123"
+      "error": "not well-formed (invalid token): line 9, column 140"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -78,6 +78,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-atglive-atg-live-live-v75-56cec5f0ab36.png",
       "sport": "default",
       "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[EPN2HAA] ESPN2 Argentina",
+      "title": "Live: Fútbol Premier League",
+      "status": "live",
+      "start_ist": "2027-01-02 05:50 PM IST",
+      "stop_ist": "2027-01-02 07:55 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-epn2haa-espn2-argentina-live-f-tbol-pr-1be8700f83cc.png",
+      "sport": "soccer",
+      "tournament": "EPL",
       "m3u_matched": false
     },
     {
@@ -178,6 +189,17 @@
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
+    },
+    {
+      "channel": "ESPN 2",
+      "title": "Live: Fútbol Premier League",
+      "status": "live",
+      "start_ist": "2027-01-02 05:50 PM IST",
+      "stop_ist": "2027-01-02 07:55 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-espn-2-live-f-tbol-premier-league-55bcc7ac723e.png",
+      "sport": "soccer",
+      "tournament": "EPL",
+      "m3u_matched": true
     },
     {
       "channel": "ESPN HD",
@@ -1133,6 +1155,17 @@
       "stop_ist": "2027-01-02 06:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-race-092ef2981117.png",
       "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sport UHD",
+      "title": "Live: PL",
+      "status": "live",
+      "start_ist": "2027-01-02 05:50 PM IST",
+      "stop_ist": "2027-01-02 08:20 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sport-uhd-live-pl-39c032106e36.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
