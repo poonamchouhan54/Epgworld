@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 04:55:41 PM IST",
+  "checkedAt_ist": "2027-01-02 05:01:21 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 31,
+  "liveChannelsCount": 41,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 28,
+      "liveCount": 38,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 109"
+      "error": "not well-formed (invalid token): line 9, column 118"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 5,
+      "liveCount": 6,
       "error": null
     }
   ],
@@ -136,6 +136,39 @@
       "m3u_matched": false
     },
     {
+      "channel": "CBS Sports Golazo Network",
+      "title": "Live: Italian Serie A Soccer",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 PM IST",
+      "stop_ist": "2027-01-02 07:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-cbs-sports-golazo-network-live-italian-370d8fd91216.png",
+      "sport": "soccer",
+      "tournament": "SERIE A",
+      "m3u_matched": false
+    },
+    {
+      "channel": "COSMOTE Sport 1 HD",
+      "title": "Live: Ποδόσφαιρο: Κάλιαρι - Τζένοα",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 PM IST",
+      "stop_ist": "2027-01-02 07:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-cosmote-sport-1-hd-live-5e800cfa1f54.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "EQUtv",
+      "title": "Live: EQUTV mattina",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 PM IST",
+      "stop_ist": "2027-01-02 05:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-equtv-live-equtv-mattina-4a0e357b6e51.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "ESPN2 Caribbean",
       "title": "Live: Italian Serie A Soccer",
       "status": "live",
@@ -203,11 +236,11 @@
     },
     {
       "channel": "Fox Cricket",
-      "title": "LIVE: BBL - Thunder v Scorchers",
+      "title": "LIVE: BBL - Big Bash League 2026-27",
       "status": "live",
-      "start_ist": "2027-01-02 01:45 PM IST",
-      "stop_ist": "2027-01-02 05:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-fox-cricket-live-bbl-thunder-v-scorche-caa02f2c675a.png",
+      "start_ist": "2027-01-02 05:00 PM IST",
+      "stop_ist": "2027-01-02 05:20 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-fox-cricket-live-bbl-big-bash-league-2-e3fe19a511f0.png",
       "sport": "cricket",
       "tournament": "BBL",
       "m3u_matched": false
@@ -224,13 +257,13 @@
       "m3u_matched": false
     },
     {
-      "channel": "ITV4 +1",
-      "title": "Live: ITV Racing",
+      "channel": "Magenta Sport 1",
+      "title": "Live: Ποδόσφαιρο: Κάλιαρι - Τζένοα",
       "status": "live",
-      "start_ist": "2027-01-02 04:00 PM IST",
-      "stop_ist": "2027-01-02 05:00 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv4-1-live-itv-racing-245b603d13a1.png",
-      "sport": "motorsport",
+      "start_ist": "2027-01-02 05:00 PM IST",
+      "stop_ist": "2027-01-02 07:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-magenta-sport-1-live-0c5f80f0a468.png",
+      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
@@ -254,6 +287,28 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nfl-nfl-network-live-25e95ab210df.png",
       "sport": "football",
       "tournament": "NFL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Novasports Premier League HD",
+      "title": "Live: Premier League Kick-off",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 PM IST",
+      "stop_ist": "2027-01-02 06:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-epl-novasports-premier-league-hd-live-prem-1c9558eb245f.png",
+      "sport": "soccer",
+      "tournament": "EPL",
+      "m3u_matched": false
+    },
+    {
+      "channel": "NPO 3 HD",
+      "title": "Live: NOS Sport: NK Shorttrack",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 PM IST",
+      "stop_ist": "2027-01-02 05:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-npo-3-hd-live-nos-sport-nk-shorttrack-b210126fe214.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -323,6 +378,50 @@
       "m3u_matched": false
     },
     {
+      "channel": "Sky Sports Football",
+      "title": "Live: Scottish Premiership Football",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 PM IST",
+      "stop_ist": "2027-01-02 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-football-live-scottish-prem-c897756dabe6.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports Football HD",
+      "title": "Live: Scottish Premiership Football",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 PM IST",
+      "stop_ist": "2027-01-02 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-football-hd-live-scottish-p-df9573ae487b.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports Main Event",
+      "title": "Live: Scottish Premiership Football",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 PM IST",
+      "stop_ist": "2027-01-02 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-live-scottish-pr-94d1ccd7f24a.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "Sky Sports Main Event HD",
+      "title": "Live: Scottish Premiership Football",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 PM IST",
+      "stop_ist": "2027-01-02 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-main-event-hd-live-scottish-171f696e8f0b.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "Sky Sports Racing HD",
       "title": "Live: Raceday",
       "status": "live",
@@ -332,6 +431,17 @@
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": true
+    },
+    {
+      "channel": "Sky Sports Ultra HD 1",
+      "title": "Live: Scottish Premiership Football",
+      "status": "live",
+      "start_ist": "2027-01-02 05:00 PM IST",
+      "stop_ist": "2027-01-02 08:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sky-sports-ultra-hd-1-live-scottish-pr-4926086feef5.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
     },
     {
       "channel": "Tennis Channel HD",
