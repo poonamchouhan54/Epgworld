@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 09:31:29 AM IST",
+  "checkedAt_ist": "2027-01-02 09:35:40 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 96,
+  "liveChannelsCount": 98,
   "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 93,
+      "liveCount": 95,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 136"
+      "error": "not well-formed (invalid token): line 9, column 142"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -1077,6 +1077,28 @@
       "start_ist": "2027-01-02 08:35 AM IST",
       "stop_ist": "2027-01-02 12:10 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-tvnz-duke-live-super-smash-men-s-crick-e9051e87518b.png",
+      "sport": "cricket",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TVNZ DUKE +1",
+      "title": "Live: Super Smash Men's Cricket",
+      "status": "live",
+      "start_ist": "2027-01-02 09:35 AM IST",
+      "stop_ist": "2027-01-02 01:10 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-tvnz-duke-1-live-super-smash-men-s-cri-fdc9b58e2536.png",
+      "sport": "cricket",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TVNZ DUKE+1 (NZ)",
+      "title": "Live: Super Smash Men's Cricket",
+      "status": "live",
+      "start_ist": "2027-01-02 09:35 AM IST",
+      "stop_ist": "2027-01-02 01:10 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-tvnz-duke-1-nz-live-super-smash-men-s--40bdc8654323.png",
       "sport": "cricket",
       "tournament": "",
       "m3u_matched": false
