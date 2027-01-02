@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 03:10:49 PM IST",
+  "checkedAt_ist": "2027-01-02 03:15:50 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 31,
+  "liveChannelsCount": 30,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 23,
+      "liveCount": 22,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 134"
+      "error": "not well-formed (invalid token): line 9, column 137"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -186,17 +186,6 @@
       "start_ist": "2027-01-02 03:00 PM IST",
       "stop_ist": "2027-01-02 04:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv4-live-itv-racing-b976858bc0c6.png",
-      "sport": "motorsport",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Racing.com",
-      "title": "LIVE: Racing Live - Saturday",
-      "status": "live",
-      "start_ist": "2027-01-02 12:30 PM IST",
-      "stop_ist": "2027-01-02 03:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-racing-com-live-racing-live-saturday-512124d228bb.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
