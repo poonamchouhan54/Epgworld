@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-02 06:05:38 PM IST",
+  "checkedAt_ist": "2027-01-02 06:10:46 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 134"
+      "error": "not well-formed (invalid token): line 9, column 142"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -100,6 +100,17 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-seriea-esp2ls-espn-2-live-f-tbol-serie-a-5f186612b7a2.png",
       "sport": "soccer",
       "tournament": "SERIE A",
+      "m3u_matched": false
+    },
+    {
+      "channel": "[EURSP2H] Eurosport 2 HD",
+      "title": "Live: Cyclo-cross Superprestige",
+      "status": "live",
+      "start_ist": "2027-01-02 06:10 PM IST",
+      "stop_ist": "2027-01-02 07:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eursp2h-eurosport-2-hd-live-cyclo-cros-c29f4625e00d.png",
+      "sport": "default",
+      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -1342,17 +1353,6 @@
       "stop_ist": "2027-01-02 08:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-tennis-tennis-channel-hd-live-2027-united-cup-0900c31868d8.png",
       "sport": "tennis",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TF1 HD",
-      "title": "Live: Le journal de 13h",
-      "status": "live",
-      "start_ist": "2027-01-02 05:30 PM IST",
-      "stop_ist": "2027-01-02 06:10 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tf1-hd-live-le-journal-de-13h-e17f07e95f94.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
