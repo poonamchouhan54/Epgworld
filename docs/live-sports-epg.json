@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 10:05:37 AM IST",
+  "checkedAt_ist": "2027-01-02 10:10:49 AM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 96,
+  "liveChannelsCount": 95,
   "m3uMatchedCount": 6,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 93,
+      "liveCount": 92,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 118"
+      "error": "not well-formed (invalid token): line 9, column 137"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -64,7 +64,7 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 58,
+      "liveCount": 57,
       "error": null
     }
   ],
@@ -111,17 +111,6 @@
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-nhl-vspovis-v-sport-vinter-live-ishockey-n-72aa54cc4808.png",
       "sport": "hockey",
       "tournament": "NHL",
-      "m3u_matched": false
-    },
-    {
-      "channel": "ACC Network",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
-      "status": "live",
-      "start_ist": "2027-01-02 06:40 AM IST",
-      "stop_ist": "2027-01-02 10:10 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-acc-network-live-cfp-quarterfinal-at-t-62d544d5249d.png",
-      "sport": "default",
-      "tournament": "",
       "m3u_matched": false
     },
     {
@@ -172,8 +161,8 @@
       "channel": "ESPN",
       "title": "Live: College Football",
       "status": "live",
-      "start_ist": "2027-01-02 06:40 AM IST",
-      "stop_ist": "2027-01-02 10:10 AM IST",
+      "start_ist": "2027-01-02 10:10 AM IST",
+      "stop_ist": "2027-01-02 10:20 AM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-live-college-football-958c27505159.png",
       "sport": "football",
       "tournament": "COLLEGE FB",
@@ -181,13 +170,13 @@
     },
     {
       "channel": "ESPN Caribbean",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: College Football Playoff Postgame",
       "status": "live",
-      "start_ist": "2027-01-02 06:40 AM IST",
-      "stop_ist": "2027-01-02 10:10 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-caribbean-live-cfp-quarterfinal-a-5dbd6d1aa882.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 10:10 AM IST",
+      "stop_ist": "2027-01-02 10:20 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-caribbean-live-college-football-p-ad7a9980444e.png",
+      "sport": "football",
+      "tournament": "COLLEGE FB",
       "m3u_matched": false
     },
     {
@@ -203,13 +192,13 @@
     },
     {
       "channel": "ESPN HD",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: College Football Playoff Postgame",
       "status": "live",
-      "start_ist": "2027-01-02 06:40 AM IST",
-      "stop_ist": "2027-01-02 10:10 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn-hd-live-cfp-quarterfinal-at-the-r-412411d43ebf.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 10:10 AM IST",
+      "stop_ist": "2027-01-02 10:20 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn-hd-live-college-football-playoff--84f70488ac5d.png",
+      "sport": "football",
+      "tournament": "COLLEGE FB",
       "m3u_matched": false
     },
     {
@@ -236,35 +225,35 @@
     },
     {
       "channel": "ESPN2 Caribbean",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: College Football Playoff Postgame",
       "status": "live",
-      "start_ist": "2027-01-02 06:40 AM IST",
-      "stop_ist": "2027-01-02 10:10 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-caribbean-live-cfp-quarterfinal--43715b55aaa7.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 10:10 AM IST",
+      "stop_ist": "2027-01-02 10:20 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn2-caribbean-live-college-football--4388feb59a77.png",
+      "sport": "football",
+      "tournament": "COLLEGE FB",
       "m3u_matched": false
     },
     {
       "channel": "ESPN2 HD",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: College Football Playoff Postgame",
       "status": "live",
-      "start_ist": "2027-01-02 06:40 AM IST",
-      "stop_ist": "2027-01-02 10:10 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espn2-hd-live-cfp-quarterfinal-at-the--775940edb447.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 10:10 AM IST",
+      "stop_ist": "2027-01-02 10:20 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espn2-hd-live-college-football-playoff-36dc789bfb03.png",
+      "sport": "football",
+      "tournament": "COLLEGE FB",
       "m3u_matched": false
     },
     {
       "channel": "ESPNU HD",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: College Football Playoff Postgame",
       "status": "live",
-      "start_ist": "2027-01-02 06:40 AM IST",
-      "stop_ist": "2027-01-02 10:10 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-espnu-hd-live-cfp-quarterfinal-at-the--6cbacd1770cf.png",
-      "sport": "default",
-      "tournament": "",
+      "start_ist": "2027-01-02 10:10 AM IST",
+      "stop_ist": "2027-01-02 10:20 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-ncaaf-espnu-hd-live-college-football-playoff-8494bbfd948b.png",
+      "sport": "football",
+      "tournament": "COLLEGE FB",
       "m3u_matched": false
     },
     {
@@ -819,11 +808,11 @@
     },
     {
       "channel": "SEC Network HD",
-      "title": "Live: CFP Quarterfinal at the Rose Bowl",
+      "title": "Live: SEC Football Final",
       "status": "live",
-      "start_ist": "2027-01-02 06:40 AM IST",
-      "stop_ist": "2027-01-02 10:10 AM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sec-network-hd-live-cfp-quarterfinal-a-5e977b1db607.png",
+      "start_ist": "2027-01-02 10:10 AM IST",
+      "stop_ist": "2027-01-02 11:10 AM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-sec-network-hd-live-sec-football-final-781a5ad5732a.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
