@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 01:40:45 PM IST",
+  "checkedAt_ist": "2027-01-02 01:45:48 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 19,
+  "liveChannelsCount": 20,
   "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,7 +16,7 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 16,
+      "liveCount": 17,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 139"
+      "error": "not well-formed (invalid token): line 9, column 122"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -137,11 +137,11 @@
     },
     {
       "channel": "Fox Cricket",
-      "title": "LIVE: BBL - B4 the Bash",
+      "title": "LIVE: BBL - Thunder v Scorchers",
       "status": "live",
-      "start_ist": "2027-01-02 01:15 PM IST",
-      "stop_ist": "2027-01-02 01:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-fox-cricket-live-bbl-b4-the-bash-0bad3ac592ee.png",
+      "start_ist": "2027-01-02 01:45 PM IST",
+      "stop_ist": "2027-01-02 05:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-bbl-fox-cricket-live-bbl-thunder-v-scorche-caa02f2c675a.png",
       "sport": "cricket",
       "tournament": "BBL",
       "m3u_matched": false
@@ -252,6 +252,17 @@
       "start_ist": "2027-01-02 12:30 PM IST",
       "stop_ist": "2027-01-02 02:30 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-uk-live-wsw-women-v-adela-2e7a7ff41c13.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "UK: Eurovision Sport",
+      "title": "LIVE: Pokljuka Men 4x7,5KM Relay",
+      "status": "live",
+      "start_ist": "2027-01-02 01:45 PM IST",
+      "stop_ist": "2027-01-02 03:45 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-uk-eurovision-sport-live-pokljuka-men--e99a02c563de.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
