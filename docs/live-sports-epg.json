@@ -1,10 +1,10 @@
 {
-  "checkedAt_ist": "2027-01-02 12:25:36 PM IST",
+  "checkedAt_ist": "2027-01-02 12:31:20 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 33,
-  "m3uMatchedCount": 6,
+  "liveChannelsCount": 28,
+  "m3uMatchedCount": 2,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
     {
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 29,
+      "liveCount": 23,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 4,
+      "liveCount": 5,
       "error": null
     },
     {
@@ -35,12 +35,12 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 131"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
       "status": "ok",
-      "liveCount": 1,
+      "liveCount": 0,
       "error": null
     },
     {
@@ -64,29 +64,29 @@
     {
       "url": "https://vcicio.github.io/US-EPG/merged_epg.xml.gz",
       "status": "ok",
-      "liveCount": 4,
+      "liveCount": 8,
       "error": null
     }
   ],
   "channels": [
     {
       "channel": "[FIGHTNO] Fight Sports",
-      "title": "Live: Mega Fights",
+      "title": "Live: Fight Quest",
       "status": "live",
-      "start_ist": "2027-01-02 10:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-mega-fights-4036dcacebac.png",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 01:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-fightno-fight-sports-live-fight-quest-8b45343eb14b.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "[FIGSAHD] Fight Sports HD",
-      "title": "Live: World Class Championship Boxing",
+      "title": "Live: Fight Quest",
       "status": "live",
-      "start_ist": "2027-01-02 10:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-world-cla-f085bb59ad66.png",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 01:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-boxing-figsahd-fight-sports-hd-live-fight-que-b4c41f12aea0.png",
       "sport": "boxing",
       "tournament": "",
       "m3u_matched": false
@@ -126,33 +126,88 @@
     },
     {
       "channel": "Fanduel Racing",
-      "title": "Live: Live Racing! Night Cap",
+      "title": "Live: Live Racing! International",
       "status": "live",
-      "start_ist": "2027-01-02 07:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-racing-live-live-racing-night--308f8e664cac.png",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-racing-live-live-racing-intern-0142c7277817.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "FanDuel TV",
-      "title": "Live: Live Racing! Night Cap",
+      "title": "Live: Live Racing! International",
       "status": "live",
-      "start_ist": "2027-01-02 07:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-tv-live-live-racing-night-cap-e3c58ba990a7.png",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-fanduel-tv-live-live-racing-internatio-05a10bf431f1.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "KSWB-DT",
-      "title": "Live: FOX 5 Sports Final",
+      "channel": "K40IT-D",
+      "title": "Live: Friday Night Rivals",
       "status": "live",
-      "start_ist": "2027-01-02 12:15 PM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kswb-dt-live-fox-5-sports-final-75b17da47d6a.png",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 01:05 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k40it-d-live-friday-night-rivals-511267f1f38c.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "K46IP-D",
+      "title": "Live: Friday Night Rivals",
+      "status": "live",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 01:05 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-k46ip-d-live-friday-night-rivals-178ad74e93d1.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KCBY-DT",
+      "title": "Live: Friday Night Rivals",
+      "status": "live",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 01:05 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kcby-dt-live-friday-night-rivals-842c3071ab64.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KPIC-DT",
+      "title": "Live: Friday Night Rivals",
+      "status": "live",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 01:05 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kpic-dt-live-friday-night-rivals-e3a3e9a69eca.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KPIC-LD",
+      "title": "Live: Friday Night Rivals",
+      "status": "live",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 01:05 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kpic-ld-live-friday-night-rivals-86895e422011.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "KVAL-DT",
+      "title": "Live: Friday Night Rivals",
+      "status": "live",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 01:05 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-kval-dt-live-friday-night-rivals-ddb3cc96fcec.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -161,86 +216,53 @@
       "channel": "Racing.com",
       "title": "LIVE: Racing Live - Saturday",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 03:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-racing-com-live-racing-live-saturday-512124d228bb.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "RDS2",
-      "title": "Live: Sports 30",
-      "status": "live",
-      "start_ist": "2027-01-02 12:00 PM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-live-sports-30-da8a4d03eaa9.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "RDS2 HD",
-      "title": "Live: Sports 30",
-      "status": "live",
-      "start_ist": "2027-01-02 12:00 PM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-rds2-hd-live-sports-30-949d2a4d1c6c.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "Réseau des Sports Info",
-      "title": "Live: Sports 30",
-      "status": "live",
-      "start_ist": "2027-01-02 12:00 PM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-r-seau-des-sports-info-live-sports-30-27a19dcfb531.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
       "channel": "Sky Racing 1",
-      "title": "LIVE: Race Day Saturday",
+      "title": "LIVE: Sky Racing 1 Race Night",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-race-day-saturday-4b28d6e19f61.png",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 04:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-live-sky-racing-1-race-ni-41f5242804f6.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 1.au",
-      "title": "LIVE: Race Day Saturday",
+      "title": "LIVE: Sky Racing 1 Race Night",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-race-day-saturday-ab6388c797f2.png",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 04:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-1-au-live-sky-racing-1-race-532cd8c800da.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 2",
-      "title": "LIVE: Sky Racing 2 Race Day",
+      "title": "LIVE: Sky Racing 2 Race Night",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-live-sky-racing-2-race-da-1ebe1dd10a15.png",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-live-sky-racing-2-race-ni-adb7a69051d1.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
     },
     {
       "channel": "Sky Racing 2.au",
-      "title": "LIVE: Sky Racing 2 Race Day",
+      "title": "LIVE: Sky Racing 2 Race Night",
       "status": "live",
-      "start_ist": "2027-01-02 06:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-race-61d2082befb0.png",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 06:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-sky-racing-2-au-live-sky-racing-2-race-092ef2981117.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
@@ -323,89 +345,23 @@
       "m3u_matched": false
     },
     {
-      "channel": "TSN 1",
-      "title": "Live: SportsCentre",
+      "channel": "TNT Sports 3 HD",
+      "title": "Live: A-League Women",
       "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-1-live-sportscentre-fe807c2f6a36.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 3",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-live-sportscentre-20681c67bf1f.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 3 HD",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-3-hd-live-sportscentre-4ccc3c197f36.png",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 02:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-hd-live-a-league-women-575fd1557a02.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
     },
     {
-      "channel": "TSN 4",
-      "title": "Live: SportsCentre",
+      "channel": "TNT Sports 3.uk",
+      "title": "Live: WSW Women v Adelaide U Women",
       "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-live-sportscentre-f016f4a560ae.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 4 HD",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-4-hd-live-sportscentre-6a7e1e1dfec7.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TSN 5",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-5-live-sportscentre-cef1bfc043e7.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": true
-    },
-    {
-      "channel": "TSN 5 HD",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-5-hd-live-sportscentre-d5cba5dfa319.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TSN HD",
-      "title": "Live: SportsCentre",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tsn-hd-live-sportscentre-d2f811248026.png",
+      "start_ist": "2027-01-02 12:30 PM IST",
+      "stop_ist": "2027-01-02 02:30 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-uk-live-wsw-women-v-adela-2e7a7ff41c13.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -418,17 +374,6 @@
       "stop_ist": "2027-01-02 01:10 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-cricket-tvnz-duke-1-nz-live-super-smash-men-s--40bdc8654323.png",
       "sport": "cricket",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "WSJU-DT",
-      "title": "Live: De extremo a extremo",
-      "status": "live",
-      "start_ist": "2027-01-02 11:30 AM IST",
-      "stop_ist": "2027-01-02 12:30 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-wsju-dt-live-de-extremo-a-extremo-7de64cce819e.png",
-      "sport": "default",
       "tournament": "",
       "m3u_matched": false
     }
