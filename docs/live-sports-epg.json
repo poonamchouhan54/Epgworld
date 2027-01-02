@@ -1,5 +1,5 @@
 {
-  "checkedAt_ist": "2027-01-02 07:11:04 PM IST",
+  "checkedAt_ist": "2027-01-02 07:15:50 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 121"
+      "error": "not well-formed (invalid token): line 9, column 119"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -417,6 +417,17 @@
       "start_ist": "2027-01-02 06:15 PM IST",
       "stop_ist": "2027-01-02 09:00 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv1-london-live-itv-racing-live-fc8c8a39afb6.png",
+      "sport": "motorsport",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "ITV1 +1",
+      "title": "Live: ITV Racing Live",
+      "status": "live",
+      "start_ist": "2027-01-02 07:15 PM IST",
+      "stop_ist": "2027-01-02 10:00 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-motorsport-itv1-1-live-itv-racing-live-6880388687c7.png",
       "sport": "motorsport",
       "tournament": "",
       "m3u_matched": false
@@ -1462,17 +1473,6 @@
       "start_ist": "2027-01-02 06:30 PM IST",
       "stop_ist": "2027-01-02 07:45 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-2-uk-live-cross-country-ski-1bc1c4e577a1.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "TNT Sports 3 HD",
-      "title": "Live: Cyclocross",
-      "status": "live",
-      "start_ist": "2027-01-02 06:00 PM IST",
-      "stop_ist": "2027-01-02 07:15 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-3-hd-live-cyclocross-ea50964c27fe.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
