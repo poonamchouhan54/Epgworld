@@ -1,9 +1,9 @@
 {
-  "checkedAt_ist": "2027-01-02 03:40:48 PM IST",
+  "checkedAt_ist": "2027-01-02 03:45:49 PM IST",
   "timezone": "Asia/Kolkata (UTC+05:30)",
   "filter": "sports_only_and_title_starts_with_live_colon",
   "totalSources": 10,
-  "liveChannelsCount": 29,
+  "liveChannelsCount": 31,
   "m3uMatchedCount": 3,
   "m3uUrl": "docs/live-sports-epg.m3u",
   "sources": [
@@ -16,13 +16,13 @@
     {
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
       "status": "ok",
-      "liveCount": 21,
+      "liveCount": 22,
       "error": null
     },
     {
       "url": "https://warningfm.github.io/x1/epg/guide.xml.gz",
       "status": "ok",
-      "liveCount": 8,
+      "liveCount": 9,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://tinyurl.com/DrewLive002-epg",
       "status": "error",
       "liveCount": 0,
-      "error": "not well-formed (invalid token): line 9, column 142"
+      "error": "not well-formed (invalid token): line 9, column 150"
     },
     {
       "url": "https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml",
@@ -92,6 +92,17 @@
       "m3u_matched": false
     },
     {
+      "channel": "[NRK1HD] NRK1 HD",
+      "title": "Live: IBU Skiskyting Verdenscup",
+      "status": "live",
+      "start_ist": "2027-01-02 03:45 PM IST",
+      "stop_ist": "2027-01-02 05:20 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-nrk1hd-nrk1-hd-live-ibu-skiskyting-ver-1b52f125ba7c.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "[VSPOVIS] V Sport Vinter",
       "title": "Live: FIS Alpint: Världscupen",
       "status": "live",
@@ -115,22 +126,22 @@
     },
     {
       "channel": "Eurosport 1",
-      "title": "Live: FIS Ski Alpin Weltcup",
+      "title": "Live: IBU Biathlon Weltcup",
       "status": "live",
-      "start_ist": "2027-01-02 02:15 PM IST",
-      "stop_ist": "2027-01-02 03:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-live-fis-ski-alpin-weltcup-c0aabacf879a.png",
+      "start_ist": "2027-01-02 03:45 PM IST",
+      "stop_ist": "2027-01-02 05:15 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-live-ibu-biathlon-weltcup-9e8efbfcc532.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": true
     },
     {
       "channel": "Eurosport 1 E",
-      "title": "Live: FIS World Cup Alpine Skiing: Kranjska Gora: Men's Giant Slalom, Run 1",
+      "title": "Live: IBU World Cup Biathlon: Pokljuka: Men's Sprint",
       "status": "live",
-      "start_ist": "2027-01-02 02:15 PM IST",
-      "stop_ist": "2027-01-02 03:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-e-live-fis-world-cup-alpin-80e215d0f89f.png",
+      "start_ist": "2027-01-02 03:45 PM IST",
+      "stop_ist": "2027-01-02 05:15 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-eurosport-1-e-live-ibu-world-cup-biath-1352e0748408.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
@@ -323,6 +334,28 @@
       "m3u_matched": false
     },
     {
+      "channel": "TNT Sports 4 HD",
+      "title": "Live: Biathlon World Cup",
+      "status": "live",
+      "start_ist": "2027-01-02 03:45 PM IST",
+      "stop_ist": "2027-01-02 05:15 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-4-hd-live-biathlon-world-cu-de7c2fd84646.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
+      "channel": "TNT Sports 4.uk",
+      "title": "Live: Biathlon World Cup",
+      "status": "live",
+      "start_ist": "2027-01-02 03:45 PM IST",
+      "stop_ist": "2027-01-02 05:15 PM IST",
+      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-4-uk-live-biathlon-world-cu-e918cb7d4286.png",
+      "sport": "default",
+      "tournament": "",
+      "m3u_matched": false
+    },
+    {
       "channel": "TNT Sports 5.uk",
       "title": "Live: Alpine Skiing World Cup: Kranjska Gora - Men's Giant Slalom",
       "status": "live",
@@ -362,17 +395,6 @@
       "start_ist": "2027-01-02 02:10 PM IST",
       "stop_ist": "2027-01-02 04:15 PM IST",
       "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-tnt-sports-7-uk-live-a-league-sydney-f-cdd269817a79.png",
-      "sport": "default",
-      "tournament": "",
-      "m3u_matched": false
-    },
-    {
-      "channel": "UK: Eurovision Sport",
-      "title": "LIVE: Pokljuka Men 4x7,5KM Relay",
-      "status": "live",
-      "start_ist": "2027-01-02 01:45 PM IST",
-      "stop_ist": "2027-01-02 03:45 PM IST",
-      "logo": "https://raw.githubusercontent.com/poonamchouhan54/Epgworld/main/docs/logos/v3-default-uk-eurovision-sport-live-pokljuka-men--e99a02c563de.png",
       "sport": "default",
       "tournament": "",
       "m3u_matched": false
